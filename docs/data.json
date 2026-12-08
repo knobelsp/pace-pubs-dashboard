@@ -1,0 +1,937 @@
+{
+  "generated_date": "2026-12-08",
+  "overall_h_index": 12,
+  "total_publications": 25,
+  "publications": [
+    {
+      "doi": "10.1016/j.jqsrt.2019.02.006",
+      "title": "Aerosol measurements by SPEXone on the NASA PACE mission: expected retrieval capabilities",
+      "authors": [
+        "Otto P. Hasekamp",
+        "Guangliang Fu",
+        "Stephanie P. Rusli",
+        "Lianghai Wu",
+        "Antonio Di Noia",
+        "Joost aan de Brugh",
+        "Jochen Landgraf",
+        "J. Martijn Smit",
+        "Jeroen Rietjens",
+        "Aaldert van Amerongen"
+      ],
+      "year": 2019,
+      "journal": "J. Quant. Spectrosc. Ra.",
+      "citation_count": 139,
+      "url": "http://www.sciencedirect.com/science/article/pii/S0022407318308653",
+      "abstract": "SPEXone is a Multi-Angle Polarimeter instrument that is baselined to fly on the NASA Plankton, Aerosol, Cloud, and ocean Ecosystem (PACE) mission, to be launched in 2022. It will perform hyper-spectral measurements of radiance and polarization in the spectral range 385-770 nm at 5 viewing angles ( ± 57°, ± 20°, 0°) with high accuracy (0.003) on the Degree of Linear Polarization (DoLP). Based on linear error analysis and retrievals on synthetic data, we conclude that SPEXone has the capability to significantly advance the accuracy of retrievals of optical and microphysical aerosol properties compared to past, present, and planned satellite instruments, as required for better quantification of the effect of aerosols on climate. The products that SPEXone will provide are Aerosol Optical Depth (AOD), Single Scattering Albedo (SSA), Aerosol Layer Height (ALH), effective radius, effective variance, complex refractive index, particle number column for both the fine and coarse mode as well as a shape parameter for the coarse mode. PACE will carry two other instrument: the Ocean Color Instrument (OCI) which is the main instrument and the Hyper-Angular Rainbow Polarimeter-2 (HARP-2). The synergistic use of SPEXone with these instruments will further increase retrieval accuracy, in particular for coarse mode parameters and absorption, and will provide unprecedented capability for aerosol above cloud retrievals.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "HARP2",
+        "OCI",
+        "PACE",
+        "SPEXone"
+      ],
+      "disciplines": [
+        "Aerosols"
+      ],
+      "types": [
+        "Polarimetry"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1016/j.pocean.2018.01.001",
+      "title": "An overview of approaches and challenges for retrieving marine inherent optical properties from ocean color remote sensing",
+      "authors": [
+        "P. Jeremy Werdell",
+        "Lachlan I.W. McKinna",
+        "Emmanuel Boss",
+        "Steven G. Ackleson",
+        "Susanne E. Craig",
+        "Watson W. Gregg",
+        "Zhongping Lee",
+        "St{\\'e}phane Maritorena",
+        "Collin S. Roesler",
+        "C{\\'e}cile S. Rousseaux",
+        "Dariusz Stramski",
+        "James M. Sullivan",
+        "Michael S. Twardowski",
+        "Maria Tzortziou",
+        "Xiaodong Zhang"
+      ],
+      "year": 2018,
+      "journal": "Progress in Oceanography",
+      "citation_count": 314,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0079661117302999",
+      "abstract": "Ocean color measured from satellites provides daily global, synoptic views of spectral water-leaving reflectances that can be used to generate estimates of marine inherent optical properties (IOPs). These reflectances, namely the ratio of spectral upwelled radiances to spectral downwelled irradiances, describe the light exiting a water mass that defines its color. IOPs are the spectral absorption and scattering characteristics of ocean water and its dissolved and particulate constituents. Because of their dependence on the concentration and composition of marine constituents, IOPs can be used to describe the contents of the upper ocean mixed layer. This information is critical to further our scientific understanding of biogeochemical oceanic processes, such as organic carbon production and export, phytoplankton dynamics, and responses to climatic disturbances. Given their importance, the international ocean color community has invested significant effort in improving the quality of satellite-derived IOP products, both regionally and globally. Recognizing the current influx of data products into the community and the need to improve current algorithms in anticipation of new satellite instruments (e.g., the global, hyperspectral spectroradiometer of the NASA Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) mission), we present a synopsis of the current state of the art in the retrieval of these core optical properties. Contemporary approaches for obtaining IOPs from satellite ocean color are reviewed and, for clarity, separated based their inversion methodology or the type of IOPs sought. Summaries of known uncertainties associated with each approach are provided, as well as common performance metrics used to evaluate them. We discuss current knowledge gaps and make recommendations for future investment for upcoming missions whose instrument characteristics diverge sufficiently from heritage and existing sensors to warrant reassessing current approaches.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1016/j.rse.2020.112179",
+      "title": "Aerosol profiling using radiometric and polarimetric spectral measurements in the O2 near infrared bands: Estimation of information content and measurement uncertainties",
+      "authors": [
+        "Choi, Myungje",
+        "Sander, Stanley P.",
+        "Spurr, Robert J. D.",
+        "Pongetti, Thomas J.",
+        "van Harten, Gerard",
+        "Drouin, Brian J.",
+        "Diner, David J.",
+        "Crisp, David",
+        "Eldering, Annmarie",
+        "Kalashnikova, Olga V.",
+        "Jiang, Jonathan H.",
+        "Hyon, Jason J.",
+        "Fu, Dejian"
+      ],
+      "year": 2021,
+      "journal": "Remote Sensing of Environment",
+      "citation_count": 6,
+      "url": "https://doi.org/10.1016/j.rse.2020.112179",
+      "abstract": "Characterization of aerosol vertical distribution in the planetary boundary layer (PBL) using passive remote sensing requires advances in the current state of the art. To quantify the performance of various passive sensor designs within a common framework we developed an aerosol climatology of the Los Angeles basin and applied observing system simulation experiments (OSSEs) to estimate the information content retrievable from a variety of sensors measuring reflected near-infrared solar radiation. In addition to simulating current and planned satellite sensors, we also characterize the sensitivity of the California Laboratory for Atmospheric Remote Sensing - Fourier Transform Spectrometer (CLARS-FTS), located at Mt. Wilson (1.67 km above sea level), which is utilized in this work as a testbed for aerosol profiling remote sensing. We estimate the impacts of spectral coverage, radiance and polarization, spectral resolution, signal to noise ratio (SNR), and number of viewing angles on the information content and retrieval uncertainties of aerosol profiles in the PBL. We found that by adding high spectral resolution (full-width half-maximum of 3 cm-1 or better), polarimetric measurements with a SNR of at least 212 to radiance measurements with SNR of 300 for both O2 A and 1∆ bands, the degrees of freedom for signal (DOFS) of a single CLARS-FTS measurement is raised from 2.1 to 2.8. This improvement is sufficient to simultaneously quantify three key parameters: aerosol optical depth, aerosol peak height, and aerosol layer thickness in the PBL. Current satellite-borne instruments (OCO-2, OCO-3, TEMPO, TROPOMI, and EPIC) and planned instruments (TEMPO, MicroCarb, SPEXone, and MAIA), individually provide a DOFS ≤ 2.25, which is insufficient to simultaneously quantify all three aerosol profiling parameters in the PBL. Joint radiometric and polarimetric measurements of the O2 A and B bands with 3 cm-1 spectral resolution, SNR of 500 for radiance and 353 for polarization, acquired at three viewing angles, can provide sufficient sensitivity to retrieve the three aerosol parameters simultaneously. The inclusion of high spectral resolution radiometric and polarimetric measurements reduces the required number of viewing angles, which is advantageous when the multiangular data are acquired with a pointable instrument. In this case a larger number of viewing angles reduces the spatial coverage that can be achieved for a given target.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "SPEXone"
+      ],
+      "disciplines": [
+        "Aerosols"
+      ],
+      "types": [
+        "Polarimetry",
+        "Hyperspectral"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1080/2150704x.2023.2294746",
+      "title": "A depth-invariant index to map floating algae: a conceptual design",
+      "authors": [
+        "Hu, Chuanmin"
+      ],
+      "year": 2024,
+      "journal": "Remote Sensing Letters",
+      "citation_count": 5,
+      "url": "https://doi.org/10.1080/2150704x.2023.2294746",
+      "abstract": "The concept of floating algae index (FAI), a measure of the red-edge reflectance of floating vegetation, has been used to map floating macroalgae in global oceans. However, when the algae mats are submerged in water due to winds and other factors, the reduced reflectance (and thus reduced FAI value) is interpreted as being caused by reduced areal density (or biomass density) of algae, leading to underestimated algae amount. Here, a depth invariant FAI is proposed to overcome this difficulty. The depth invariant FAI is formulated using three spectral bands whose selective water attenuations can compensate for the reduced reflectance, resulting in FAI values that are nearly independent of the submerged depth of up to 30 cm with underestimates of the algae amount reduced from &gt;50% to a few percent. In this study, the concept of depth invariant FAI is demonstrated through simulations only. With the new Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) mission and other hyperspectral satellite missions in the near future, such a concept is expected to be tested and evaluated with satellite data, from which the optimal bands can be selected to reduce uncertainties in mapping floating macroalgae.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1109/tgrs.2024.3383812",
+      "title": "The Ocean Color Instrument (OCI) on the Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) Mission: System Design and Prelaunch Radiometric Performance",
+      "authors": [
+        "Meister, Gerhard",
+        "Knuble, Joseph J.",
+        "Gliese, Ulrik",
+        "Bousquet, Robert",
+        "Chemerys, Leland H.",
+        "Choi, Hyeungu",
+        "Eplee, Robert E.",
+        "Estep, Robert H.",
+        "Gorman, Eric T.",
+        "Kitchen-McKinley, Samuel",
+        "Kubalak, David",
+        "Lee, Shihyan",
+        "McClain, Charles",
+        "McIntire, Jeffrey W.",
+        "Patt, Frederick S.",
+        "Rhodes, Zakk",
+        "Werdell, P. Jeremy"
+      ],
+      "year": 2024,
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "citation_count": 25,
+      "url": "https://doi.org/10.1109/tgrs.2024.3383812",
+      "abstract": "The Ocean Color Instrument (OCI) is the primary payload on NASA's Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) mission. Its primary purpose is to enable new scientific studies of ocean biology, aerosols, and clouds. This article describes the design of the instrument and its radiometric performance as measured during the prelaunch characterization campaign. OCI will be the first radiometer to provide hyperspectral (340-895 nm) daily global coverage of top-of-atmosphere (TOA) radiances. Seven multispectral bands cover wavelengths from 940 to 2260 nm. The spatial resolution is about 1.2 km. OCI performance is optimized for ocean color applications, with a focus on high signal-to-noise ratio (SNR) at low radiance levels and high radiometric accuracy.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "OCI",
+        "PACE"
+      ],
+      "disciplines": [
+        "Ocean Color",
+        "Aerosols",
+        "Clouds",
+        "Terrestrial",
+        "Atmospheric Correction",
+        "Trace gases"
+      ],
+      "types": [
+        "Calibration"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1117/1.jrs.12.042608",
+      "title": "Plankton Aerosol, Cloud, ocean Ecosystem mission: atmosphere measurements for air quality applications",
+      "authors": [
+        "Omar, Ali H.",
+        "Tzortziou, Maria",
+        "Coddington, Odele",
+        "Remer, Lorraine A."
+      ],
+      "year": 2018,
+      "journal": "Journal of Applied Remote Sensing",
+      "citation_count": 11,
+      "url": "https://doi.org/10.1117/1.jrs.12.042608",
+      "abstract": "We present the instrumentation and products of the NASA Plankton Aerosol, Cloud, ocean Ecosystem (PACE) mission relevant to air quality management. Since PACE will launch in the 2022 to 2023 timeframe, we discuss several activities in anticipation of a robust air quality applications program using PACE products. Products from the PACE ocean color imager and two multiangle polarimeters will be used synergistically to retrieve properties relevant to air quality applications. These instruments provide high spectral and spatial resolution measurements used to derive key properties of aerosols and clouds including effective particle radii, particle shapes, aerosol and cloud optical depths, refractive indices and single scattering albedos, all of which are critical for characterizing airmasses for managing air quality, hazardous episodes of wildfire and volcanic emissions, and long range transport of pollution. Because of the number of products with potential societal benefits, the PACE mission is highly pertinent to NASA's Applied Sciences Program's efforts to promote, discover, and demonstrate innovative, practical, and sustainable uses of the Earth observations. We discuss plans to support these efforts by establishing a prelaunch early adopter program and outline communication strategies to engage the air quality user community.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI",
+        "SPEXone",
+        "HARP2"
+      ],
+      "disciplines": [
+        "Aerosols"
+      ],
+      "types": [
+        "Polarimetry",
+        "Hyperspectral"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1117/12.2535940",
+      "title": "SPEXone: A compact multi-angle polarimeter",
+      "authors": [
+        "van Amerongen, Aaldert",
+        "Rietjens, Jeroen",
+        "Campo, Jochen",
+        "Dogan, Ersin",
+        "Dingjan, J.",
+        "Nalla, Raj",
+        "Caron, Jerome",
+        "Hasekamp, Otto"
+      ],
+      "year": 2018,
+      "journal": "",
+      "citation_count": 12,
+      "url": "https://doi.org/10.1117/12.2535940",
+      "abstract": "We have developed a 6 dm3-sized optical instrument to characterize the microphysical properties of fine particulate matter or aerosol in the Earth atmosphere from low Earth orbit. Our instrument can provide detailed and worldwide knowledge of aerosol amount, type and properties. This is important for climate and ecosystem science and human health [1, 2]. Therefore, NASA, ESA and the European Commission study the application of aerosol instruments for planned or future missions. We distinguish molecular Rayleigh scattering from aerosol Mie-type scattering by analyzing multi-angle observations of radiance and the polarization state of sun light that is scattered in the Earth atmosphere [3]. We measure across the visible wavelength spectrum and in five distinct viewing angles between -50° and +50°. Such analysis has been traditionally done by rotating polarizers and band-filters in front of an Earth observing wide-angle imager. In contrast, we adopt a means to map the linear polarization state on the spectrum using passive optical components [4]. Thereby we can characterize the full linear polarization state for a scene instantaneously. This improves the polarimetric accuracy, which is critical for aerosol characterization, enabling us to distinguish for example anthropogenic from natural aerosol types. Moreover, the absence of moving parts simplifies the instrument, and makes it more robust and reliable. We have demonstrated this method in an airborne instrument called SPEX airborne [5, 6] in the recent ACEPOL campaign together with a suite of state-of-the art and innovative active and passive aerosol sensors on the NASA ER-2 high-altitude research platform [7]. An earlier report on the SPEX development roadmap was given in [8]. In this contribution we introduce SPEXone, a compact space instrument that has a new telescope that projects the five viewing angles onto a single polarization modulation unit and the subsequent reflective spectrometer. The novel telescope allows the observation of five scenes with one spectrometer, hence the name. We describe the optical layout of the telescope, polarization modulation optics, and spectrometer and discuss the manufacturability and tolerances involved. We will also discuss the modelled instrument performance and show preliminary results from optical breadboards of the telescope and polarization modulation optics. With SPEXone we present a strong and new tool for climate research and air quality monitoring. It can be used to study the effect of atmospheric aerosol on the heating/cooling of the Earth and on air quality. Also, SPEXone can improve the accuracy of satellite measurements of greenhouse gas concentrations and ocean color that rely on molecular absorption of reflected sunlight by providing detailed knowledge of the aerosol properties, required to accurately trace the light path in presence of scattering.  SPEXone is developed in a partnership between SRON Netherlands Institute for Space Research and Airbus Defence and Space Netherlands with support from the Netherlands Organisation for Applied Scientific Research (TNO) as a Dutch contribution to the NASA PACE observatory launching in 2022.",
+      "entrytype": "inproceedings",
+      "peer_reviewed": "unknown",
+      "instruments": [
+        "PACE",
+        "SPEXone"
+      ],
+      "disciplines": [
+        "Aerosols",
+        "Ocean Color"
+      ],
+      "types": [
+        "Polarimetry",
+        "Hyperspectral",
+        "Field Data"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1117/12.2558562",
+      "title": "A universal smartphone add-on for portable spectroscopy and polarimetry: iSPEX 2",
+      "authors": [
+        "Burggraaff, Olivier",
+        "Perduijn, Armand B.",
+        "van Hek, Robert F.",
+        "Schmidt, Norbert",
+        "Keller, Christoph U.",
+        "Snik, Frans"
+      ],
+      "year": 2020,
+      "journal": "Micro- and Nanotechnology Sensors, Systems, and Applications XII",
+      "citation_count": 6,
+      "url": "https://doi.org/10.1117/12.2558562",
+      "abstract": "Spectropolarimetry is a powerful technique for remote sensing of the environment. It enables the retrieval of particle shape and size distributions in air and water to an extent that traditional spectroscopy cannot. SPEX is an instrument concept for spectropolarimetry through spectral modulation, providing snapshot, and hence accurate, hyperspectral intensity and degree and angle of linear polarization. Successful SPEX instruments have included groundSPEX and SPEX airborne, which both measure aerosol optical thickness with high precision, and soon SPEXone, which will fly on PACE. Here, we present a low-cost variant for consumer cameras, iSPEX 2, with universal smartphone support. Smartphones enable citizen science measurements which are significantly more scaleable, in space and time, than professional instruments. Universal smartphone support is achieved through a modular hardware design and SPECTACLE data processing. iSPEX 2 will be manufactured through injection molding and 3D printing. A smartphone app for data acquisition and processing is in active development. Production, calibration, and validation will commence in the summer of 2020. Scientific applications will include citizen science measurements of aerosol optical thickness and surface water reflectance, as well as low-cost laboratory and portable spectroscopy.",
+      "entrytype": "inproceedings",
+      "peer_reviewed": "unknown",
+      "instruments": [
+        "PACE",
+        "SPEXone"
+      ],
+      "disciplines": [
+        "Aerosols"
+      ],
+      "types": [
+        "Polarimetry"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1117/12.3033680",
+      "title": "In-flight characterization of the Hyper-Angular Rainbow Polarimeter (HARP2) on the NASA PACE mission",
+      "authors": [
+        "Brent A. McBride",
+        "Noah Sienkiewicz",
+        "Xiaoguang Xu",
+        "Anin Puthukkudy",
+        "Roberto Fernandez-Borda",
+        "J. Vanderlei Martins"
+      ],
+      "year": 2024,
+      "journal": "",
+      "citation_count": 6,
+      "url": "https://doi.org/10.1117/12.3033680",
+      "abstract": "The Hyper-Angular Rainbow Polarimeter (HARP2) is a novel wide-field of view imaging polarimeter instrument on the recently-launched NASA Plankton Aerosol Cloud ocean Ecosystem (PACE) mission. Since launch on February 8 2024, HARP2 has taken over 6 months of global Earth data. In order for this data to meet scientific quality standards, we must ensure that it is as accurate as possible and over long periods of time. We use well-characterized Earth targets, such as Saharan deserts, as well as regular views of the Sun and dark frames to trend our on-orbit calibration. In this work, we discuss the preliminary performance trends derived from these activities and how well they compare with the HARP2 prelaunch calibration.",
+      "entrytype": "inproceedings",
+      "peer_reviewed": "unknown",
+      "instruments": [
+        "HARP2",
+        "PACE"
+      ],
+      "disciplines": [
+        "Aerosols",
+        "Clouds"
+      ],
+      "types": [
+        "Calibration",
+        "Polarimetry"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
+      "doi": "10.1117/12.3033830",
+      "title": "Life after launch: a snapshot of the first six months of NASA's plankton, aerosol, cloud, ocean ecosystem (PACE) mission",
+      "authors": [
+        "P. Jeremy Werdell",
+        "Bryan Franz",
+        "Carina Poulin",
+        "James Allen",
+        "Brian Cairns",
+        "Skyelar Caplan",
+        "Ivona Cetini{\\'c}",
+        "Susanne Craig",
+        "Meng Gao",
+        "Otto Hasekamp",
+        "Amir Ibrahim",
+        "Kirk Knobelspiesse",
+        "Antonio Mannino",
+        "J. Vanderlei Martins",
+        "Lachlan McKinna",
+        "Gerhard Meister",
+        "Frederick Patt",
+        "Christopher Proctor",
+        "Chamara Rajapakshe",
+        "Inia Soto Ramos",
+        "Jeroen Rietjens",
+        "Andrew Sayer",
+        "Emerson Sirk"
+      ],
+      "year": 2024,
+      "journal": "",
+      "citation_count": 10,
+      "url": "https://doi.org/10.1117/12.3033830",
+      "abstract": "The NASA Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) mission launched from Kennedy Space Center in the early morning of February 8, 2024. Just 63 days later, data from NASA's newest Earth-observing satellite became available to the public. These data will extend and improve upon NASA's 20+ years of global satellite observation of our living oceans, atmospheric aerosols, and cloud and initiate an advanced set of climate-relevant data records. Ultimately, PACE is the first mission to provide daily, global measurements that will enable prediction of the \"boom-bust\" cycle of fisheries, the appearance of harmful algae, and other factors that affect commercial and recreational industries. PACE also observes clouds and tiny airborne particles known as aerosols that influence air quality and absorb and reflect sunlight, thus warming and cooling the atmosphere. In the months since launch and initial data release, the PACE Project pursued instrument temporal and system vicarious calibrations, executed cross-instrument comparisons, conducted performance assessments, explored synergies with other missions, and released advanced science data products. In parallel, the PACE Validation Science Team left for the field and the Post-launch Airborne eXperiment (PACE-PAX) prepared for its mission. And, most importantly, preliminary science results were realized. Here, we present a snapshot of these activities and their impacts and outcomes, encompassing the first half year of the PACE mission.",
+      "entrytype": "inproceedings",
+      "peer_reviewed": "unknown",
+      "instruments": [
+        "PACE",
+        "OCI",
+        "SPEXone",
+        "HARP2"
+      ],
+      "disciplines": [
+        "Ocean Color",
+        "Clouds",
+        "Aerosols",
+        "Terrestrial"
+      ],
+      "types": [
+        "Field Data",
+        "Validation",
+        "Hyperspectral",
+        "Polarimetry",
+        "Calibration"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
+      "doi": "10.1175/bams-d-18-0056.1",
+      "title": "The Plankton, Aerosol, Cloud, Ocean Ecosystem Mission: Status, Science, Advances",
+      "authors": [
+        "Werdell, P. Jeremy",
+        "Behrenfeld, Michael J.",
+        "Bontempi, Paula S.",
+        "Boss, Emmanuel",
+        "Cairns, Brian",
+        "Davis, Gary T.",
+        "Franz, Bryan A.",
+        "Gliese, Ulrik B.",
+        "Gorman, Eric T.",
+        "Hasekamp, Otto",
+        "Knobelspiesse, Kirk D.",
+        "Mannino, Antonio",
+        "Martins, J. Vanderlei",
+        "McClain, Charles R.",
+        "Meister, Gerhard",
+        "Remer, Lorraine A."
+      ],
+      "year": 2019,
+      "journal": "B. Am. Meteorol. Soc.",
+      "citation_count": 295,
+      "url": "https://doi.org/10.1175/BAMS-D-18-0056.1",
+      "abstract": "The Plankton, Aerosol, Cloud, Ocean Ecosystem (PACE) mission represents the National Aeronautics and Space Administration's (NASA) next investment in satellite ocean color and the study of Earth's ocean-atmosphere system, enabling new insights into oceanographic and atmospheric responses to Earth's changing climate. PACE objectives include extending systematic cloud, aerosol, and ocean biological and biogeochemical data records, making essential ocean color measurements to further understand marine carbon cycles, food-web processes, and ecosystem responses to a changing climate, and improving knowledge of how aerosols influence ocean ecosystems and, conversely, how ocean ecosystems and photochemical processes affect the atmosphere. PACE objectives also encompass management of fisheries, large freshwater bodies, and air and water quality and reducing uncertainties in climate and radiative forcing models of the Earth system. PACE observations will provide information on radiative properties of land surfaces and characterization of the vegetation and soils that dominate their reflectance. The primary PACE instrument is a spectrometer that spans the ultraviolet to shortwave-infrared wavelengths, with a ground sample distance of 1 km at nadir. This payload is complemented by two multiangle polarimeters with spectral ranges that span the visible to near-infrared region. Scheduled for launch in late 2022 to early 2023, the PACE observatory will enable significant advances in the study of Earth's biogeochemistry, carbon cycle, clouds, hydrosols, and aerosols in the ocean-atmosphere-land system. Here, we present an overview of the PACE mission, including its developmental history, science objectives, instrument payload, observatory characteristics, and data products.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI",
+        "SPEXone",
+        "HARP2"
+      ],
+      "disciplines": [
+        "Ocean Color",
+        "Aerosols",
+        "Clouds",
+        "Terrestrial"
+      ],
+      "types": [
+        "Hyperspectral",
+        "Polarimetry"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1364/oe.398127",
+      "title": "Radiometric approach for the detection of picophytoplankton assemblages across oceanic fronts",
+      "authors": [
+        "Lange, Priscila Kienteca",
+        "Jeremy Werdell, P.",
+        "Erickson, Zachary K.",
+        "Dall'Olmo, Giorgio",
+        "Brewin, Robert J. W.",
+        "Zubkov, Mikhail V.",
+        "Tarran, Glen A.",
+        "Bouman, Heather A.",
+        "Slade, Wayne H.",
+        "Craig, Susanne E.",
+        "Poulton, Nicole J.",
+        "Bracher, Astrid",
+        "Lomas, Michael W.",
+        "Cetinić, Ivona"
+      ],
+      "year": 2020,
+      "journal": "Optics Express",
+      "citation_count": 24,
+      "url": "https://doi.org/10.1364/oe.398127",
+      "abstract": "Cell abundances of Prochlorococcus, Synechococcus, and autotrophic picoeukaryotes were estimated in surface waters using principal component analysis (PCA) of hyperspectral and multispectral remote-sensing reflectance data. This involved the development of models that employed multilinear correlations between cell abundances across the Atlantic Ocean and a combination of PCA scores and sea surface temperatures. The models retrieve high Prochlorococcus abundances in the Equatorial Convergence Zone and show their numerical dominance in oceanic gyres, with decreases in Prochlorococcus abundances towards temperate waters where Synechococcus flourishes, and an emergence of picoeukaryotes in temperate waters. Fine-scale in-situ sampling across ocean fronts provided a large dynamic range of measurements for the training dataset, which resulted in the successful detection of fine-scale Synechococcus patches. Satellite implementation of the models showed good performance (R2 &gt; 0.50) when validated against in-situ data from six Atlantic Meridional Transect cruises. The improved relative performance of the hyperspectral models highlights the importance of future high spectral resolution satellite instruments, such as the NASA PACE mission's Ocean Color Instrument, to extend our spatiotemporal knowledge about ecologically relevant phytoplankton assemblages.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "OCI",
+        "PACE"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.3389/feart.2019.00054",
+      "title": "Sensitivity of Inherent Optical Properties From Ocean Reflectance Inversion Models to Satellite Instrument Wavelength Suites",
+      "authors": [
+        "Werdell, P. Jeremy",
+        "McKinna, Lachlan I. W."
+      ],
+      "year": 2019,
+      "journal": "Frontiers in Earth Science",
+      "citation_count": 10,
+      "url": "https://doi.org/10.3389/feart.2019.00054",
+      "abstract": "The Earth science community seeks to develop climate data records (CDRs) from satellite measurements of ocean color, a continuous data record that now exceeds 20 years. Space agencies will launch additional instruments in the coming decade that will continue this data record, including the NASA PACE spectrometer. Inherent optical properties (IOPs) quantitatively describe the absorbing and scattering constituents of seawater and can be estimated from satellite-observed spectroradiometric data using semi-analytical algorithms (SAAs). SAAs exploit the contrasting optical signatures of constituent matter at spectral bands observed by satellite sensors. SAA performance, therefore, depends on the spectral resolution of the satellite spectroradiometer. A CDR spanning SeaWiFS, MODIS, OLCI, and PACE, for example, would include IOPs derived using varied wavelength suites if all available wavelengths were considered. Here, we explored differences in derived IOPs that stem simply from the use of (eight) different wavelength suites of input radiometric measurements. Using synthesized data and SeaWiFS Level-3 mission-long composites, we demonstrated equivalent SAA performance for all wavelength suites, but that IOP retrievals vary by several percent across wavelength suites and as a function of water type. The differences equate to roughly ≤ 6, 12, and 7% for adg(443), aph(443), and bbp(443), respectively, for waters with Ca ≤ 1 mg m-3. These values shrink for sensors with similar wavelength suites (e.g., SeaWiFS, MODIS, and MERIS) and rise to substantially larger values for higher Ca waters. Our results also indicate that including 400 nm (in the case of OLCI) influences the derived IOPs, using longer wavelengths (&gt;600 nm) influences the derived IOPs when there is a red signal, and, including additional spectral information shows potential for improved IOP estimation, but not without revisiting SAA parameterizations and execution. While modest in scope, we believe this study contributes to the knowledge base for CDR development. The implication of ignoring such an analysis as CDRs continue to be developed is a prolonged inability to distinguish between algorithmic and environmental contributions to trends and anomalies in the IOP time-series.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral",
+        "Modeling"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.3389/feart.2019.00100",
+      "title": "Modeling Atmosphere-Ocean Radiative Transfer: A PACE Mission Perspective",
+      "authors": [
+        "Chowdhary, Jacek",
+        "Zhai, Peng-Wang",
+        "Boss, Emmanuel",
+        "Dierssen, Heidi",
+        "Frouin, Robert",
+        "Ibrahim, Amir",
+        "Lee, Zhongping",
+        "Remer, Lorraine A.",
+        "Twardowski, Michael",
+        "Xu, Feng",
+        "Zhang, Xiaodong",
+        "Ottaviani, Matteo",
+        "Espinosa, William Reed",
+        "Ramon, Didier"
+      ],
+      "year": 2019,
+      "journal": "Frontiers in Earth Science",
+      "citation_count": 46,
+      "url": "https://www.frontiersin.org/article/10.3389/feart.2019.00100",
+      "abstract": "The research frontiers of radiative transfer (RT) in coupled atmosphere-ocean systems are explored to enable new science and specifically to support the upcoming Plankton, Aerosol, Cloud ocean Ecosystem (PACE) satellite mission. Given (i) the multitude of atmospheric and oceanic constituents at any given moment that each exhibits a large variety of physical and chemical properties and (ii) the diversity of light-matter interactions (scattering, absorption, and emission), tackling all outstanding RT aspects related to interpreting and/or simulating light reflected by atmosphere-ocean systems becomes impossible. Instead, we focus on both theoretical and experimental studies of RT topics important to the science threshold and goal questions of the PACE mission and the measurement capabilities of its instruments. We differentiate between (a) forward (FWD) RT studies that focus mainly on sensitivity to influencing variables and/or simulating data sets, and (b) inverse (INV) RT studies that also involve the retrieval of atmosphere and ocean parameters. Our topics cover (1) the ocean (i.e., water body): absorption and elastic/inelastic scattering by pure water (FWD RT) and models for scattering and absorption by particulates (FWD RT and INV RT); (2) the air-water interface: variations in ocean surface refractive index (INV RT) and in whitecap reflectance (INV RT); (3) the atmosphere: polarimetric and/or hyperspectral remote sensing of aerosols (INV RT) and of gases (FWD RT); and (4) atmosphere-ocean systems: benchmark comparisons, impact of the Earth's sphericity and adjacency effects on space-borne observations, and scattering in the ultraviolet regime (FWD RT). We provide for each topic a summary of past relevant (heritage) work, followed by a discussion (for unresolved questions) and RT updates.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Aerosols",
+        "Ocean Color",
+        "Atmospheric Correction"
+      ],
+      "types": [
+        "Hyperspectral",
+        "Polarimetry"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.3389/feart.2019.00145",
+      "title": "Atmospheric Correction of Satellite Ocean-Color Imagery During the PACE Era",
+      "authors": [
+        "Frouin, Robert J.",
+        "Franz, Bryan A.",
+        "Ibrahim, Amir",
+        "Knobelspiesse, Kirk",
+        "Ahmad, Ziauddin",
+        "Cairns, Brian",
+        "Chowdhary, Jacek",
+        "Dierssen, Heidi M.",
+        "Tan, Jing",
+        "Dubovik, Oleg",
+        "Huang, Xin",
+        "Davis, Anthony B.",
+        "Kalashnikova, Olga",
+        "Thompson, David R.",
+        "Remer, Lorraine A.",
+        "Boss, Emmanuel",
+        "Coddington, Odele",
+        "Deschamps, Pierre-Yves",
+        "Gao, Bo-Cai",
+        "Gross, Lydwine",
+        "Hasekamp, Otto",
+        "Omar, Ali",
+        "Pelletier, Bruno",
+        "Ramon, Didier",
+        "Steinmetz, Fran{\\c c}ois",
+        "Zhai, Peng-Wang"
+      ],
+      "year": 2019,
+      "journal": "Frontiers in Earth Science",
+      "citation_count": 140,
+      "url": "https://www.frontiersin.org/article/10.3389/feart.2019.00145",
+      "abstract": "The Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) mission will carry into space the Ocean Color Instrument (OCI), a spectrometer measuring at 5 nm spectral resolution in the ultraviolet (UV) to near infrared (NIR) with additional spectral bands in the shortwave infrared (SWIR), and two multi-angle polarimeters that will overlap the OCI spectral range and spatial coverage, i. e., the Spectrometer for Planetary Exploration (SPEXone) and the Hyper-Angular Rainbow Polarimeter (HARP2). These instruments, especially when used in synergy, have great potential for improving estimates of water reflectance in the post Earth Observing System (EOS) era. Extending the top-of-atmosphere (TOA) observations to the UV, where aerosol absorption is effective, adding spectral bands in the SWIR, where even the most turbid waters are black and sensitivity to the aerosol coarse mode is higher than at shorter wavelengths, and measuring in the oxygen A-band to estimate aerosol altitude will enable greater accuracy in atmospheric correction for ocean color science. The multi-angular and polarized measurements, sensitive to aerosol properties (e.g., size distribution, index of refraction), can further help to identify or constrain the aerosol model, or to retrieve directly water reflectance. Algorithms that exploit the new capabilities are presented, and their ability to improve accuracy is discussed. They embrace a modern, adapted heritage two-step algorithm and alternative schemes (deterministic, statistical) that aim at inverting the TOA signal in a single step. These schemes, by the nature of their construction, their robustness, their generalization properties, and their ability to associate uncertainties, are expected to become the new standard in the future. A strategy for atmospheric correction is presented that ensures continuity and consistency with past and present ocean-color missions while enabling full exploitation of the new dimensions and possibilities. Despite the major improvements anticipated with the PACE instruments, gaps/issues remain to be filled/tackled. They include dealing properly with whitecaps, taking into account Earth-curvature effects, correcting for adjacency effects, accounting for the coupling between scattering and absorption, modeling accurately water reflectance, and acquiring a sufficiently representative dataset of water reflectance in the UV to SWIR. Dedicated efforts, experimental and theoretical, are in order to gather the necessary information and rectify inadequacies. Ideas and solutions are put forward to address the unresolved issues. Thanks to its design and characteristics, the PACE mission will mark the beginning of a new era of unprecedented accuracy in ocean-color radiometry from space.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "HARP2",
+        "OCI",
+        "PACE",
+        "SPEXone"
+      ],
+      "disciplines": [
+        "Ocean Color",
+        "Aerosols",
+        "Atmospheric Correction"
+      ],
+      "types": [
+        "Hyperspectral",
+        "Polarimetry"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.3389/fenvs.2019.00094",
+      "title": "Retrieving Aerosol Characteristics From the PACE Mission, Part 2: Multi-Angle and Polarimetry",
+      "authors": [
+        "Remer, Lorraine A.",
+        "Knobelspiesse, Kirk",
+        "Zhai, Peng-Wang",
+        "Xu, Feng",
+        "Kalashnikova, Olga V.",
+        "Chowdhary, Jacek",
+        "Hasekamp, Otto",
+        "Dubovik, Oleg",
+        "Wu, Lianghai",
+        "Ahmad, Ziauddin",
+        "Boss, Emmanuel",
+        "Cairns, Brian",
+        "Coddington, Odele",
+        "Davis, Anthony B.",
+        "Dierssen, Heidi M.",
+        "Diner, David J.",
+        "Franz, Bryan",
+        "Frouin, Robert",
+        "Gao, Bo-Cai",
+        "Ibrahim, Amir",
+        "Levy, Robert C.",
+        "Martins, J. Vanderlei",
+        "Omar, Ali H.",
+        "Torres, Omar"
+      ],
+      "year": 2019,
+      "journal": "Frontiers in Environmental Science",
+      "citation_count": 50,
+      "url": "https://www.frontiersin.org/article/10.3389/fenvs.2019.00094",
+      "abstract": "The Plankton, Aerosol, Clouds, ocean Ecosystem (PACE) mission presents new opportunities and new challenges in applying observations of two complementary multi-angle polarimeters for the space-based retrieval of global aerosol properties. Aerosol remote sensing from multi-angle radiometric-only observations enables aerosol characterization to a greater degree than single-view radiometers, as demonstrated by nearly two decades of heritage instruments. Adding polarimetry to the multi-angle observations allows for the retrieval of aerosol optical depth, Angstrom exponent, parameters of size distribution, measures of aerosol absorption, complex refractive index and degree of non-sphericity of the particles, as demonstrated by two independent retrieval algorithms applied to the heritage POLarization and Directionality of the Earth's Reflectance (POLDER) instrument. The reason why this detailed particle characterization is possible is because a multi-angle polarimeter measurement contains twice the number of Degrees of Freedom of Signal (DFS) compared to an observation from a single-view radiometer. The challenges of making use of this information content involve separating surface signal from atmospheric signal, especially when the surface is optically complex and especially in the ultraviolet portion of the spectrum where we show the necessity of polarization in making that separation. The path forward is likely to involve joint retrievals that will simultaneously retrieve aerosol and surface properties, although advances will be required in radiative transfer modeling and in representing optically complex constituents in those models. Another challenge is in having the processing capability that can keep pace with the output of these instruments in an operational environment. Yet, preliminary algorithms applied to airborne multi-angle polarimeter observations offer encouraging results that demonstrate the advantages of these instruments to retrieve aerosol layer height, particle single scattering albedo, size distribution and spectral optical depth, and also show the necessity of polarization measurements, not just multi-angle radiometric measurements, to achieve these results.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "SPEXone",
+        "HARP2"
+      ],
+      "disciplines": [
+        "Aerosols"
+      ],
+      "types": [
+        "Polarimetry"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.3389/frsen.2021.757832",
+      "title": "Adaptive Data Screening for Multi-Angle Polarimetric Aerosol and Ocean Color Remote Sensing Accelerated by Deep Learning",
+      "authors": [
+        "Gao, Meng",
+        "Knobelspiesse, Kirk",
+        "Franz, Bryan A.",
+        "Zhai, Peng-Wang",
+        "Martins, Vanderlei",
+        "Burton, Sharon P.",
+        "Cairns, Brian",
+        "Ferrare, Richard",
+        "Fenn, Marta A.",
+        "Hasekamp, Otto",
+        "Hu, Yongxiang",
+        "Ibrahim, Amir",
+        "Sayer, Andrew M.",
+        "Werdell, P. Jeremy",
+        "Xu, Xiaoguang"
+      ],
+      "year": 2021,
+      "journal": "Frontiers in Remote Sensing",
+      "citation_count": 18,
+      "url": "https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2021.757832",
+      "abstract": "Remote sensing measurements from multi-angle polarimeters (MAPs) contain rich aerosol microphysical property information, and these sensors have been used to perform retrievals in optically complex atmosphere and ocean systems. Previous studies have concluded that, generally, five moderately separated viewing angles in each spectral band provide sufficient accuracy for aerosol property retrievals, with performance gradually saturating as angles are added above that threshold. The Hyper-Angular Rainbow Polarimeter (HARP) instruments provide high angular sampling with a total of 90─120 unique angles across four bands, a capability developed mainly for liquid cloud retrievals. In practice, not all view angles are optimal for aerosol retrievals due to impacts of clouds, sunglint, and other impediments. The many viewing angles of HARP can provide resilience to these effects, if the impacted views are screened from the dataset, as the remaining views may be sufficient for successful analysis. In this study, we discuss how the number of available viewing angles impacts aerosol and ocean color retrieval uncertainties, as applied to two versions of the HARP instrument. AirHARP is an airborne prototype that was deployed in the ACEPOL field campaign, while HARP2 is an instrument in development for the upcoming NASA Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) mission. Based on synthetic data, we find that a total of 20─30 angles across all bands (i.e., five to eight viewing angles per band) are sufficient to achieve good retrieval performance. Following from this result, we develop an adaptive multi-angle polarimetric data screening (MAPDS) approach to evaluate data quality by comparing measurements with their best-fitted forward model. The FastMAPOL retrieval algorithm is used to retrieve scene geophysical values, by matching an efficient, deep learning-based, radiative transfer emulator to observations. The data screening method effectively identifies and removes viewing angles affected by thin cirrus clouds and other anomalies, improving retrieval performance. This was tested with AirHARP data, and we found agreement with the High Spectral Resolution Lidar-2 (HSRL-2) aerosol data. The data screening approach can be applied to modern satellite remote sensing missions, such as PACE, where a large amount of multi-angle, hyperspectral, polarimetric measurements will be collected.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "HARP2",
+        "PACE"
+      ],
+      "disciplines": [
+        "Aerosols"
+      ],
+      "types": [
+        "Polarimetry",
+        "Field Data"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.3389/frsen.2021.791130",
+      "title": "Application of Radon Transform to Multi-Angle Measurements Made by the Research Scanning Polarimeter: A New Approach to Cloud Tomography. Part I: Theory and Tests on Simulated Data",
+      "authors": [
+        "Alexandrov, Mikhail D.",
+        "Emde, Claudia",
+        "Van Diedenhoven, Bastiaan",
+        "Cairns, Brian"
+      ],
+      "year": 2021,
+      "journal": "Frontiers in Remote Sensing",
+      "citation_count": 8,
+      "url": "https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2021.791130",
+      "abstract": "The Research Scanning Polarimeter (RSP) is an airborne along-track scanner measuring the polarized and total reflectances in 9 spectral channels. The RSP was a prototype for the Aerosol Polarimetery Sensor (APS) launched on-board the NASA Glory satellite. Currently the retrieval algorithms developed for the RSP are being adopted for the measurements of the space-borne polarimeters on the upcoming NASA's Plankton, Aerosol, Cloud Ocean Ecosystem (PACE) satellite mission. The RSP's uniquely high angular resolution coupled with the high frequency of measurements allows for characterization of liquid water cloud droplet sizes using the polarized rainbow structure. It also provides geometric constraints on the cumulus cloud's 2D cross section yielding the cloud's geometric shape estimates. In this study we further build on the latter technique to develop a new tomographic approach to retrieval of cloud internal structure from remote sensing measurements. While tomography in the strict definition is a technique based on active measurements yielding a tomogram (directional optical thickness as a function of angle and offset of the view ray), we developed a \"semi-tomographic\" approach in which tomogram of the cloud is estimated from passive observations instead of being measured directly. This tomogram is then converted into 2D spatial distribution of the extinction coefficient using inverse Radon transform (filtered backprojection) which is the standard tomographic procedure used e.g., in medical CT scans. This algorithm is computationally inexpensive compared to techniques relying on highly-multi-dimensional least-square fitting; it does not require iterative 3D RT simulations. The resulting extinction distribution is defined up to an unknown constant factor, so we discuss the ways to calibrate it using additional independent measurements. In the next step we use the profile of the droplet size distribution parameters from the cloud's side (derived by fitting the polarized rainbows) to convert the 2D extinction distribution into that of the droplet number concentration. We illustrate and validate the proposed technique using 3D-RT-simulated RSP observations of a LES-generated Cu cloud. Quantitative comparisons between the retrieved and the original optical and microphysical parameters are presented.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "HARP2"
+      ],
+      "disciplines": [
+        "Clouds"
+      ],
+      "types": [
+        "Polarimetry",
+        "Modeling"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.3389/frsen.2022.840188",
+      "title": "A Radiative Transfer Simulator for PACE: Theory and Applications",
+      "authors": [
+        "Zhai, Peng-Wang",
+        "Gao, Meng",
+        "Franz, Bryan A.",
+        "Werdell, P. Jeremy",
+        "Ibrahim, Amir",
+        "Hu, Yongxiang",
+        "Chowdhary, Jacek"
+      ],
+      "year": 2022,
+      "journal": "Frontiers in Remote Sensing",
+      "citation_count": 11,
+      "url": "https://www.frontiersin.org/articles/10.3389/frsen.2022.840188",
+      "abstract": "A radiative transfer simulator was developed to compute the synthetic data of all three instruments onboard NASA's Plankton Aerosol, Cloud, ocean Ecosystem (PACE) observatory, and at the top of the atmosphere (TOA). The instrument suite includes the ocean color instrument (OCI), the Hyper-Angular Rainbow Polarimeter 2 (HARP2), and the Spectro-Polarimeter for Planetary Exploration 1 (SPEXone). The PACE simulator is wrapped around a monochromatic radiative transfer model based on the successive order of scattering (RTSOS), which accounts for atmosphere and ocean coupling, polarization, and gas absorption. Inelastic scattering, including Raman scattering from pure ocean water, fluorescence due to chlorophyll, and colored dissolved organic matter (CDOM), is also simulated. This PACE simulator can be used to explore the sensitivity of the hyperspectral and polarized reflectance of the Earth system with tunable atmosphere and ocean parameters, which include aerosol and cloud number concentration, refractive indices, and size distribution, ocean particle microphysical parameters, and solar and sensor-viewing geometry. The PACE simulator is used to study two important case studies. One is the impact of the significant uncertainty in pure ocean water absorption coefficient to the radiance field in the ultraviolet (UV) spectral region, which can be as much as 6%. The other is the influence of different amounts of brown carbon aerosols and CDOM on the polarized radiance field at TOA. The percentage variation of the radiance field due to CDOM is mostly for wavelengths smaller than 600 nm, while brown aerosols affect the whole spectrum from 350 to 890 nm, primarily due to covaried soot aerosols. Both case studies are important for aerosol and ocean color remote sensing and have not been previously reported in the literature.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "HARP2",
+        "OCI",
+        "PACE",
+        "SPEXone"
+      ],
+      "disciplines": [
+        "Ocean Color",
+        "Aerosols",
+        "Atmospheric Correction"
+      ],
+      "types": [
+        "Hyperspectral",
+        "Polarimetry",
+        "Modeling"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.3389/frsen.2022.875863",
+      "title": "Test Results From the Prelaunch Characterization Campaign of the Engineering Test Unit of the Ocean Color Instrument of NASA's Plankton, Aerosol, Cloud and Ocean Ecosystem (PACE) Mission",
+      "authors": [
+        "Meister, Gerhard",
+        "Knuble, Joseph J.",
+        "Chemerys, Leland H.",
+        "Choi, Hyeungu",
+        "Collins, Nicholas R.",
+        "Eplee, Robert E.",
+        "Gliese, Ulrik",
+        "Gorman, Eric T.",
+        "Jepsen, Kim",
+        "Kitchen-McKinley, Samuel",
+        "Lee, Shihyan",
+        "Mcintire, Jeffrey W.",
+        "Patt, Frederick S.",
+        "Tse, Bradley C.",
+        "Waluschka, Eugene",
+        "Werdell, P. Jeremy"
+      ],
+      "year": 2022,
+      "journal": "Frontiers in Remote Sensing",
+      "citation_count": 6,
+      "url": "https://doi.org/10.3389/frsen.2022.875863",
+      "abstract": "This paper summarizes the results from the system level test campaign of the Engineering Test Unit (ETU) of the 'Ocean Color Instrument' (OCI), the primary payload of NASA's 'Plankton, Aerosol, Cloud and ocean Ecosystem' (PACE) mission. The main goals of the test campaign were to optimize characterization procedures and evaluate system level performance relative to model predictions. Critical performance parameters such as radiometric gain, signal-to-noise ratio, polarization, instantaneous field-of-view, temperature sensitivity, relative spectral response and stability were evaluated for wavelengths from 600 to 2,260 nm and are in line with expectations. We expect the OCI flight unit to meet the PACE mission performance requirements. Building and testing the ETU has been extremely important for the development of the OCI flight unit (e.g. improved SNR by increasing the aperture, optimized thermal design), and we strongly recommend the inclusion of an ETU in the development of future spaceborne sensors that rely on novel technological designs. ETU testing led to the discovery of a hysteresis issue with the SWIR bands, and a correction algorithm was developed. Also, the coregistration of the SWIR bands relative to each other is worse than expected, but this was discovered too late in the schedule to remediate.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "OCI",
+        "PACE"
+      ],
+      "disciplines": [
+        "Ocean Color",
+        "Aerosols",
+        "Clouds"
+      ],
+      "types": [
+        "Hyperspectral",
+        "Calibration"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.3390/rs17122103",
+      "title": "PhA-MOE: Enhancing Hyperspectral Retrievals for Phytoplankton Absorption Using Mixture-of-Experts",
+      "authors": [
+        "Wang, Weiwei",
+        "Liu, Bingqing",
+        "Gao, Song",
+        "Li, Jiang",
+        "Zhou, Yueling",
+        "Zhang, Songyang",
+        "Ding, Zhi"
+      ],
+      "year": 2025,
+      "journal": "Remote Sensing",
+      "citation_count": 5,
+      "url": "https://doi.org/10.3390/rs17122103",
+      "abstract": "As a key component of inherent optical properties (IOPs) in ocean color remote sensing, phytoplankton absorption coefficient (aphy), especially in hyperspectral, greatly enhances our understanding of phytoplankton community composition (PCC). The recent launches of NASA's hyperspectral missions, such as EMIT and PACE, have generated an urgent need for hyperspectral algorithms for studying phytoplankton. Retrieving aphy from ocean color remote sensing in coastal waters has been extremely challenging due to complex optical properties. Traditional methods often fail under these circumstances, while improved machine-learning approaches are hindered by data scarcity, heterogeneity, and noise from data collection. In response, this study introduces a novel machine learning framework for hyperspectral retrievals of aphy based on the mixture-of-experts (MOEs), named PhA-MOE. Various preprocessing methods for hyperspectral training data are explored, with the combination of robust and logarithmic scalers identified as optimal. The proposed PhA-MOE for aphy prediction is tailored to both past and current hyperspectral missions, including EMIT and PACE. Extensive experiments reveal the importance of data preprocessing and improved performance of PhA-MOE in estimating aphy as well as in handling data heterogeneity. Notably, this study marks the first application of a machine learning-based MOE model to real PACE-OCI hyperspectral imagery, validated using match-up field data. This application enables the exploration of spatiotemporal variations in aphy within an optically complex estuarine environment.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "OCI",
+        "PACE"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
+      "doi": "10.34133/remotesensing.0167",
+      "title": "Potential of NASA's Plankton, Aerosol, Cloud, and Ocean Ecosystem (PACE) Satellite Observations in the Oxygen Bands for Determining Aerosol Layer Height over Ocean",
+      "authors": [
+        "Xu, Xiaoguang",
+        "Chen, Xi",
+        "Wang, Jun",
+        "Remer, Lorraine A."
+      ],
+      "year": 2024,
+      "journal": "Journal of Remote Sensing",
+      "citation_count": 9,
+      "url": "https://doi.org/10.34133/remotesensing.0167",
+      "abstract": "Aerosol layer height (ALH) is an important but uncertain parameter for evaluating the impact of aerosols on weather and climate and for accurate atmospheric correction. This study aims to assess the potential for measuring ALH by the Ocean Color Instrument (OCI) on NASA's Plankton, Aerosol, Cloud, ocean Ecosystem satellite. OCI measures Earth-reflected solar spectrum including reflectance in the oxygen (O2) A and B absorption bands that are invaluable for determining ALH. We assessed the sensitivity and information contained therein in retrieving ALH over the ocean surface by using the radiative transfer simulation of OCI observations in the O2 bands. The capabilities were also demonstrated using hyperspectral data measured by the TROPOspheric Monitoring Instrument (TROPOMI), as spectrally convolved into the OCI bands. Our results indicate that (a) OCI observations in the O2 A band are sensitive to ALH, whereas those around the O2 B band have relatively reduced sensitivity; (b) the most pronounced sensitivity to ALH is found in the 762.5 nm (and 690 nm) around the oxygen A (and B) bands, which are selected for ALH retrievals in this study; and (c) the ALH retrieved from OCI proxy data is in good agreement with the aerosol profile probed by CALIOP lidar. Overall, the ALH retrievals for both smoke and dust events exhibit a root mean square error of 0.49 km and 0.31 km, respectively, for the smoke and dust cases, aligning with the uncertainties of ALH as measured from the concurrent TROPOMI and the Earth Polychromatic Imaging Camera instruments. Therefore, this study suggests from OCI observations that we can generate ALH products with a well-characterized uncertainty. The technique and results presented in this study are suitable to develop a simple but robust ALH algorithm for OCI observations when the data become available.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "OCI",
+        "PACE"
+      ],
+      "disciplines": [
+        "Aerosols"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
+      "doi": "10.5194/amt-15-4859-2022",
+      "title": "Effective uncertainty quantification for multi-angle polarimetric aerosol remote sensing over ocean",
+      "authors": [
+        "Gao, Meng",
+        "Knobelspiesse, Kirk",
+        "Franz, Bryan A.",
+        "Zhai, Peng-Wang",
+        "Sayer, Andrew M.",
+        "Ibrahim, Amir",
+        "Cairns, Brian",
+        "Hasekamp, Otto",
+        "Hu, Yongxiang",
+        "Martins, Vanderlei",
+        "Werdell, P. Jeremy",
+        "Xu, Xiaoguang"
+      ],
+      "year": 2022,
+      "journal": "Atmospheric Measurement Techniques",
+      "citation_count": 14,
+      "url": "https://doi.org/10.5194/amt-15-4859-2022",
+      "abstract": "Multi-angle polarimetric (MAP) measurements can enable detailed characterization of aerosol microphysical and optical properties and improve atmospheric correction in ocean color remote sensing. Advanced retrieval algorithms have been developed to obtain multiple geophysical parameters in the atmosphere─ocean system. Theoretical pixel-wise retrieval uncertainties based on error propagation have been used to quantify retrieval performance and determine the quality of data products. However, standard error propagation techniques in high-dimensional retrievals may not always represent true retrieval errors well due to issues such as local minima and the nonlinear dependence of the forward model on the retrieved parameters near the solution. In this work, we analyze these theoretical uncertainty estimates and validate them using a flexible Monte Carlo approach. The Fast Multi-Angular Polarimetric Ocean coLor (FastMAPOL) retrieval algorithm, based on efficient neural network forward models, is used to conduct the retrievals and uncertainty quantification on both synthetic HARP2 (Hyper-Angular Rainbow Polarimeter 2) and AirHARP (airborne version of HARP2) datasets. In addition, for practical application of the uncertainty evaluation technique in operational data processing, we use the automatic differentiation method to calculate derivatives analytically based on the neural network models. Both the speed and accuracy associated with uncertainty quantification for MAP retrievals are addressed in this study. Pixel-wise retrieval uncertainties are further evaluated for the real AirHARP field campaign data. The uncertainty quantification methods and results can be used to evaluate the quality of data products, as well as guide MAP algorithm development for current and future satellite systems such as NASA's Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) mission.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "HARP2",
+        "PACE"
+      ],
+      "disciplines": [
+        "Aerosols",
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.5194/amt-16-969-2023",
+      "title": "The CHROMA cloud-top pressure retrieval algorithm for the Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) satellite mission",
+      "authors": [
+        "Sayer, A. M.",
+        "Lelli, L.",
+        "Cairns, B.",
+        "van Diedenhoven, B.",
+        "Ibrahim, A.",
+        "Knobelspiesse, K. D.",
+        "Korkin, S.",
+        "Werdell, P. J."
+      ],
+      "year": 2023,
+      "journal": "Atmospheric Measurement Techniques",
+      "citation_count": 15,
+      "url": "https://amt.copernicus.org/articles/16/969/2023/",
+      "abstract": "This paper provides the theoretical basis and simulated retrievals for the Cloud Height Retrieval from O2 Molecular Absorption (CHROMA) algorithm. Simulations are performed for the Ocean Color Instrument (OCI), which is the primary payload on the forthcoming NASA Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) mission, and the Ocean Land Colour Instrument (OLCI) currently flying on the Sentinel 3 satellites. CHROMA is a Bayesian approach which simultaneously retrieves cloud optical thickness (COT), cloud-top pressure and height (CTP and CTH respectively), and (with a significant prior constraint) surface albedo. Simulated retrievals suggest that the sensor and algorithm should be able to meet the PACE mission goal for CTP error, which is ±60 mb for 65 % of opaque (COT ≥3) single-layer clouds on global average. CHROMA will provide pixel-level uncertainty estimates, which are demonstrated to have skill at telling low-error situations from high-error ones. CTP uncertainty estimates are well-calibrated in magnitude, although COT uncertainty is overestimated relative to observed errors. OLCI performance is found to be slightly better than OCI overall, demonstrating that it is a suitable proxy for the latter in advance of PACE's launch. CTP error is only weakly sensitive to correct cloud phase identification or assumed ice crystal habit/roughness. As with other similar algorithms, for simulated retrievals of multi-layer systems consisting of optically thin cirrus clouds above liquid clouds, retrieved height tends to be underestimated because the satellite signal is dominated by the optically thicker lower layer. Total (liquid plus ice) COT also becomes underestimated in these situations. However, retrieved CTP becomes closer to that of the upper ice layer for ice COT ≍3 or higher.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "OCI",
+        "PACE"
+      ],
+      "disciplines": [
+        "Clouds"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.5194/amt-17-7027-2024",
+      "title": "3D cloud masking across a broad swath using multi-angle polarimetry and deep learning",
+      "authors": [
+        "Foley, Sean R.",
+        "Knobelspiesse, Kirk D.",
+        "Sayer, Andrew M.",
+        "Gao, Meng",
+        "Hays, James",
+        "Hoffman, Judy"
+      ],
+      "year": 2024,
+      "journal": "Atmospheric Measurement Techniques",
+      "citation_count": 4,
+      "url": "https://doi.org/10.5194/amt-17-7027-2024",
+      "abstract": "Understanding the 3D structure of clouds is of crucial importance to modeling our changing climate. Both active and passive sensors are restricted to two dimensions: as a cross-section in the active case and an image in the passive case. However, multi-angle sensor configurations contain implicit information about 3D structure, due to parallax and atmospheric path differences. Extracting that implicit information requires computationally expensive radiative transfer techniques. Machine learning, as an alternative, may be able to capture some of the complexity of a full 3D radiative transfer solution with significantly less computational expense. In this work, we develop a machine-learning model that predicts radar-based vertical cloud profiles from multi-angle polarimetric imagery. Notably, these models are trained only on center swath labels but can predict cloud profiles over the entire passive imagery swath. We compare with strong baselines and leverage the information─theoretic nature of machine learning to draw conclusions about the relative utility of various sensor configurations, including spectral channels, viewing angles, and polarimetry. Our experiments show that multi-angle sensors can recover surprisingly accurate vertical cloud profiles, with the skill strongly related to the number of viewing angles and spectral channels, with more angles yielding high performance, and with the oxygen A band strongly influencing skill. A relatively simple convolutional neural network shows nearly identical performance to the much more complicated U-Net architecture. The model also demonstrates relatively lower skill for multilayer clouds, horizontally small clouds, and low-altitude clouds over land, while being surprisingly accurate for tall cloud systems. These findings have promising implications for the utility of multi-angle sensors on Earth-observing systems, such as NASA's Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) and Atmosphere Observing System (AOS), and encourage future applications of computer vision to atmospheric remote sensing.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "HARP2"
+      ],
+      "disciplines": [
+        "Clouds"
+      ],
+      "types": [
+        "Polarimetry"
+      ],
+      "launch_period": "pre-launch"
+    }
+  ]
+}

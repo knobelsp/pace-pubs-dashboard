@@ -12,6 +12,7 @@ from .dedupe import normalize_doi
 import shutil
 import datetime
 import pathlib
+import re
 
 def sanitize_bibtex_value(text):
     """
@@ -107,3 +108,33 @@ def set_default_field(entry, field_name, value):
     """Set a field only if it isn't already present (don't clobber existing data)."""
     if field_name not in entry or not entry[field_name]:
         entry[field_name] = value
+
+def parse_authors(entry):
+    """Split a BibTeX 'author' field ('A and B and C') into a list."""
+    raw = entry.get("author", "")
+    if not raw:
+        return []
+    return [a.strip() for a in raw.split(" and ") if a.strip()]
+
+
+def strip_html_tags(text):
+    """
+    Clean up HTML/XML-like markup sometimes present in SciX abstract
+    text. Handles the common '<SUP>o</SUP>' pattern (superscript 'o'
+    used to represent a degree symbol) by converting it to a literal
+    '°' character, then strips any remaining tags generically.
+
+    This is a simple pattern-based cleaner, not a full HTML parser -
+    sufficient for the limited markup SciX abstracts typically contain,
+    but may not catch every possible encoding quirk.
+    """
+    if not text:
+        return text
+
+    # specific known pattern: superscript 'o' -> degree symbol
+    text = re.sub(r'<SUP>\s*o\s*</SUP>', '°', text, flags=re.IGNORECASE)
+
+    # generic fallback: strip any remaining tags
+    text = re.sub(r'<[^>]+>', '', text)
+
+    return text

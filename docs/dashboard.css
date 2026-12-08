@@ -1,0 +1,96 @@
+#filter-panel {
+  background-color: #f7f7f7;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+}
+
+.filter-group {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filter-label {
+  font-weight: bold;
+  width: 130px;
+  flex-shrink: 0;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-button {
+  padding: 4px 10px;
+  border: 1px solid #999;
+  border-radius: 14px;
+  background-color: white;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.filter-button:hover {
+  background-color: #eee;
+}
+
+.filter-button.active {
+  background-color: #2a6fdb;
+  color: white;
+  border-color: #2a6fdb;
+}
+
+#author-search {
+  padding: 4px 8px;
+  border: 1px solid #999;
+  border-radius: 4px;
+  width: 220px;
+}
+
+.small-button {
+  margin-left: 6px;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+
+#clear-all-filters {
+  padding: 5px 12px;
+  cursor: pointer;
+  background-color: #eee;
+  border: 1px solid #999;
+  border-radius: 4px;
+}
+
+#clear-all-filters:hover {
+  background-color: #ddd;
+}
+
+#pub-table th:nth-child(1),  /* Citations */
+#pub-table td:nth-child(1) {
+  width: 8%;
+}
+
+#pub-table th:nth-child(2),  /* Year */
+#pub-table td:nth-child(2) {
+  width: 7%;
+}
+
+#pub-table th:nth-child(3),  /* First Author */
+#pub-table td:nth-child(3) {
+  width: 15%;
+  white-space: nowrap;
+}
+
+#pub-table th:nth-child(4),  /* Title */
+#pub-table td:nth-child(4) {
+  width: auto;
+}
+
+#pub-table th:nth-child(5),  /* Journal */
+#pub-table td:nth-child(5) {
+  width: 20%;
+}
