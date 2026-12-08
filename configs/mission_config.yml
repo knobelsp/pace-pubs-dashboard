@@ -1,0 +1,5 @@
+# configs/mission_config.yml
+# Key mission dates used for classification logic.
+
+pace:
+  data_release_date: "2024-04-01"   # ISO format YYYY-MM-DD

@@ -1,0 +1,30 @@
+# configs/search_terms.yml
+# Each entry represents one "instrument/concept" to tag and search for.
+# 'acronym' is the short form; 'full' is a list of one or more full-name
+# variants (SPEXone has two known full-name variants in the literature).
+
+terms:
+  - acronym: "PACE"
+    full:
+      - "Plankton, Aerosol, Cloud, ocean Ecosystem"
+
+  - acronym: "OCI"
+    full:
+      - "Ocean Color Instrument"
+
+  - acronym: "HARP2"
+    full:
+      - "Hyper-Angular Rainbow Polarimeter"
+
+  - acronym: "SPEXone"
+    full:
+      - "Spectrometer for Planetary Exploration"
+      - "Spectro-Polarimeter for Planetary Exploration"
+
+  - acronym: "PACE-PAX"
+    full:
+      - "PACE Postlaunch Airborne Experiment"
+
+  - acronym: "PVST"
+    full:
+      - "PACE Validation Science Team"

@@ -1,0 +1,39 @@
+instruments:
+  - PACE
+  - OCI
+  - SPEXone
+  - HARP2
+
+disciplines:
+  - Ocean Color
+  - Aerosols
+  - Clouds
+  - Terrestrial
+  - Atmospheric Correction
+  - Trace gases
+
+types:
+  - Hyperspectral
+  - Polarimetry
+  - Field Data
+  - Validation
+  - Modeling
+  - Calibration
+  - Engineering
+
+# Maps a matched search-term acronym (from search_terms.yml) to the
+# instrument tag(s) it should additionally suggest. "PACE" itself is
+# always included automatically regardless of this mapping, since
+# every OCI/SPEXone/HARP2 paper is inherently also a PACE paper.
+acronym_instrument_map:
+  OCI: [OCI]
+  HARP2: [HARP2]
+  SPEXone: [SPEXone]
+  PACE-PAX: []
+  PVST: []
+
+# Maps a matched search-term acronym to type/purpose tag(s) it should
+# suggest, based on what that acronym inherently implies.
+acronym_type_map:
+  PACE-PAX: [Field Data, Validation]
+  PVST: [Validation]

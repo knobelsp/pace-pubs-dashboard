@@ -1,0 +1,1976 @@
+[
+  {
+    "doi": "10.1016/j.jag.2025.105032",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1016/j.jqsrt.2019.02.006",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [
+      "Aerosols"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1016/j.jqsrt.2021.107515",
+    "instruments": [
+      "PACE",
+      "SPEXone",
+      "HARP2"
+    ],
+    "disciplines": [
+      "Aerosols",
+      "Atmospheric Correction",
+      "Ocean Color"
+    ],
+    "types": [
+      "Field Data"
+    ],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1016/j.jqsrt.2026.109853",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1016/j.jqsrt.2026.109940",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1016/j.jqsrt.2026.110007",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1016/j.measurement.2026.123365",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1016/j.pocean.2018.01.001",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1016/j.rse.2019.111228",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1016/j.rse.2020.112179",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [
+      "Aerosols"
+    ],
+    "types": [
+      "Polarimetry",
+      "Hyperspectral"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1016/j.rse.2025.114647",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1016/j.rse.2026.115327",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1016/j.rse.2026.115603",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1016/j.scitotenv.2025.179801",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1016/j.scitotenv.2025.180313",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1029/2024eo240054",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1029/2024gl113525",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1029/2025ea004855",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1029/2025ea004881",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1029/2026gl122098",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1029/2026gl122271",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1029/2026gl124546",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1080/01431161.2025.2596811",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1080/2150704x.2023.2294746",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1080/2150704x.2025.2470905",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1080/2150704x.2026.2673540",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1088/1748-9326/addfef",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1088/2752-5295/aeae63",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/aero.2019.8742017",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/aero47225.2020.9172326",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/aero63441.2025.11068421",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/aero63441.2025.11068488",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/iccit68739.2025.11491134",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/igarss.2017.8126990",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/igarss52108.2023.10281727",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/igarss52108.2023.10281729",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/jstars.2026.3723474",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/lagirs68367.2025.11414768",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/lgrs.2025.3587584",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/migars72065.2026.11688462",
+    "instruments": [
+      "HARP2",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/migars72065.2026.11688900",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/sieds55548.2022.9799366",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/tgrs.2024.3383812",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [
+      "Ocean Color",
+      "Aerosols",
+      "Clouds",
+      "Terrestrial",
+      "Atmospheric Correction",
+      "Trace gases"
+    ],
+    "types": [
+      "Calibration"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1109/tgrs.2026.3695813",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/tgrs.2026.3702267",
+    "instruments": [
+      "HARP2",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1109/whispers69515.2025.11501624",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1111/1462-2920.70416",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1111/gcb.70869",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/1.jrs.12.042608",
+    "instruments": [
+      "PACE",
+      "OCI",
+      "SPEXone",
+      "HARP2"
+    ],
+    "disciplines": [
+      "Aerosols"
+    ],
+    "types": [
+      "Polarimetry",
+      "Hyperspectral"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1117/1.jrs.20.024504",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2229891",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2307253",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2308016",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2320654",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2528533",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2530729",
+    "instruments": [
+      "OCI",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2532782",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2535940",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [
+      "Aerosols",
+      "Ocean Color"
+    ],
+    "types": [
+      "Polarimetry",
+      "Hyperspectral",
+      "Field Data"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1117/12.2535942",
+    "instruments": [
+      "HARP2",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2550820",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2558562",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [
+      "Aerosols"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1117/12.2569290",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2569293",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2594029",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2594239",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2599475",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2599531",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2622484",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2631201",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2632640",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2633631",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2677463",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2677522",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2678195",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2684367",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2684431",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2690835",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.2690892",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3027254",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3027461",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3027692",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3028084",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3031658",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3033581",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3033680",
+    "instruments": [
+      "HARP2",
+      "PACE"
+    ],
+    "disciplines": [
+      "Aerosols",
+      "Clouds"
+    ],
+    "types": [
+      "Calibration",
+      "Polarimetry"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1117/12.3033830",
+    "instruments": [
+      "PACE",
+      "OCI",
+      "SPEXone",
+      "HARP2"
+    ],
+    "disciplines": [
+      "Ocean Color",
+      "Clouds",
+      "Aerosols",
+      "Terrestrial"
+    ],
+    "types": [
+      "Field Data",
+      "Validation",
+      "Hyperspectral",
+      "Polarimetry",
+      "Calibration"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1117/12.3033832",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3033843",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3034008",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3034032",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3039149",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3040408",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3042122",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3042246",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3049368",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3055435",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3064327",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3072494",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3072749",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3095069",
+    "instruments": [
+      "HARP2",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3096449",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1117/12.3114514",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1126/science.ado5310",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1175/bams-d-18-0056.1",
+    "instruments": [
+      "PACE",
+      "OCI",
+      "SPEXone",
+      "HARP2"
+    ],
+    "disciplines": [
+      "Ocean Color",
+      "Aerosols",
+      "Clouds",
+      "Terrestrial"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Polarimetry"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1364/oe.398127",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.1364/oe.405871",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1364/oe.408467",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1364/oe.426246",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1364/oe.522794",
+    "instruments": [
+      "HARP2",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1364/oe.529906",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1364/oe.560696",
+    "instruments": [
+      "HARP2",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1364/oe.568441",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1364/oe.607432",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.1364/oe.609016",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/feart.2019.00054",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Modeling"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.3389/feart.2019.00100",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Aerosols",
+      "Ocean Color",
+      "Atmospheric Correction"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Polarimetry"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.3389/feart.2019.00145",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [
+      "Ocean Color",
+      "Aerosols",
+      "Atmospheric Correction"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Polarimetry"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.3389/feart.2019.00152",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/feart.2019.00283",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/fenvs.2019.00094",
+    "instruments": [
+      "PACE",
+      "SPEXone",
+      "HARP2"
+    ],
+    "disciplines": [
+      "Aerosols"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.3389/frsen.2021.757832",
+    "instruments": [
+      "HARP2",
+      "PACE"
+    ],
+    "disciplines": [
+      "Aerosols"
+    ],
+    "types": [
+      "Polarimetry",
+      "Field Data"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.3389/frsen.2021.791130",
+    "instruments": [
+      "PACE",
+      "HARP2"
+    ],
+    "disciplines": [
+      "Clouds"
+    ],
+    "types": [
+      "Polarimetry",
+      "Modeling"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.3389/frsen.2022.840188",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [
+      "Ocean Color",
+      "Aerosols",
+      "Atmospheric Correction"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Polarimetry",
+      "Modeling"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.3389/frsen.2022.875863",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [
+      "Ocean Color",
+      "Aerosols",
+      "Clouds"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Calibration"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.3389/frsen.2023.1060908",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/frsen.2023.1174672",
+    "instruments": [
+      "HARP2",
+      "OCI",
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/frsen.2024.1333851",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/frsen.2024.1369769",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/frsen.2024.1373540",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/frsen.2024.1474600",
+    "instruments": [
+      "HARP2",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/frsen.2025.1670390",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/frsen.2025.1710909",
+    "instruments": [
+      "HARP2",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/frsen.2026.1819365",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3389/frsen.2026.2026251",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3390/rs16071238",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3390/rs16111851",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3390/rs16214032",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3390/rs17122103",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.3390/rs18081168",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [
+      "Field Data",
+      "Validation"
+    ],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.3390/rs18142332",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.34133/remotesensing.0167",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [
+      "Aerosols"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.34133/remotesensing.1040",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.5194/acp-26-16067-2026",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.5194/amt-15-4859-2022",
+    "instruments": [
+      "HARP2",
+      "PACE"
+    ],
+    "disciplines": [
+      "Aerosols",
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.5194/amt-16-5749-2023",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "pre-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.5194/amt-16-969-2023",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [
+      "Clouds"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.5194/amt-17-6769-2024",
+    "instruments": [
+      "HARP2",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.5194/amt-17-7027-2024",
+    "instruments": [
+      "PACE",
+      "HARP2"
+    ],
+    "disciplines": [
+      "Clouds"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.5194/amt-18-2447-2025",
+    "instruments": [
+      "HARP2",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.5194/amt-18-6681-2025",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.5194/egusphere-egu24-12965",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "unknown",
+    "status": "pending",
+    "date_reviewed": null
+  },
+  {
+    "doi": "10.5670/oceanog.2026.e111",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [],
+    "types": [],
+    "launch_period": "post-launch",
+    "status": "pending",
+    "date_reviewed": null
+  }
+]
