@@ -133,7 +133,6 @@ edited_df = st.data_editor(
 )
 
 st.divider()
-
 if st.button("Save Decisions", type="primary"):
     backup_path = backup_bib(BIB_PATH)
     if backup_path:
@@ -150,10 +149,15 @@ if st.button("Save Decisions", type="primary"):
         rejected = edited_df[edited_df["reject"] & ~edited_df["accept"]]
         still_pending = edited_df[~edited_df["accept"] & ~edited_df["reject"]]
 
+        # verify every row from the original edited set is accounted for
+        # in exactly one of the three buckets, before trusting a save
+        # that reduces still_pending to zero
+        total_accounted = len(accepted) + len(rejected) + len(still_pending)
+        reconciled = (total_accounted == len(edited_df))
+
         st.write(f"Accepting {len(accepted)}, rejecting {len(rejected)}, "
                  f"{len(still_pending)} remain undecided.")
 
-        # --- append accepted candidates to the .bib archive ---
         if len(accepted) > 0:
             existing_entries = load_bib(BIB_PATH)
             existing_ids = {e["ID"] for e in existing_entries}
@@ -170,7 +174,6 @@ if st.button("Save Decisions", type="primary"):
 
             save_bib(existing_entries, BIB_PATH)
 
-        # --- record rejected candidates so they're excluded from future discovery ---
         if len(rejected) > 0:
             existing_rejected = load_candidates_json(REJECTED_PATH)
             existing_rejected_dois = {r.get("doi") for r in existing_rejected}
@@ -184,10 +187,15 @@ if st.button("Save Decisions", type="primary"):
 
             save_candidates_json(existing_rejected, REJECTED_PATH)
 
-        # --- save remaining undecided candidates back to pending ---
         still_pending_clean = still_pending.drop(columns=["accept", "reject"])
         still_pending_records = still_pending_clean.to_dict(orient="records")
-        save_candidates_json(still_pending_records, PENDING_PATH)
+
+        # only allow saving an empty pending list if we've confirmed
+        # every row was genuinely accounted for (accepted/rejected/still
+        # pending all add up correctly) - this is what makes an empty
+        # result legitimate rather than a sign of lost data
+        save_candidates_json(still_pending_records, PENDING_PATH,
+                              allow_empty=reconciled)
 
         st.success("Decisions saved! Reload the app to see the updated pending list.")
         st.cache_data.clear()

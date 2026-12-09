@@ -17119,5 +17119,147 @@
     "title": "Miniaturisation of imaging spectrometer for planetary exploration",
     "reason": "removed during categorization review",
     "date_removed": "2026-12-09"
+  },
+  {
+    "doi": "10.1002/2017jc012844",
+    "title": "Revisiting Ocean Color algorithms for chlorophyll a and particulate organic carbon in the Southern Ocean using biogeochemical floats",
+    "author": [
+      "Haëntjens, Nils",
+      "Boss, Emmanuel",
+      "Talley, Lynne D."
+    ],
+    "year": "2017",
+    "journal": "Journal of Geophysical Research (Oceans)",
+    "abstract": "The Southern Ocean (SO) ecosystem plays a key role in the carbon cycle by sinking a major part (43%) of the ocean uptake of anthropogenic CO<SUB>2</SUB>, and being an important source of nutrients for primary producers. However, undersampling of SO biogeochemical properties limits our understanding of the mechanisms taking place in this remote area. The Southern Ocean Carbon and Climate Observations and Modeling (SOCCOM) project has been deploying a large number of autonomous biogeochemical floats to study the SO (as of December 2016, 74 floats out of 200 have been deployed). SOCCOM floats measurements can be used to extend remote sensing chlorophyll a (chl a) and particulate organic carbon (POC) products under clouds or during the polar night as well as adding the depth dimension to the satellite-based view of the SO. Chlorophyll a concentrations measured by a sensor embedded on the floats and POC concentrations derived from backscattering coefficients were calibrated with samples collected during the floats' deployment cruise. Float chl a and POC were compared with products derived from observations of MODIS and VIIRS sensors. We find the Ocean Color Index (OCI) global algorithm to agree well with the matchups (within 9%, on average, for the Visible Infrared Imaging Radiometer Suite (VIIRS) and 12%, on average, for the Moderate Resolution Imaging Spectroradiometer Aqua (MODIS)). SO-specific algorithms estimating chl a are offset by ∼45% south of the Sea Ice Extent Front (∼60°S). In addition, POC estimates based on floats agree well with NASA's POC algorithm.",
+    "url": "https://doi.org/10.1002/2017jc012844",
+    "citation_count": 93,
+    "matched_terms": [
+      "OCI"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "pre-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.5194/gmd-14-27-2021",
+    "title": "Development of an Ozone Monitoring Instrument (OMI) aerosol index (AI) data assimilation scheme for aerosol modeling over bright surfaces ─ a step toward direct radiance assimilation in the UV spectrum",
+    "author": [
+      "Zhang, Jianglong",
+      "Spurr, Robert J. D.",
+      "Reid, Jeffrey S.",
+      "Xian, Peng",
+      "Colarco, Peter R.",
+      "Campbell, James R.",
+      "Hyer, Edward J.",
+      "Baker, Nancy L."
+    ],
+    "year": "2021",
+    "journal": "Geoscientific Model Development",
+    "abstract": "Using the Vector LInearized Discrete Ordinate Radiative Transfer (VLIDORT) code as the main driver for forward model simulations, a first-of-its-kind data assimilation scheme has been developed for assimilating Ozone Monitoring Instrument (OMI) aerosol index (AI) measurements into the Naval Aerosol Analysis and Predictive System (NAAPS). This study suggests that both root mean square error (RMSE) and absolute errors can be significantly reduced in NAAPS analyses with the use of OMI AI data assimilation when compared to values from NAAPS natural runs. Improvements in model simulations demonstrate the utility of OMI AI data assimilation for aerosol model analysis over cloudy regions and bright surfaces. However, the OMI AI data assimilation alone does not outperform aerosol data assimilation that uses passive-based aerosol optical depth (AOD) products over cloud-free skies and dark surfaces. Further, as AI assimilation requires the deployment of a fully multiple-scatter-aware radiative transfer model in the forward simulations, computational burden is an issue. Nevertheless, the newly developed modeling system contains the necessary ingredients for assimilation of radiances in the ultraviolet (UV) spectrum, and our study shows the potential of direct radiance assimilation at both UV and visible spectrums, possibly coupled with AOD assimilation, for aerosol applications in the future. Additional data streams can be added, including data from the TROPOspheric Monitoring Instrument (TROPOMI), the Ozone Mapping and Profiler Suite (OMPS), and eventually the Plankton, Aerosol, Cloud and ocean Ecosystem (PACE) mission.",
+    "url": "https://doi.org/10.5194/gmd-14-27-2021",
+    "citation_count": 12,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "pre-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.1016/j.orggeochem.2026.105341",
+    "title": "PCA-derived geochemical proxies and hierarchical classification of Gifhorn Trough oils in the Lower Saxony Basin",
+    "author": [
+      "Younes, Khaled",
+      "Blumenberg, Martin",
+      "Scheeder, Georg"
+    ],
+    "year": "2027",
+    "journal": "Organic Geochemistry",
+    "abstract": "This study applies an integrated multivariate statistical approach to evaluate the geochemical variability of 28 crude oil samples from the Gifhorn Trough, Lower Saxony Basin, North of Germany. The dataset includes bulk compositional fractions, the Rock-Eval based Oil Composition Index (OCI), biomarker abundance, and molecular maturity and alteration parameters, data which were previously published in Scheeder et al. (2020). Principal component analysis (PCA) was used to reduce data complexity and identify the main geochemical controls on oil composition. The first two principal components (PCs) explain 76.98% of the total variance, with PC1 accounting for 61.55% and PC2 for 15.43%. PC1 defines a dominant maturity--composition trend, characterized by increasing OCI, abundances of saturated hydrocarbons, molecular Ts/(Ts + Tm)-, TeMNr-, TAI-ratios, and decreasing biomarker abundance. PC2 reflects a secondary degradation--alteration trend controlled mainly by sterane isomerization ratios, Pr/n-C<SUB>17</SUB> ratios, and relative enrichment of aromatic hydrocarbons. The distribution of sterane loadings across both components indicates variability not fully represented by the dominant maturity--composition gradient, without establishing direct sterane biodegradation. Based on these patterns, two simplified geochemical indices were developed: the Maturity--Composition Proxy (MCP) and the Degradation--Alteration Proxy (DAP). MCP shows a very strong correlation with PC1 (R<SUP>2</SUP> = 98.60%), whereas DAP strongly reproduces PC2 (R<SUP>2</SUP> = 92.97%), confirming that the proxies preserve the dominant multivariate structure of the dataset. Agglomerative hierarchical clustering (AHC), performed on normalized PC1--PC2 scores, further classified the oils into geochemically meaningful groups. The five-class solution explains 84.46% of between-class variance and separates low/intermediate, moderate, highly mature, heavy/polar, and biodegraded/degradation--alteration oils. Overall, the combined PCA--proxy--AHC workflow extends the interpretation given in Scheeder et al. (2020) provides a robust framework for distinguishing maturity-driven evolution from secondary alteration effects in petroleum geochemical datasets, while offering practical indices for sample comparison, classification, and interpretation in similar petroleum systems, where overlapping geochemical processes commonly complicate conventional hydrocarbon analysis.",
+    "url": "https://doi.org/10.1016/j.orggeochem.2026.105341",
+    "citation_count": 0,
+    "matched_terms": [
+      "OCI"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "post-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.1016/j.scs.2026.108073",
+    "title": "Scaling urban residential energy retrofits under uncertainty: A simulation-based probabilistic decision-support framework for lenders, owners, and policymakers",
+    "author": [
+      "Jadidi, Hossein",
+      "Eicker, Ursula"
+    ],
+    "year": "2026",
+    "journal": "Sustainable Cities and Society",
+    "abstract": "Energy retrofits of existing urban residential buildings are deployed too slowly to close the gap between technical potential and climate-policy ambition. One reason is that retrofit viability is judged using single-point metrics that obscure performance uncertainty. Capital providers, building owners, and policymakers consequently face different risks: a retrofit may be bankable, with reliable savings sufficient to service debt, yet remain un-adoptable because the owner's residual investment risk is too high. This study presents a probabilistic decision-support framework integrating building-performance simulation, Monte Carlo uncertainty quantification, Bayesian updating of the pre-retrofit baseline against observed consumption, and probabilistic cash-flow analysis. Rather than evaluating fixed financing products, the framework maps outcomes across a continuous interest-rate--term design space and answers one question for each actor: how much of the retrofit cost reliable savings can finance at the lender's risk appetite (bankability), how likely the owner is to recover the investment at their reliability target (adoptability), and how much policy support would close the remaining gap. Financing offers, from conventional debt to public and property-linked (PACE) loans, can be compared on a common risk basis and re-evaluated whenever thresholds, incentives or products change. The framework is demonstrated on a New York City mid-rise apartment archetype across five pre-retrofit consumption levels, represented by synthetic observations because utility bills are unavailable. Under base-case assumptions, savings finance a substantial share of the cost, yet no financing product makes the retrofit adoptable with current support, and the support required varies with consumption. Applied to a high-rise archetype to test transferability, the same workflow yields a different, building-specific outcome, confirming that viability must be evaluated for each building and retrofit package. The framework thus gives lenders, owners, and policymakers a common, building-specific basis for sizing loans, judging investment risk and targeting support across urban building stocks.",
+    "url": "https://doi.org/10.1016/j.scs.2026.108073",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "post-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.1016/j.rse.2023.113706",
+    "title": "A hyperspectral inversion framework for estimating absorbing inherent optical properties and biogeochemical parameters in inland and coastal waters",
+    "author": [
+      "O'Shea, Ryan E.",
+      "Pahlevan, Nima",
+      "Smith, Brandon",
+      "Boss, Emmanuel",
+      "Gurlin, Daniela",
+      "Alikas, Krista",
+      "Kangro, Kersti",
+      "Kudela, Raphael M.",
+      "Vaičiūtė, Diana"
+    ],
+    "year": "2023",
+    "journal": "Remote Sensing of Environment",
+    "abstract": "The simultaneous remote estimation of biogeochemical parameters (BPs) and inherent optical properties (IOPs) from hyperspectral satellite imagery of globally distributed optically distinct inland and coastal waters is a complex, unsolved, non-unique inverse problem. To tackle this problem, we leverage a machine-learning model termed Mixture Density Networks (MDNs). MDNs outperform operational algorithms by calculating the covariance between the simultaneously estimated products. We train the MDNs on a large (N = 8237) dataset of co-aligned, in situ measured, hyperspectral remote sensing reflectance (R<SUB>rs</SUB>), BPs, and absorbing IOPs from globally representative optically distinct inland and coastal waters. The estimated IOPs include absorption due to phytoplankton (a<SUB>ph</SUB>), chromophoric dissolved organic matter (a<SUB>cdom</SUB>), and non-algal particles (a<SUB>nap</SUB>). The estimated BPs include chlorophyll-a, total suspended solids, and phycocyanin (PC). MDNs dramatically reduce uncertainty in the retrievals, relative to operational algorithms, when using a 50/50 dataset split, where the MDNs are trained on a randomly selected half of the in situ dataset and validated on the other half. Our model is shown to have higher, or equivalent, generalization performance than the calculated operational algorithms available for all BPs and IOPs (except PC) via a leave-one-out cross-validation assessment. The MDNs are sensitive to uncertainties in the hyperspectral satellite R<SUB>rs</SUB>, resulting from instrument noise and atmospheric correction; there is a difference of ∼37.4-62.8% (using median symmetric accuracy) between the MDNs' estimates derived from co-located satellite-derived R<SUB>rs</SUB> and in situ R<SUB>rs</SUB>. Of the IOPs, a<SUB>cdom</SUB> and a<SUB>nap</SUB> are less sensitive to uncertainties in hyperspectral satellite imagery relative to a<SUB>ph</SUB>, with remote estimates of a<SUB>ph</SUB> exhibiting incorrect spectral shape and magnitude relative to in situ measured IOPs. Despite the uncertainties in satellite derived R<SUB>rs</SUB>, the spatial distributions of BPs and IOPs in MDN-derived product maps of Lake Erie and the Curonian Lagoon, based on imagery taken with the Hyperspectral Imager for the Coastal Ocean (HICO) and PRecursore IperSpettrale della Missione Applicativa (PRISMA), are confirmed via co-aligned in situ measurements and agree with the literature's understanding of these well-studied regions. The consistency and accuracy of the model on HICO and PRISMA imagery, despite radiometric uncertainties, demonstrate its applicability to future hyperspectral missions, such as the Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) mission, where the simultaneous estimation model will serve as a key part of phytoplankton community composition analysis.",
+    "url": "https://doi.org/10.1016/j.rse.2023.113706",
+    "citation_count": 35,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "pre-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.1016/j.measurement.2026.123365",
+    "title": "A novel semi-analytical algorithm for estimating particulate organic matter in freshwater lakes using Sentinel-3 OLCI images",
+    "reason": "removed during categorization review",
+    "date_removed": "2026-12-09"
+  },
+  {
+    "doi": "10.1117/12.3042122",
+    "title": "Long-term on-orbit performance of the VIIRS on Suomi NPP, NOAA-20, and NOAA-21 in reference to partner missions",
+    "reason": "removed during categorization review",
+    "date_removed": "2026-12-09"
   }
 ]
