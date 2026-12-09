@@ -1,0 +1,85 @@
+# PACE Publications Dashboard
+
+A bibliometric tracking tool for the NASA PACE (Plankton, Aerosol, Cloud,
+ocean Ecosystem) mission. This project discovers, curates, categorizes,
+and displays peer-reviewed publications associated with the PACE mission
+and its instruments (OCI, HARP2, SPEXone).
+
+**Live dashboard:** https://knobelsp.github.io/pace-pubs-dashboard/
+
+## What this project does
+
+1. **Discovers** candidate publications by searching the [NASA SciX](https://scixplorer.org)
+   literature database for mission- and instrument-related terms
+2. **Filters** out non-article records (datasets, conference abstracts,
+   preprints, etc.) and anything published before 2015
+3. Provides a **manual review interface** (built with Streamlit) to
+   accept or reject discovered candidates
+4. Provides a **secondary categorization interface** to tag each accepted
+   publication by instrument, scientific discipline, type/purpose, and
+   pre-/post-launch status
+5. **Computes bibliometric statistics**, including an overall mission-level
+   h-index (and per-filter h-index, computed live in the dashboard)
+6. **Displays results** in an interactive, sortable, filterable dashboard,
+   with export to BibTeX, RIS, and plain-text citation list formats
+
+## Repository structure
+pace-pubs-dashboard/
+├── configs/
+│   ├── search_terms.yml        # PACE-related search terms/acronyms
+│   ├── mission_config.yml      # mission data-release date (for pre/post-launch classification)
+│   └── categories.yml          # instrument/discipline/type category options
+├── data/
+│   ├── pace_publications.bib   # curated archive of accepted publications
+│   ├── categorized_publications.json  # instrument/discipline/type/launch-period tags
+│   ├── candidates_pending.json # discovered candidates awaiting review (gitignored)
+│   └── candidates_rejected.json # rejected candidates, excluded from future discovery (gitignored)
+├── src/pacepubs/                # core Python package
+│   ├── query_scix.py           # SciX API search and lookup functions
+│   ├── bibtex_io.py            # .bib read/write, backup, sanitization
+│   ├── categorize_io.py        # categorization JSON read/write
+│   ├── candidates_io.py        # candidate JSON read/write
+│   ├── dedupe.py               # DOI normalization and deduplication
+│   ├── classify.py             # term-matching and launch-period classification
+│   ├── metrics.py              # h-index calculation
+│   └── config.py               # YAML config loading
+├── scripts/
+│   ├── discover_candidates.py  # B1: search SciX for new candidate publications
+│   ├── review_candidates.py    # B1: Streamlit app to accept/reject candidates
+│   ├── categorize_publications.py  # B3: Streamlit app to categorize accepted publications
+│   ├── refresh_citations.py    # B2: update citation counts for accepted publications
+│   └── build_dashboard_data.py # builds docs/data.json for the public dashboard
+└── docs/                        # static dashboard, served via GitHub Pages
+├── index.html
+├── dashboard.css
+├── dashboard.js
+└── data.json                # generated snapshot (see "Updating the dashboard" below)
+
+## Setup
+
+### Requirements
+- Python 3.13 (or similar)
+- A [NASA SciX](https://scixplorer.org) API token (free account required)
+
+### Installation
+```bash
+conda create -n pacepubs python=3.13
+conda activate pacepubs
+pip install -e .
+
+
+##Configuration
+Create a .env file in the project root (see .env.example):
+SCIX_API_TOKEN=your_token_here
+
+##Usage: updating the publication archive
+These scripts are run locally and are not part of the public dashboard
+itself - they maintain the underlying data that the dashboard displays.
+
+###1. Discover new candidate publications
+python scripts/discover_candidates.py
+
+Searches SciX for all configured terms, excluding already-accepted and
+previously-rejected DOIs. Results are written to data/candidates_pending.json.
+
+

@@ -17101,5 +17101,23 @@
     "title": "Polarized Radiative Transfer Simulations: A Tutorial Review and Upgrades of the Vector Discrete Ordinate Radiative Transfer Computational Tool",
     "reason": "removed during categorization review",
     "date_removed": "2026-12-08"
+  },
+  {
+    "doi": "10.1117/12.2320654",
+    "title": "Hawkeye ocean color instrument: performance summary",
+    "reason": "removed during categorization review",
+    "date_removed": "2026-12-09"
+  },
+  {
+    "doi": "10.5194/egusphere-egu24-12965",
+    "title": "Evaluating Droplet Size Distribution Evolution in Aerosol-constrained Simulations of Tropical Cumulus Congestus against Airborne Polarimetry Observations",
+    "reason": "removed during categorization review",
+    "date_removed": "2026-12-09"
+  },
+  {
+    "doi": "10.1117/12.2308016",
+    "title": "Miniaturisation of imaging spectrometer for planetary exploration",
+    "reason": "removed during categorization review",
+    "date_removed": "2026-12-09"
   }
 ]

@@ -2,13 +2,18 @@
   {
     "doi": "10.1016/j.jag.2025.105032",
     "instruments": [
-      "PACE"
+      "PACE",
+      "OCI"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1016/j.jqsrt.2019.02.006",
@@ -44,8 +49,8 @@
       "Field Data"
     ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1016/j.jqsrt.2026.109853",
@@ -77,11 +82,16 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Trace gases"
+    ],
+    "types": [
+      "Modeling",
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1016/j.measurement.2026.123365",
@@ -113,13 +123,18 @@
   {
     "doi": "10.1016/j.rse.2019.111228",
     "instruments": [
-      "PACE"
+      "PACE",
+      "OCI"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1016/j.rse.2020.112179",
@@ -146,11 +161,15 @@
       "PACE",
       "SPEXone"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1016/j.rse.2026.115327",
@@ -158,11 +177,15 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1016/j.rse.2026.115603",
@@ -182,11 +205,15 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1016/j.scitotenv.2025.180313",
@@ -194,11 +221,16 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Modeling",
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1029/2024eo240054",
@@ -217,22 +249,33 @@
       "PACE",
       "SPEXone"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Aerosols"
+    ],
+    "types": [
+      "Validation",
+      "Polarimetry"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1029/2025ea004855",
     "instruments": [
-      "PACE"
+      "PACE",
+      "OCI"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Modeling"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1029/2025ea004881",
@@ -252,11 +295,15 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1029/2026gl122271",
@@ -264,11 +311,15 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1029/2026gl124546",
@@ -315,11 +366,15 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Terrestrial"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1080/2150704x.2026.2673540",
@@ -338,11 +393,15 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Trace gases"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1088/2752-5295/aeae63",
@@ -377,24 +436,35 @@
       "SPEXone"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Engineering",
+      "Calibration",
+      "Polarimetry",
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1109/aero63441.2025.11068421",
     "instruments": [
-      "HARP2",
       "OCI",
-      "PACE",
-      "SPEXone"
+      "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color",
+      "Aerosols",
+      "Clouds"
+    ],
+    "types": [
+      "Engineering",
+      "Calibration",
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1109/aero63441.2025.11068488",
@@ -448,10 +518,13 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Engineering",
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1109/jstars.2026.3723474",
@@ -482,11 +555,15 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Terrestrial"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1109/migars72065.2026.11688462",
@@ -514,13 +591,21 @@
   {
     "doi": "10.1109/sieds55548.2022.9799366",
     "instruments": [
-      "PACE"
+      "PACE",
+      "OCI",
+      "SPEXone",
+      "HARP2"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Aerosols"
+    ],
+    "types": [
+      "Polarimetry",
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1109/tgrs.2024.3383812",
@@ -593,13 +678,25 @@
   {
     "doi": "10.1111/gcb.70869",
     "instruments": [
-      "PACE"
+      "PACE",
+      "OCI",
+      "SPEXone",
+      "HARP2"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color",
+      "Terrestrial",
+      "Aerosols",
+      "Clouds",
+      "Trace gases"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Polarimetry"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/1.jrs.12.042608",
@@ -635,41 +732,24 @@
   {
     "doi": "10.1117/12.2229891",
     "instruments": [
-      "PACE"
+      "PACE",
+      "OCI"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Aerosols",
+      "Atmospheric Correction",
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.2307253",
     "instruments": [
-      "PACE"
-    ],
-    "disciplines": [],
-    "types": [],
-    "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
-  },
-  {
-    "doi": "10.1117/12.2308016",
-    "instruments": [
-      "PACE",
-      "SPEXone"
-    ],
-    "disciplines": [],
-    "types": [],
-    "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
-  },
-  {
-    "doi": "10.1117/12.2320654",
-    "instruments": [
-      "OCI",
       "PACE"
     ],
     "disciplines": [],
@@ -753,10 +833,13 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Calibration",
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.2558562",
@@ -777,13 +860,18 @@
   {
     "doi": "10.1117/12.2569290",
     "instruments": [
-      "PACE"
+      "PACE",
+      "OCI"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Hyperspectral",
+      "Calibration",
+      "Engineering"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.2569293",
@@ -804,10 +892,14 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Calibration",
+      "Engineering",
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.2594239",
@@ -816,10 +908,14 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Calibration",
+      "Engineering",
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.2599475",
@@ -836,27 +932,35 @@
   {
     "doi": "10.1117/12.2599531",
     "instruments": [
-      "HARP2",
-      "OCI",
       "PACE",
       "SPEXone"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Calibration",
+      "Engineering",
+      "Polarimetry"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.2622484",
     "instruments": [
-      "PACE"
+      "PACE",
+      "SPEXone",
+      "HARP2"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.2631201",
@@ -865,10 +969,14 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Engineering",
+      "Calibration",
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.2632640",
@@ -889,10 +997,14 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Calibration",
+      "Engineering",
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.2677463",
@@ -901,10 +1013,13 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Hyperspectral",
+      "Calibration"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.2677522",
@@ -925,10 +1040,13 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Hyperspectral",
+      "Calibration"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.2684367",
@@ -1010,11 +1128,16 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Calibration"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.3028084",
@@ -1023,10 +1146,13 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "types": [
+      "Hyperspectral",
+      "Calibration"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.3031658",
@@ -1035,10 +1161,13 @@
       "SPEXone"
     ],
     "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "types": [
+      "Polarimetry",
+      "Calibration"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.3033581",
@@ -1046,11 +1175,16 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Calibration",
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.3033680",
@@ -1102,10 +1236,14 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "types": [
+      "Calibration",
+      "Engineering",
+      "Hyperspectral"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.3033843",
@@ -1114,23 +1252,32 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "types": [
+      "Hyperspectral",
+      "Calibration",
+      "Engineering"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.3034008",
     "instruments": [
       "HARP2",
-      "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Clouds",
+      "Aerosols"
+    ],
+    "types": [
+      "Polarimetry",
+      "Calibration"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.3034032",
@@ -1197,11 +1344,15 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Atmospheric Correction"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.3055435",
@@ -1233,11 +1384,16 @@
       "PACE",
       "SPEXone"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Aerosols",
+      "Ocean Color"
+    ],
+    "types": [
+      "Engineering"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1117/12.3072749",
@@ -1343,23 +1499,35 @@
     "instruments": [
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Polarimetry",
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1364/oe.408467",
     "instruments": [
       "PACE",
-      "SPEXone"
+      "SPEXone",
+      "HARP2"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Atmospheric Correction",
+      "Aerosols",
+      "Ocean Color"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1364/oe.426246",
@@ -1367,11 +1535,17 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Modeling",
+      "Field Data",
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1364/oe.522794",
@@ -1380,11 +1554,16 @@
       "PACE",
       "SPEXone"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Aerosols",
+      "Ocean Color"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1364/oe.529906",
@@ -1392,11 +1571,15 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1364/oe.560696",
@@ -1405,11 +1588,15 @@
       "PACE",
       "SPEXone"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1364/oe.568441",
@@ -1429,11 +1616,16 @@
       "PACE",
       "SPEXone"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color",
+      "Aerosols"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.1364/oe.609016",
@@ -1510,22 +1702,31 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Aerosols"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.3389/feart.2019.00283",
     "instruments": [
-      "PACE"
+      "PACE",
+      "OCI"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.3389/fenvs.2019.00094",
@@ -1626,11 +1827,15 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.3389/frsen.2023.1174672",
@@ -1640,11 +1845,17 @@
       "PACE",
       "SPEXone"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Aerosols",
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Polarimetry"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.3389/frsen.2024.1333851",
@@ -1663,22 +1874,36 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "disciplines": [
+      "Ocean Color",
+      "Atmospheric Correction"
+    ],
+    "types": [
+      "Field Data",
+      "Validation",
+      "Calibration"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.3389/frsen.2024.1373540",
     "instruments": [
-      "PACE"
+      "PACE",
+      "OCI"
     ],
-    "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Field Data",
+      "Validation",
+      "Hyperspectral"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.3389/frsen.2024.1474600",
@@ -1722,11 +1947,15 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Terrestrial"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.3389/frsen.2026.2026251",
@@ -1744,11 +1973,16 @@
     "instruments": [
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Modeling",
+      "Field Data"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.3390/rs16111851",
@@ -1757,8 +1991,11 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
+    "types": [
+      "Hyperspectral",
+      "Calibration"
+    ],
+    "launch_period": "pre-launch",
     "status": "pending",
     "date_reviewed": null
   },
@@ -1769,10 +2006,13 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "types": [
+      "Hyperspectral",
+      "Calibration"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.3390/rs17122103",
@@ -1795,14 +2035,17 @@
     "instruments": [
       "PACE"
     ],
-    "disciplines": [],
+    "disciplines": [
+      "Aerosols",
+      "Ocean Color"
+    ],
     "types": [
       "Field Data",
       "Validation"
     ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.3390/rs18142332",
@@ -1835,13 +2078,19 @@
   {
     "doi": "10.34133/remotesensing.1040",
     "instruments": [
-      "PACE"
+      "PACE",
+      "OCI"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Polarimetry",
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.5194/acp-26-16067-2026",
@@ -1875,13 +2124,21 @@
   {
     "doi": "10.5194/amt-16-5749-2023",
     "instruments": [
-      "PACE"
+      "PACE",
+      "SPEXone",
+      "HARP2"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Aerosols",
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Polarimetry"
+    ],
     "launch_period": "pre-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.5194/amt-16-969-2023",
@@ -1905,11 +2162,15 @@
       "HARP2",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "disciplines": [
+      "Clouds"
+    ],
+    "types": [
+      "Polarimetry"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.5194/amt-17-7027-2024",
@@ -1934,10 +2195,14 @@
       "PACE"
     ],
     "disciplines": [],
-    "types": [],
+    "types": [
+      "Polarimetry",
+      "Calibration",
+      "Engineering"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.5194/amt-18-6681-2025",
@@ -1945,32 +2210,54 @@
       "OCI",
       "PACE"
     ],
-    "disciplines": [],
-    "types": [],
-    "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
-  },
-  {
-    "doi": "10.5194/egusphere-egu24-12965",
-    "instruments": [
-      "PACE"
+    "disciplines": [
+      "Clouds"
     ],
-    "disciplines": [],
-    "types": [],
-    "launch_period": "unknown",
-    "status": "pending",
-    "date_reviewed": null
+    "types": [
+      "Hyperspectral",
+      "Validation"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   },
   {
     "doi": "10.5670/oceanog.2026.e111",
     "instruments": [
-      "PACE"
+      "PACE",
+      "OCI"
     ],
-    "disciplines": [],
-    "types": [],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
     "launch_period": "post-launch",
-    "status": "pending",
-    "date_reviewed": null
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
+  },
+  {
+    "doi": "10.5670/oceanog.2026.e204",
+    "instruments": [
+      "PACE",
+      "OCI",
+      "SPEXone",
+      "HARP2"
+    ],
+    "disciplines": [
+      "Ocean Color",
+      "Aerosols",
+      "Clouds",
+      "Terrestrial",
+      "Trace gases"
+    ],
+    "types": [
+      "Polarimetry",
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-09"
   }
 ]
