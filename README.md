@@ -55,6 +55,8 @@ pace-pubs-dashboard/
 ├── dashboard.js
 └── data.json                # generated snapshot (see "Updating the dashboard" below)
 
+markdown
+
 ## Setup
 
 ### Requirements
@@ -66,20 +68,59 @@ pace-pubs-dashboard/
 conda create -n pacepubs python=3.13
 conda activate pacepubs
 pip install -e .
-
-
-##Configuration
+Configuration
 Create a .env file in the project root (see .env.example):
-SCIX_API_TOKEN=your_token_here
 
-##Usage: updating the publication archive
+makefile
+SCIX_API_TOKEN=your_token_here
+Usage: updating the publication archive
 These scripts are run locally and are not part of the public dashboard
 itself - they maintain the underlying data that the dashboard displays.
 
-###1. Discover new candidate publications
+1. Discover new candidate publications
+bash
 python scripts/discover_candidates.py
-
 Searches SciX for all configured terms, excluding already-accepted and
 previously-rejected DOIs. Results are written to data/candidates_pending.json.
 
+2. Review candidates
+bash
+streamlit run scripts/review_candidates.py
+Interactively accept or reject each candidate. Accepted publications are
+appended to data/pace_publications.bib; rejected ones are recorded in
+data/candidates_rejected.json so they won't reappear in future searches.
 
+3. Categorize accepted publications
+bash
+streamlit run scripts/categorize_publications.py
+Tag each accepted publication by instrument, discipline, type/purpose,
+and launch period. Only publications marked finalized here appear in
+the public dashboard.
+
+4. Refresh citation counts
+bash
+python scripts/refresh_citations.py
+Re-queries SciX for updated citation counts on all accepted publications.
+
+5. Rebuild the dashboard data
+bash
+python scripts/build_dashboard_data.py
+Generates docs/data.json from the finalized, categorized publications.
+Commit and push this file to update the live dashboard.
+
+Viewing the dashboard locally
+bash
+cd docs
+python -m http.server 8000
+Then open http://localhost:8000 in a browser.
+
+Data sources and limitations
+Publication metadata (titles, authors, abstracts, citation counts) is sourced from the NASA SciX Discovery Platform.
+Peer-review status and launch-period classification are derived automatically where possible, with manual review for ambiguous cases.
+Citation counts reflect SciX's indexing at the time of the last refresh_citations.py run (see the "Last updated" date shown on the dashboard) and may not perfectly match other citation databases.
+This archive aims for completeness but is actively maintained and may not yet include every eligible publication. Suggestions for missing publications are welcome - please open an issue.
+License
+[Add license information here]
+
+Contact
+[Add contact information here]
