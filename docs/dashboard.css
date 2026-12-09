@@ -1,3 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  color: #111;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #333;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+#summary-stats span {
+  margin-left: 20px;
+  font-size: 1.1em;
+}
+
+/* --- filter panel --- */
+
 #filter-panel {
   background-color: #f7f7f7;
   border: 1px solid #ddd;
@@ -69,28 +91,107 @@
   background-color: #ddd;
 }
 
-#pub-table th:nth-child(1),  /* Citations */
+/* --- chart --- */
+
+#chart-section {
+  margin-bottom: 20px;
+  background-color: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+  height: 300px;
+}
+
+/* --- export toolbar --- */
+
+#export-toolbar {
+  margin-bottom: 15px;
+  padding: 10px 16px;
+  background-color: #f7f7f7;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#export-toolbar button {
+  padding: 6px 14px;
+  cursor: pointer;
+  background-color: #2a6fdb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+#export-toolbar button:hover {
+  background-color: #1d5bb8;
+}
+
+#selection-count {
+  font-style: italic;
+  color: #555;
+}
+
+/* --- table --- */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: top;
+}
+
+th {
+  cursor: pointer;
+  background-color: #f0f0f0;
+  user-select: none;
+}
+
+th:hover {
+  background-color: #e0e0e0;
+}
+
+tr:hover {
+  background-color: #f9f9f9;
+}
+
+#pub-table th:nth-child(1),  /* Select checkbox */
 #pub-table td:nth-child(1) {
-  width: 8%;
+  width: 4%;
+  text-align: center;
+  cursor: default;
 }
 
-#pub-table th:nth-child(2),  /* Year */
+#pub-table th:nth-child(2),  /* Citations */
 #pub-table td:nth-child(2) {
-  width: 7%;
+  width: 8%;
+  text-align: center;
 }
 
-#pub-table th:nth-child(3),  /* First Author */
+#pub-table th:nth-child(3),  /* Year */
 #pub-table td:nth-child(3) {
+  width: 7%;
+  text-align: center;
+}
+
+#pub-table th:nth-child(4),  /* First Author */
+#pub-table td:nth-child(4) {
   width: 15%;
   white-space: nowrap;
 }
 
-#pub-table th:nth-child(4),  /* Title */
-#pub-table td:nth-child(4) {
+#pub-table th:nth-child(5),  /* Title */
+#pub-table td:nth-child(5) {
   width: auto;
 }
 
-#pub-table th:nth-child(5),  /* Journal */
-#pub-table td:nth-child(5) {
+#pub-table th:nth-child(6),  /* Journal */
+#pub-table td:nth-child(6) {
   width: 20%;
 }

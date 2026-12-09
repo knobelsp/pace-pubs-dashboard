@@ -48,10 +48,19 @@
   <canvas id="citation-chart"></canvas>
 </section>
 
+<section id="export-toolbar">
+  <label><input type="checkbox" id="select-all-checkbox"> Select all visible</label>
+  <span id="selection-count">0 selected</span>
+  <button id="export-bibtex">Export BibTeX</button>
+  <button id="export-ris">Export RIS</button>
+  <button id="export-citations">Export Citations (text)</button>
+</section>
+
 <main>
   <table id="pub-table">
     <thead>
       <tr>
+        <th></th>
         <th data-sort="citation_count">Citations ▾</th>
         <th data-sort="year">Year</th>
         <th data-sort="first_author">First Author</th>

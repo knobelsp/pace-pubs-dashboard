@@ -1,6 +1,8 @@
 let allPublications = [];
 let currentSort = { field: "citation_count", ascending: false };
 let citationChart = null;
+let selectedDois = new Set();
+let authorFilter = "";
 
 const activeFilters = {
   instruments: new Set(),
@@ -8,11 +10,22 @@ const activeFilters = {
   types: new Set(),
   launch_period: new Set(),
 };
-let authorFilter = "";
+
+// Toggle to re-enable the publication-count line on the chart.
+const SHOW_PUBLICATION_COUNT_LINE = false;
+
+// --- helpers ---
 
 function getFirstAuthorLastName(pub) {
   if (!pub.authors || pub.authors.length === 0) return "";
   return pub.authors[0].split(",")[0].trim();
+}
+
+function getFieldAsArray(pub, fieldName) {
+  const value = pub[fieldName];
+  if (Array.isArray(value)) return value;
+  if (value) return [value];
+  return [];
 }
 
 function computeHIndex(citationCounts) {
@@ -27,6 +40,8 @@ function computeHIndex(citationCounts) {
   }
   return h;
 }
+
+// --- sorting ---
 
 function sortPublications(pubs, field, ascending) {
   const sorted = pubs.slice().sort((a, b) => {
@@ -49,13 +64,6 @@ function sortPublications(pubs, field, ascending) {
 }
 
 // --- filtering ---
-
-function getFieldAsArray(pub, fieldName) {
-  const value = pub[fieldName];
-  if (Array.isArray(value)) return value;
-  if (value) return [value];
-  return [];
-}
 
 function pubMatchesCategoryFilter(pub, fieldName, selectedSet) {
   if (selectedSet.size === 0) return true;
@@ -82,7 +90,7 @@ function applyFilters(pubs) {
   );
 }
 
-// --- rendering ---
+// --- table rendering ---
 
 function renderTable(pubs) {
   const tbody = document.getElementById("pub-table-body");
@@ -90,6 +98,21 @@ function renderTable(pubs) {
 
   pubs.forEach(pub => {
     const row = document.createElement("tr");
+
+    const checkCell = document.createElement("td");
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.checked = selectedDois.has(pub.doi);
+    checkbox.addEventListener("change", () => {
+      if (checkbox.checked) {
+        selectedDois.add(pub.doi);
+      } else {
+        selectedDois.delete(pub.doi);
+      }
+      updateSelectionCount();
+    });
+    checkCell.appendChild(checkbox);
+    row.appendChild(checkCell);
 
     const citCell = document.createElement("td");
     citCell.textContent = pub.citation_count;
@@ -118,6 +141,13 @@ function renderTable(pubs) {
 
     tbody.appendChild(row);
   });
+
+  updateSelectionCount();
+}
+
+function updateSelectionCount() {
+  document.getElementById("selection-count").textContent =
+    `${selectedDois.size} selected`;
 }
 
 function updateSummaryStats(pubs) {
@@ -126,8 +156,9 @@ function updateSummaryStats(pubs) {
   document.getElementById("stat-hindex").textContent = hIndex;
 }
 
+// --- chart ---
 function buildYearlyAggregates(pubs) {
-  if (pubs.length === 0) return { years: [], citationTotals: [], pubCounts: [] };
+  if (pubs.length === 0) return { years: [], citationTotals: [], cumulativeCitations: [], pubCounts: [] };
 
   const minYear = Math.min(...pubs.map(p => p.year));
   const maxYear = Math.max(...pubs.map(p => p.year));
@@ -142,57 +173,72 @@ function buildYearlyAggregates(pubs) {
         .reduce((sum, p) => sum + p.citation_count, 0)
   );
 
+  // running cumulative total across years
+  const cumulativeCitations = [];
+  let runningTotal = 0;
+  citationTotals.forEach(yearTotal => {
+    runningTotal += yearTotal;
+    cumulativeCitations.push(runningTotal);
+  });
+
   const pubCounts = years.map(year =>
     pubs.filter(p => p.year === year).length
   );
 
-  return { years, citationTotals, pubCounts };
+  return { years, citationTotals, cumulativeCitations, pubCounts };
 }
 
 function updateChart(pubs) {
-  const { years, citationTotals, pubCounts } = buildYearlyAggregates(pubs);
+  const { years, cumulativeCitations, pubCounts } = buildYearlyAggregates(pubs);
 
-  const chartData = {
-    labels: years,
-    datasets: [
-      {
-        type: "bar",
-        label: "Total citations",
-        data: citationTotals,
-        backgroundColor: "rgba(42, 111, 219, 0.6)",
-        yAxisID: "y-citations",
-      },
-      {
-        type: "line",
-        label: "Publications",
-        data: pubCounts,
-        borderColor: "rgba(219, 90, 42, 1)",
-        backgroundColor: "rgba(219, 90, 42, 1)",
-        yAxisID: "y-pubcount",
-        tension: 0.2,
-      },
-    ],
+  const datasets = [
+    {
+      type: "bar",
+      label: "Cumulative citations",
+      data: cumulativeCitations,
+      backgroundColor: "rgba(42, 111, 219, 0.6)",
+      yAxisID: "y-citations",
+    },
+  ];
+
+  if (SHOW_PUBLICATION_COUNT_LINE) {
+    datasets.push({
+      type: "line",
+      label: "Publications",
+      data: pubCounts,
+      borderColor: "rgba(219, 90, 42, 1)",
+      backgroundColor: "rgba(219, 90, 42, 1)",
+      yAxisID: "y-pubcount",
+      tension: 0.2,
+    });
+  }
+
+  const chartData = { labels: years, datasets: datasets };
+
+  const scales = {
+    "y-citations": {
+      type: "linear",
+      position: "left",
+      beginAtZero: true,
+      title: { display: true, text: "Cumulative citations" },
+    },
   };
+
+  if (SHOW_PUBLICATION_COUNT_LINE) {
+    scales["y-pubcount"] = {
+      type: "linear",
+      position: "right",
+      beginAtZero: true,
+      title: { display: true, text: "Publications" },
+      grid: { drawOnChartArea: false },
+      ticks: { precision: 0 },
+    };
+  }
 
   const chartOptions = {
     responsive: true,
     maintainAspectRatio: false,
-    scales: {
-      "y-citations": {
-        type: "linear",
-        position: "left",
-        beginAtZero: true,
-        title: { display: true, text: "Total citations" },
-      },
-      "y-pubcount": {
-        type: "linear",
-        position: "right",
-        beginAtZero: true,
-        title: { display: true, text: "Publications" },
-        grid: { drawOnChartArea: false },
-        ticks: { precision: 0 },
-      },
-    },
+    scales: scales,
   };
 
   if (citationChart) {
@@ -201,12 +247,10 @@ function updateChart(pubs) {
     citationChart.update();
   } else {
     const ctx = document.getElementById("citation-chart").getContext("2d");
-    citationChart = new Chart(ctx, {
-      data: chartData,
-      options: chartOptions,
-    });
+    citationChart = new Chart(ctx, { data: chartData, options: chartOptions });
   }
 }
+// --- master refresh ---
 
 function refreshDisplay() {
   const filtered = applyFilters(allPublications);
@@ -300,6 +344,120 @@ function setupClearAllFilters() {
   });
 }
 
+function setupSelectAll() {
+  const selectAllCheckbox = document.getElementById("select-all-checkbox");
+  selectAllCheckbox.addEventListener("change", () => {
+    const filtered = applyFilters(allPublications);
+    if (selectAllCheckbox.checked) {
+      filtered.forEach(pub => selectedDois.add(pub.doi));
+    } else {
+      filtered.forEach(pub => selectedDois.delete(pub.doi));
+    }
+    refreshDisplay();
+  });
+}
+
+// --- export ---
+
+function getSelectedPublications() {
+  return allPublications.filter(pub => selectedDois.has(pub.doi));
+}
+
+function escapeBibtexValue(value) {
+  if (!value) return "";
+  return String(value).replace(/[{}]/g, "");
+}
+
+function buildBibtexEntry(pub) {
+  const firstAuthorLast = getFirstAuthorLastName(pub) || "unknown";
+  const citeKey = `${firstAuthorLast}${pub.year}`.replace(/\s+/g, "");
+  const authorField = (pub.authors || []).join(" and ");
+
+  return `@${pub.entrytype || "article"}{${citeKey},\n` +
+    `  title = {${escapeBibtexValue(pub.title)}},\n` +
+    `  author = {${escapeBibtexValue(authorField)}},\n` +
+    `  year = {${pub.year}},\n` +
+    `  journal = {${escapeBibtexValue(pub.journal)}},\n` +
+    `  doi = {${pub.doi}},\n` +
+    `  url = {${pub.url}}\n` +
+    `}`;
+}
+
+function buildRisEntry(pub) {
+  const lines = [];
+  lines.push(`TY  - ${pub.entrytype === "article" ? "JOUR" : "CONF"}`);
+  (pub.authors || []).forEach(author => lines.push(`AU  - ${author}`));
+  lines.push(`TI  - ${pub.title}`);
+  lines.push(`PY  - ${pub.year}`);
+  lines.push(`JO  - ${pub.journal}`);
+  lines.push(`DO  - ${pub.doi}`);
+  lines.push(`UR  - ${pub.url}`);
+  lines.push(`ER  - `);
+  return lines.join("\n");
+}
+
+function formatAuthorsHarvard(authors) {
+  const formatted = (authors || []).map(author => {
+    const parts = author.split(",");
+    const last = parts[0].trim();
+    const firstNames = (parts[1] || "").trim();
+    const initials = firstNames.split(/\s+/)
+      .filter(n => n.length > 0)
+      .map(n => n[0].toUpperCase() + ".")
+      .join(" ");
+    return initials ? `${last}, ${initials}` : last;
+  });
+
+  if (formatted.length === 0) return "";
+  if (formatted.length === 1) return formatted[0];
+  if (formatted.length <= 6) {
+    return formatted.slice(0, -1).join(", ") + " and " + formatted[formatted.length - 1];
+  }
+  return formatted.slice(0, 6).join(", ") + " et al.";
+}
+
+function buildHarvardCitation(pub) {
+  const authorStr = formatAuthorsHarvard(pub.authors);
+  const doiUrl = pub.doi.startsWith("http") ? pub.doi : `https://doi.org/${pub.doi}`;
+  return `${authorStr} (${pub.year}) '${pub.title}', ${pub.journal}. doi: ${doiUrl}`;
+}
+
+function downloadTextFile(filename, content) {
+  const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = filename;
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+}
+
+function setupExportButtons() {
+  document.getElementById("export-bibtex").addEventListener("click", () => {
+    const pubs = getSelectedPublications();
+    if (pubs.length === 0) { alert("No publications selected."); return; }
+    const content = pubs.map(buildBibtexEntry).join("\n\n");
+    downloadTextFile("pace_publications.bib", content);
+  });
+
+  document.getElementById("export-ris").addEventListener("click", () => {
+    const pubs = getSelectedPublications();
+    if (pubs.length === 0) { alert("No publications selected."); return; }
+    const content = pubs.map(buildRisEntry).join("\n\n");
+    downloadTextFile("pace_publications.ris", content);
+  });
+
+  document.getElementById("export-citations").addEventListener("click", () => {
+    const pubs = getSelectedPublications();
+    if (pubs.length === 0) { alert("No publications selected."); return; }
+    const sorted = pubs.slice().sort((a, b) =>
+      formatAuthorsHarvard(a.authors).localeCompare(formatAuthorsHarvard(b.authors))
+    );
+    const content = sorted.map(buildHarvardCitation).join("\n\n");
+    downloadTextFile("pace_citations.txt", content);
+  });
+}
+
 // --- initial load ---
 
 fetch("data.json")
@@ -319,10 +477,12 @@ fetch("data.json")
     setupAuthorFilter(allPublications);
     setupSortHeaders();
     setupClearAllFilters();
+    setupSelectAll();
+    setupExportButtons();
     refreshDisplay();
   })
   .catch(err => {
     console.error("Failed to load data.json:", err);
     document.getElementById("pub-table-body").innerHTML =
-      "<tr><td colspan='5'>Failed to load publication data.</td></tr>";
+      "<tr><td colspan='6'>Failed to load publication data.</td></tr>";
   });
