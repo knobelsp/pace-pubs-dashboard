@@ -1,7 +1,7 @@
 {
-  "generated_date": "2026-12-09",
+  "generated_date": "2026-12-10",
   "overall_h_index": 23,
-  "total_publications": 203,
+  "total_publications": 204,
   "publications": [
     {
       "doi": "10.1002/2017jc012844",
@@ -524,6 +524,59 @@
       "citation_count": 35,
       "url": "https://doi.org/10.1016/j.rse.2023.113706",
       "abstract": "The simultaneous remote estimation of biogeochemical parameters (BPs) and inherent optical properties (IOPs) from hyperspectral satellite imagery of globally distributed optically distinct inland and coastal waters is a complex, unsolved, non-unique inverse problem. To tackle this problem, we leverage a machine-learning model termed Mixture Density Networks (MDNs). MDNs outperform operational algorithms by calculating the covariance between the simultaneously estimated products. We train the MDNs on a large (N = 8237) dataset of co-aligned, in situ measured, hyperspectral remote sensing reflectance (Rrs), BPs, and absorbing IOPs from globally representative optically distinct inland and coastal waters. The estimated IOPs include absorption due to phytoplankton (aph), chromophoric dissolved organic matter (acdom), and non-algal particles (anap). The estimated BPs include chlorophyll-a, total suspended solids, and phycocyanin (PC). MDNs dramatically reduce uncertainty in the retrievals, relative to operational algorithms, when using a 50/50 dataset split, where the MDNs are trained on a randomly selected half of the in situ dataset and validated on the other half. Our model is shown to have higher, or equivalent, generalization performance than the calculated operational algorithms available for all BPs and IOPs (except PC) via a leave-one-out cross-validation assessment. The MDNs are sensitive to uncertainties in the hyperspectral satellite Rrs, resulting from instrument noise and atmospheric correction; there is a difference of ∼37.4-62.8% (using median symmetric accuracy) between the MDNs' estimates derived from co-located satellite-derived Rrs and in situ Rrs. Of the IOPs, acdom and anap are less sensitive to uncertainties in hyperspectral satellite imagery relative to aph, with remote estimates of aph exhibiting incorrect spectral shape and magnitude relative to in situ measured IOPs. Despite the uncertainties in satellite derived Rrs, the spatial distributions of BPs and IOPs in MDN-derived product maps of Lake Erie and the Curonian Lagoon, based on imagery taken with the Hyperspectral Imager for the Coastal Ocean (HICO) and PRecursore IperSpettrale della Missione Applicativa (PRISMA), are confirmed via co-aligned in situ measurements and agree with the literature's understanding of these well-studied regions. The consistency and accuracy of the model on HICO and PRISMA imagery, despite radiometric uncertainties, demonstrate its applicability to future hyperspectral missions, such as the Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) mission, where the simultaneous estimation model will serve as a key part of phytoplankton community composition analysis.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1016/j.rse.2023.113964",
+      "title": "Phytoplankton composition from sPACE: Requirements, opportunities, and challenges",
+      "authors": [
+        "Cetinić, Ivona",
+        "Rousseaux, Cecile S.",
+        "Carroll, Ian T.",
+        "Chase, Alison P.",
+        "Kramer, Sasha J.",
+        "Werdell, P. Jeremy",
+        "Siegel, David A.",
+        "Dierssen, Heidi M.",
+        "Catlett, Dylan",
+        "Neeley, Aimee",
+        "Soto Ramos, Inia M.",
+        "Wolny, Jennifer L.",
+        "Sadoff, Natasha",
+        "Urquhart, Erin",
+        "Westberry, Toby K.",
+        "Stramski, Dariusz",
+        "Pahlevan, Nima",
+        "Seegers, Bridget N.",
+        "Sirk, Emerson",
+        "Lange, Priscila Kienteca",
+        "Vandermeulen, Ryan A.",
+        "Graff, Jason R.",
+        "Allen, James G.",
+        "Gaube, Peter",
+        "McKinna, Lachlan I. W.",
+        "McKibben, S. Morgaine",
+        "Binding, Caren E.",
+        "Calzado, Violeta Sanjuan",
+        "Sayers, Michael"
+      ],
+      "year": 2024,
+      "journal": "Remote Sensing of Environment",
+      "citation_count": 59,
+      "url": "https://doi.org/10.1016/j.rse.2023.113964",
+      "abstract": "",
       "entrytype": "article",
       "peer_reviewed": "yes",
       "instruments": [
@@ -3786,7 +3839,7 @@
         "Engineering",
         "Hyperspectral"
       ],
-      "launch_period": "unknown"
+      "launch_period": "post-launch"
     },
     {
       "doi": "10.1117/12.3039149",
