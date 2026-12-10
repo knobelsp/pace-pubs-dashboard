@@ -3,6 +3,7 @@ let currentSort = { field: "citation_count", ascending: false };
 let citationChart = null;
 let selectedDois = new Set();
 let authorFilter = "";
+let keywordFilter = "";
 
 const activeFilters = {
   instruments: new Set(),
@@ -80,13 +81,27 @@ function pubMatchesAuthorFilter(pub, authorQuery) {
   return (pub.authors || []).some(a => a.toLowerCase().includes(query));
 }
 
+function pubMatchesKeywordFilter(pub, keywordQuery) {
+  if (!keywordQuery) return true;
+  const query = keywordQuery.toLowerCase();
+
+  const authorsText = (pub.authors || []).join(" ").toLowerCase();
+  const titleText = (pub.title || "").toLowerCase();
+  const abstractText = (pub.abstract || "").toLowerCase();
+
+  return authorsText.includes(query) ||
+         titleText.includes(query) ||
+         abstractText.includes(query);
+}
+
 function applyFilters(pubs) {
   return pubs.filter(pub =>
     pubMatchesCategoryFilter(pub, "instruments", activeFilters.instruments) &&
     pubMatchesCategoryFilter(pub, "disciplines", activeFilters.disciplines) &&
     pubMatchesCategoryFilter(pub, "types", activeFilters.types) &&
     pubMatchesCategoryFilter(pub, "launch_period", activeFilters.launch_period) &&
-    pubMatchesAuthorFilter(pub, authorFilter)
+    pubMatchesAuthorFilter(pub, authorFilter) &&
+    pubMatchesKeywordFilter(pub, keywordFilter)
   );
 }
 
@@ -150,13 +165,8 @@ function updateSelectionCount() {
     `${selectedDois.size} selected`;
 }
 
-function updateSummaryStats(pubs) {
-  document.getElementById("stat-total").textContent = pubs.length;
-  const hIndex = computeHIndex(pubs.map(p => p.citation_count));
-  document.getElementById("stat-hindex").textContent = hIndex;
-}
+// --- chart (includes total count and h-index in the title) ---
 
-// --- chart ---
 function buildYearlyAggregates(pubs) {
   if (pubs.length === 0) return { years: [], citationTotals: [], cumulativeCitations: [], pubCounts: [] };
 
@@ -173,7 +183,6 @@ function buildYearlyAggregates(pubs) {
         .reduce((sum, p) => sum + p.citation_count, 0)
   );
 
-  // running cumulative total across years
   const cumulativeCitations = [];
   let runningTotal = 0;
   citationTotals.forEach(yearTotal => {
@@ -190,6 +199,7 @@ function buildYearlyAggregates(pubs) {
 
 function updateChart(pubs) {
   const { years, cumulativeCitations, pubCounts } = buildYearlyAggregates(pubs);
+  const hIndex = computeHIndex(pubs.map(p => p.citation_count));
 
   const datasets = [
     {
@@ -238,6 +248,13 @@ function updateChart(pubs) {
   const chartOptions = {
     responsive: true,
     maintainAspectRatio: false,
+    plugins: {
+      title: {
+        display: true,
+        text: `${pubs.length} publications | h-index: ${hIndex}`,
+        font: { size: 14 },
+      },
+    },
     scales: scales,
   };
 
@@ -250,13 +267,13 @@ function updateChart(pubs) {
     citationChart = new Chart(ctx, { data: chartData, options: chartOptions });
   }
 }
+
 // --- master refresh ---
 
 function refreshDisplay() {
   const filtered = applyFilters(allPublications);
   const sorted = sortPublications(filtered, currentSort.field, currentSort.ascending);
   renderTable(sorted);
-  updateSummaryStats(filtered);
   updateChart(filtered);
 }
 
@@ -314,6 +331,20 @@ function setupAuthorFilter(pubs) {
   });
 }
 
+function setupKeywordFilter() {
+  const input = document.getElementById("keyword-search");
+  input.addEventListener("input", () => {
+    keywordFilter = input.value.trim();
+    refreshDisplay();
+  });
+
+  document.getElementById("keyword-clear").addEventListener("click", () => {
+    input.value = "";
+    keywordFilter = "";
+    refreshDisplay();
+  });
+}
+
 function setupSortHeaders() {
   document.querySelectorAll("th[data-sort]").forEach(th => {
     th.addEventListener("click", () => {
@@ -337,6 +368,8 @@ function setupClearAllFilters() {
     activeFilters.launch_period.clear();
     authorFilter = "";
     document.getElementById("author-search").value = "";
+    keywordFilter = "";
+    document.getElementById("keyword-search").value = "";
     document.querySelectorAll(".filter-button.active").forEach(btn =>
       btn.classList.remove("active")
     );
@@ -473,8 +506,8 @@ fetch("data.json")
       collectUniqueValues(allPublications, "types"), activeFilters.types);
     buildCategoryButtons("filter-launch",
       collectUniqueValues(allPublications, "launch_period"), activeFilters.launch_period);
-
     setupAuthorFilter(allPublications);
+    setupKeywordFilter();
     setupSortHeaders();
     setupClearAllFilters();
     setupSelectAll();

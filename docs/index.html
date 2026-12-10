@@ -10,42 +10,54 @@
 
 <header>
   <h1>PACE Mission Publications</h1>
-  <div id="summary-stats">
-    <span><strong id="stat-total">-</strong> publications</span>
-    <span><strong id="stat-hindex">-</strong> h-index</span>
-  </div>
+<div id="contact-note">
+  For suggested publications please email
+  <a href="mailto:kirk.knobelspiesse@nasa.gov?subject=PACE-PUBLICATIONS">kirk.knobelspiesse@nasa.gov</a>
+  with "PACE-PUBLICATIONS" in the subject line.
+</div>
 </header>
 
-<section id="filter-panel">
-  <div class="filter-group">
-    <span class="filter-label">Instruments:</span>
-    <div class="filter-buttons" id="filter-instruments"></div>
+<section id="top-bar">
+  <div id="top-bar-left">
+    <div class="filter-group">
+      <span class="filter-label">Instruments:</span>
+      <div class="filter-buttons" id="filter-instruments"></div>
+    </div>
+    <div class="filter-group">
+      <span class="filter-label">Disciplines:</span>
+      <div class="filter-buttons" id="filter-disciplines"></div>
+    </div>
+    <div class="filter-group">
+      <span class="filter-label">Type / Purpose:</span>
+      <div class="filter-buttons" id="filter-types"></div>
+    </div>
+    <div class="filter-group">
+      <span class="filter-label">Launch period:</span>
+      <div class="filter-buttons" id="filter-launch"></div>
+    </div>
+    <div class="filter-group">
+      <span class="filter-label">Author:</span>
+      <input type="text" id="author-search" list="author-options" placeholder="Start typing a name...">
+      <datalist id="author-options"></datalist>
+      <button id="author-clear" class="small-button">✕</button>
+    </div>
+    <div class="filter-group">
+      <span class="filter-label">Keyword search:</span>
+      <input type="text" id="keyword-search" placeholder="Search author, title, abstract...">
+      <button id="keyword-clear" class="small-button">✕</button>
+    </div>
+    <div class="filter-group">
+      <button id="clear-all-filters">Clear all filters</button>
+    </div>
   </div>
-  <div class="filter-group">
-    <span class="filter-label">Disciplines:</span>
-    <div class="filter-buttons" id="filter-disciplines"></div>
-  </div>
-  <div class="filter-group">
-    <span class="filter-label">Type / Purpose:</span>
-    <div class="filter-buttons" id="filter-types"></div>
-  </div>
-  <div class="filter-group">
-    <span class="filter-label">Launch period:</span>
-    <div class="filter-buttons" id="filter-launch"></div>
-  </div>
-  <div class="filter-group">
-    <span class="filter-label">Author:</span>
-    <input type="text" id="author-search" list="author-options" placeholder="Start typing a name...">
-    <datalist id="author-options"></datalist>
-    <button id="author-clear" class="small-button">✕</button>
-  </div>
-  <div class="filter-group">
-    <button id="clear-all-filters">Clear all filters</button>
-  </div>
-</section>
 
-<section id="chart-section">
-  <canvas id="citation-chart"></canvas>
+  <div id="top-bar-center">
+    <canvas id="citation-chart"></canvas>
+  </div>
+
+  <div id="top-bar-right">
+    <img src="pace_logo.png" alt="PACE Mission Logo" id="pace-logo">
+  </div>
 </section>
 
 <section id="export-toolbar">

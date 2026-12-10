@@ -18,27 +18,64 @@ header {
   font-size: 1.1em;
 }
 
-/* --- filter panel --- */
+/* --- top bar: three-column grid, equal height --- */
+#top-bar {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+  align-items: start;
+}
 
-#filter-panel {
+#top-bar-left {
   background-color: #f7f7f7;
   border: 1px solid #ddd;
   border-radius: 6px;
   padding: 12px 16px;
-  margin-bottom: 20px;
+  max-height: 320px;
+  overflow-y: auto;
+  box-sizing: border-box;
 }
 
-.filter-group {
-  margin-bottom: 8px;
+#top-bar-center {
+  background-color: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+  height: 320px;
+  box-sizing: border-box;
+}
+
+#top-bar-right {
+  background-color: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+  height: 320px;
   display: flex;
+  justify-content: center;
   align-items: center;
-  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+
+#pace-logo {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* --- filter groups (now stacked vertically within the left column) --- */
+
+.filter-group {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .filter-label {
   font-weight: bold;
-  width: 130px;
-  flex-shrink: 0;
+  margin-bottom: 4px;
 }
 
 .filter-buttons {
@@ -73,6 +110,13 @@ header {
   width: 220px;
 }
 
+#keyword-search {
+  padding: 4px 8px;
+  border: 1px solid #999;
+  border-radius: 4px;
+  width: 220px;
+}
+
 .small-button {
   margin-left: 6px;
   padding: 3px 8px;
@@ -89,17 +133,6 @@ header {
 
 #clear-all-filters:hover {
   background-color: #ddd;
-}
-
-/* --- chart --- */
-
-#chart-section {
-  margin-bottom: 20px;
-  background-color: #fafafa;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  padding: 12px;
-  height: 300px;
 }
 
 /* --- export toolbar --- */
@@ -161,37 +194,63 @@ tr:hover {
   background-color: #f9f9f9;
 }
 
-#pub-table th:nth-child(1),  /* Select checkbox */
+#pub-table th:nth-child(1),
 #pub-table td:nth-child(1) {
   width: 4%;
   text-align: center;
   cursor: default;
 }
 
-#pub-table th:nth-child(2),  /* Citations */
+#pub-table th:nth-child(2),
 #pub-table td:nth-child(2) {
   width: 8%;
   text-align: center;
 }
 
-#pub-table th:nth-child(3),  /* Year */
+#pub-table th:nth-child(3),
 #pub-table td:nth-child(3) {
   width: 7%;
   text-align: center;
 }
 
-#pub-table th:nth-child(4),  /* First Author */
+#pub-table th:nth-child(4),
 #pub-table td:nth-child(4) {
   width: 15%;
   white-space: nowrap;
 }
 
-#pub-table th:nth-child(5),  /* Title */
+#pub-table th:nth-child(5),
 #pub-table td:nth-child(5) {
   width: auto;
 }
 
-#pub-table th:nth-child(6),  /* Journal */
+#pub-table th:nth-child(6),
 #pub-table td:nth-child(6) {
   width: 20%;
+}
+
+/* --- responsive fallback: stack columns on narrow screens --- */
+
+@media (max-width: 900px) {
+  #top-bar {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  #top-bar-left,
+  #top-bar-center,
+  #top-bar-right {
+    height: auto;
+    min-height: 260px;
+  }
+}
+
+#contact-note {
+  font-size: 0.9em;
+  color: #444;
+  text-align: right;
+}
+
+#contact-note a {
+  color: #2a6fdb;
 }
