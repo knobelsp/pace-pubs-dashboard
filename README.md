@@ -5,8 +5,6 @@ ocean Ecosystem) mission. This project discovers, curates, categorizes,
 and displays peer-reviewed publications associated with the PACE mission
 and its instruments (OCI, HARP2, SPEXone).
 
-**Live dashboard:** https://knobelsp.github.io/pace-pubs-dashboard/
-
 ## What this project does
 
 1. **Discovers** candidate publications by searching the [NASA SciX](https://scixplorer.org)
@@ -20,8 +18,22 @@ and its instruments (OCI, HARP2, SPEXone).
    pre-/post-launch status
 5. **Computes bibliometric statistics**, including an overall mission-level
    h-index (and per-filter h-index, computed live in the dashboard)
-6. **Displays results** in an interactive, sortable, filterable dashboard,
-   with export to BibTeX, RIS, and plain-text citation list formats
+6. **Displays results** in an interactive, sortable, filterable dashboard
+   (filter by instrument, discipline, type/purpose, launch period, author,
+   or free-text keyword search across author/title/abstract), with export
+   to BibTeX, RIS, and plain-text citation list formats
+
+**Live dashboard:** https://knobelsp.github.io/pace-pubs-dashboard/
+
+## Dashboard features
+
+- Sortable table (citations, year, first author, title, journal)
+- Filter by instrument, discipline, type/purpose, launch period, or author
+- Free-text keyword search across author, title, and abstract fields
+- Cumulative citation chart (reacts live to active filters)
+- Select individual publications (or all visible) and export to BibTeX,
+  RIS, or a plain-text citation list
+
 
 ## Repository structure
 
