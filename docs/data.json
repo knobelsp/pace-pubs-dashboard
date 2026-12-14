@@ -1,7 +1,7 @@
 {
   "generated_date": "2026-12-13",
   "overall_h_index": 23,
-  "total_publications": 214,
+  "total_publications": 215,
   "publications": [
     {
       "doi": "10.1002/2017jc012844",
@@ -4444,6 +4444,44 @@
       ],
       "disciplines": [],
       "types": [
+        "Calibration"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
+      "doi": "10.1117/12.3121696",
+      "title": "Functionality and performance of the hyperspectral UVNIR focal planes in the Ocean Color Instrument of the NASA PACE mission",
+      "authors": [
+        "Gliese, U.",
+        "Mott, D. B.",
+        "Lu, W.",
+        "Jepsen, K. S.",
+        "Holliday, D. G.",
+        "Bredthauer, G.",
+        "Boggs, K.",
+        "Mariano, A. J.",
+        "Chi, F. N.",
+        "La, A. T.",
+        "Meier, L. A.",
+        "Morgan, D. M.",
+        "Squire, K.",
+        "Lee, S."
+      ],
+      "year": 2026,
+      "journal": "Society of Photo-Optical Instrumentation Engineers (SPIE) Conference Series",
+      "citation_count": 0,
+      "url": "https://doi.org/10.1117/12.3121696",
+      "abstract": "The Ocean Color Instrument (OCI) on NASA's PACE mission is a hyperspectral imaging spectrometer with a spatial resolution of 1 km x 1 km, and high dynamic range, signal-to-noise ratio (SNR) and precision. The instrument is truly hyperspectral with a resolution of 5 nm in 1.25 to 2.5 nm steps over the 315-895 nm wavelength range resulting in 282 different wavelengths measured for each ground sample to enable acquisition of new and unique science data with daily global coverage. OCI has two UltraViolet to Near InfraRed (UVNIR) Focal Plane Assemblies (FPAs). One covers the 315-605 nm UVVIS wavelength range and the other covers the 600-895 nm VISNIR wavelength range. They are a critical part of OCI and its performance. This paper presents the FPA functionality and details the measured FPA performance in terms of dark counts, noise, quantum efficiency, gain, dynamic range, linearity, crosstalk, step response and stability.",
+      "entrytype": "inproceedings",
+      "peer_reviewed": "unknown",
+      "instruments": [
+        "OCI",
+        "PACE"
+      ],
+      "disciplines": [],
+      "types": [
+        "Hyperspectral",
+        "Engineering",
         "Calibration"
       ],
       "launch_period": "post-launch"

@@ -92,7 +92,7 @@ def main():
     print(f"  {len(rejected_dois)} known DOIs already rejected.\n")
 
     print("Querying SciX...")
-    scix_docs = search_scix_all(flat_terms)
+    scix_docs = search_scix_all(flat_terms, rows_per_page=100)
     scix_records = [extract_scix_fields(doc) for doc in scix_docs]
     print(f"  {len(scix_records)} raw records from SciX.\n")
 

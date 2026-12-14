@@ -40,20 +40,17 @@ def get_scix_by_doi(doi):
     docs = response.json()["response"]["docs"]
     return docs[0] if docs else None
 
-
-def search_scix_title_abstract(query_terms, start=0, rows=200):
+def search_scix_title_abstract(query_terms, start=0, rows=200, max_retries=3, retry_delay=5):
     """
     Search SciX for any of the given terms appearing in the title OR
-    abstract fields. `query_terms` is a flat list of strings (acronyms
-    and/or full-name phrases).
-
-    Returns the raw JSON response (caller handles pagination using
-    'start' and checking response['numFound']).
+    abstract fields. Retries automatically on transient server errors
+    (5xx), since SciX occasionally returns a 504 Gateway Timeout under
+    load - these are usually resolved by waiting and retrying, not a
+    sign of a malformed request.
     """
     token = _get_token()
     headers = {"Authorization": f"Bearer {token}"}
 
-    # build (title:"X" OR abstract:"X" OR title:"Y" OR abstract:"Y" OR ...)
     clauses = []
     for term in query_terms:
         clauses.append(f'title:"{term}"')
@@ -67,27 +64,47 @@ def search_scix_title_abstract(query_terms, start=0, rows=200):
         "start": start,
     }
 
-    response = requests.get(SCIX_BASE_URL, headers=headers, params=params)
+    for attempt in range(1, max_retries + 1):
+        response = requests.get(SCIX_BASE_URL, headers=headers, params=params)
+
+        if response.status_code < 500:
+            response.raise_for_status()  # raises on 4xx (real errors), passes on 2xx
+            return response.json()
+
+        # 5xx: transient server-side error, worth retrying
+        print(f"  WARNING: SciX returned {response.status_code} "
+              f"(attempt {attempt}/{max_retries}), retrying in {retry_delay}s...")
+        if attempt < max_retries:
+            time.sleep(retry_delay)
+
+    # all retries exhausted - raise the final error so the caller knows
     response.raise_for_status()
 
-    return response.json()
 
-
-def search_scix_all(query_terms, rows_per_page=200, sleep_sec=0.5):
+def search_scix_all(query_terms, rows_per_page=200, sleep_sec=0.5, max_retries=3, retry_delay=5):
     """
     Paginate through all SciX results for the given query terms and
-    return a combined list of docs.
-
-    NOTE: SciX/ADS rate limits are not something I can verify directly -
-    the sleep_sec delay between pages is a conservative precaution.
-    Check your SciX account dashboard for your actual daily quota and
-    adjust if needed.
+    return a combined list of docs. If a page ultimately fails after
+    retries, returns whatever was successfully retrieved so far rather
+    than losing all prior progress - the caller can decide whether a
+    partial result is acceptable.
     """
     all_docs = []
     start = 0
 
     while True:
-        result = search_scix_title_abstract(query_terms, start=start, rows=rows_per_page)
+        try:
+            result = search_scix_title_abstract(query_terms, start=start,
+                                                  rows=rows_per_page,
+                                                  max_retries=max_retries,
+                                                  retry_delay=retry_delay)
+        except requests.exceptions.HTTPError as e:
+            print(f"  WARNING: giving up on this query after repeated failures "
+                  f"at start={start}: {e}")
+            print(f"  Returning {len(all_docs)} records retrieved so far "
+                  f"(out of an unknown larger total).")
+            break
+
         docs = result["response"]["docs"]
         num_found = result["response"]["numFound"]
 
