@@ -32,6 +32,41 @@
     "date_reviewed": "2026-12-09"
   },
   {
+    "doi": "10.1002/lol2.70138",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Modeling",
+      "Hyperspectral",
+      "Polarimetry",
+      "Field Data"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-13"
+  },
+  {
+    "doi": "10.1002/lom3.70044",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-13"
+  },
+  {
     "doi": "10.1016/j.earscirev.2023.104363",
     "instruments": [
       "PACE",
@@ -262,6 +297,23 @@
     "date_reviewed": "2026-12-09"
   },
   {
+    "doi": "10.1016/j.rse.2022.113417",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Validation"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-13"
+  },
+  {
     "doi": "10.1016/j.rse.2023.113706",
     "instruments": [
       "PACE",
@@ -342,6 +394,22 @@
     "launch_period": "post-launch",
     "status": "finalized",
     "date_reviewed": "2026-12-09"
+  },
+  {
+    "doi": "10.1016/j.rse.2026.115335",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-13"
   },
   {
     "doi": "10.1016/j.rse.2026.115439",
@@ -573,6 +641,24 @@
     "date_reviewed": "2026-12-09"
   },
   {
+    "doi": "10.1029/2026gl122544",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Polarimetry",
+      "Hyperspectral",
+      "Field Data"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-13"
+  },
+  {
     "doi": "10.1029/2026gl124546",
     "instruments": [
       "PACE"
@@ -620,6 +706,22 @@
     "launch_period": "pre-launch",
     "status": "finalized",
     "date_reviewed": "2026-12-09"
+  },
+  {
+    "doi": "10.1073/pnas.2603595123",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Trace gases"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-13"
   },
   {
     "doi": "10.1080/01431161.2025.2596811",
@@ -2226,6 +2328,25 @@
     "date_reviewed": "2026-12-09"
   },
   {
+    "doi": "10.1364/ao.590152",
+    "instruments": [
+      "PACE",
+      "OCI",
+      "HARP2",
+      "SPEXone"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Polarimetry",
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-13"
+  },
+  {
     "doi": "10.1364/oe.398127",
     "instruments": [
       "OCI",
@@ -2327,6 +2448,23 @@
     "launch_period": "post-launch",
     "status": "finalized",
     "date_reviewed": "2026-12-09"
+  },
+  {
+    "doi": "10.1364/oe.551042",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Field Data"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-13"
   },
   {
     "doi": "10.1364/oe.560696",
@@ -2692,6 +2830,22 @@
     "date_reviewed": "2026-12-09"
   },
   {
+    "doi": "10.3389/frsen.2023.1157609",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "pre-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-13"
+  },
+  {
     "doi": "10.3389/frsen.2023.1174672",
     "instruments": [
       "HARP2",
@@ -2918,6 +3072,23 @@
     "launch_period": "post-launch",
     "status": "finalized",
     "date_reviewed": "2026-12-08"
+  },
+  {
+    "doi": "10.3390/rs17244008",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral",
+      "Validation"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-13"
   },
   {
     "doi": "10.3390/rs18081168",

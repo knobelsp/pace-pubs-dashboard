@@ -12,6 +12,10 @@ __pycache__/
 #unnecessary backups
 data/backups/
 
+#intermediate files
+data/candidates_pending.json
+data/candidates_rejected.json
+
 # environments
 .venv/
 env/

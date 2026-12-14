@@ -14,7 +14,7 @@ Every publication added through this script is assumed to be
 peer-reviewed (peer_reviewed is set to "yes" unconditionally).
 
 Usage:
-    python scripts/add_manual_citations.py manual_doi_add.txt
+    python scripts/add_manual_citations.py [path_to_doi_list.txt]
 
 If no path is given, defaults to data/manual_additions.txt. The input
 file should contain one DOI per line; blank lines and lines starting

@@ -1,7 +1,7 @@
 {
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-13",
   "overall_h_index": 23,
-  "total_publications": 204,
+  "total_publications": 214,
   "publications": [
     {
       "doi": "10.1002/2017jc012844",
@@ -57,6 +57,64 @@
         "Hyperspectral"
       ],
       "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1002/lol2.70138",
+      "title": "Volume scattering function measured in the oceans and lakes (2009-2024)",
+      "authors": [
+        "Xiong, Yuanheng",
+        "Gray, Deric",
+        "Huot, Yannick",
+        "Zhang, Xiaodong"
+      ],
+      "year": 2026,
+      "journal": "Limnology and Oceanography Letters",
+      "citation_count": 1,
+      "url": "https://doi.org/10.1002/lol2.70138",
+      "abstract": "Volume scattering function (VSF) is a fundamental inherent optical property but has been scarcely measured in natural environments. To address this observational gap, we compiled a dataset of non-water, particle VSFs (βp) measured in a variety of waters, covering inland, coastal, and open oceans. A total of 1013 βp with an overall &lt;= 1° angular resolution at scattering angles between 0° and 180° were acquired using two instruments, a prototype device, MVSM, and a commercial device, LISST-VSF. Inter-instrument consistency was demonstrated by comparison of 150 pairs of βp that were measured simultaneously by both instruments. Additional optical properties such as scattering coefficient (bp), backscattering coefficient (bbp), scattering phase function (β̃p), and backscattering shape factor (χp) can be easily derived. The dataset and its derived products are expected to provide much needed in situ angular scattering data by natural aquatic particles to support studies in ocean optics and biogeochemistry.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Modeling",
+        "Hyperspectral",
+        "Polarimetry",
+        "Field Data"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
+      "doi": "10.1002/lom3.70044",
+      "title": "An approach for merging colored dissolved organic matter absorption measurements from complementary benchtop spectrometers",
+      "authors": [
+        "Trolley, Graham",
+        "Allen, Kelsey",
+        "Mannino, Antonio"
+      ],
+      "year": 2026,
+      "journal": "Limnology and Oceanography: Methods",
+      "citation_count": 0,
+      "url": "https://doi.org/10.1002/lom3.70044",
+      "abstract": "Absorption of light by colored dissolved organic matter (CDOM) is often measured for in situ samples using benchtop spectrophotometers, whose valid wavelength ranges are set by the CDOM concentration of the sample and by instrument constraints such as linear response limit and instrument uncertainty. As tools for algorithm development, calibration, and validation, these measurements are most useful when they report CDOM absorption coefficients across the greatest wavelength range, which often means extending further into ultraviolet wavelengths. To maximize the reported spectral range while delivering the highest-quality measurements across ultraviolet─visible wavelengths we developed and evaluated two approaches, the value threshold and percent difference approaches, to combine CDOM absorption spectra of the same sample measured on two different spectrophotometers that have different but overlapping spectral ranges. Colored dissolved organic matter absorption measurements from 1001 samples were examined, which were sourced from nine different field campaigns with broad optical water type properties. The value threshold approach successfully produces a merged product with larger spectral range for coastal ocean and open ocean samples, transitioning between the input measurements over a span of 40─80 nm where both measurements are valid based on the instrument characteristics of linear response limit and instrument uncertainty. The percent difference approach relies on the percent difference between spectra from the two instruments and works for coastal ocean waters but fails for most open ocean samples where there is more uncertainty proportional to CDOM signal. The value threshold approach can be modified to reduce noise propagation in the merged product and can also be adapted for use with other benchtop spectrometer models, making it highly generalizable.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "post-launch"
     },
     {
       "doi": "10.1016/j.earscirev.2023.104363",
@@ -506,6 +564,35 @@
       "launch_period": "pre-launch"
     },
     {
+      "doi": "10.1016/j.rse.2022.113417",
+      "title": "Performance assessment and validation of ocean color sensor-specific algorithms for estimating the concentration of particulate organic carbon in oceanic surface waters from satellite observations",
+      "authors": [
+        "Joshi, Ishan D.",
+        "Stramski, Dariusz",
+        "Reynolds, Rick A.",
+        "Robinson, Dale H."
+      ],
+      "year": 2023,
+      "journal": "Remote Sensing of Environment",
+      "citation_count": 13,
+      "url": "https://doi.org/10.1016/j.rse.2022.113417",
+      "abstract": "Global observations of ocean color from space provide a unique capability to conduct multi-decadal studies of biogeochemical constituents and processes in the upper ocean layers at the regional, basin, and global scales. The concentration of particulate organic carbon (POC) in the surface ocean waters is one of the biogeochemically important data products derivable from satellite ocean color observations. The data record of standard global POC product is available from NASA and has been obtained from the empirical power-function relationship between POC and a single blue-to-green band ratio of ocean remote-sensing reflectance, Rrs(λ), which is here referred to as the BR-PF algorithm. Recently, we formulated a new suite of satellite ocean-color sensor-specific global POC algorithms that are referred to as hybrid algorithms because they contain two components, one based on the maximum band-ratio (MBR) and the other on the band ratio difference index (BRDI) of reflectance (Stramski et al., 2022). The present study describes the validation analysis and provides performance assessment of hybrid algorithms for SeaWiFS, MODIS, and VIIRS-SNPP satellite ocean color sensors. For comparison, the standard global (BR-PF) algorithms and the color-index (CI) algorithm from the literature were also analyzed. The analyses were made with an in situ validation dataset containing concurrent measurements of POC and Rrs(λ) as well as three satellite validation datasets containing data matchups of field measurements of POC and satellite-derived Rrs(λ) from the SeaWIFS, MODIS-Aqua, and VIIRS-SNPP missions. The hybrid algorithms showed an overall improvement of performance compared to other algorithms, in particular in waters with relatively high POC compared to the standard BR-PF algorithms. The aggregate bias of hybrid algorithm-derived POC is small or negligible (&lt;10%) for the validation datasets, and a measure of median percentage difference is about 20% for the in situ validation dataset and ranges between about 20% and 30% for the satellite validation datasets. In addition, comparisons of POC retrievals from the three sensor-specific hybrid algorithms show good inter-sensor consistency. The validation results of this study indicate that hybrid algorithms have high potential to provide improved POC retrievals within a broader range of POC than the predecessor global algorithms and the capability for generating a consistent long-term POC data record from multiple satellite missions.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral",
+        "Validation"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
       "doi": "10.1016/j.rse.2023.113706",
       "title": "A hyperspectral inversion framework for estimating absorbing inherent optical properties and biogeochemical parameters in inland and coastal waters",
       "authors": [
@@ -676,6 +763,38 @@
       "instruments": [
         "OCI",
         "PACE"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
+      "doi": "10.1016/j.rse.2026.115335",
+      "title": "Investigating natural biofilms on floating marine microplastics and the implications for ocean color remote sensing",
+      "authors": [
+        "Trolley, Graham",
+        "Dierssen, Heidi",
+        "Griffin, Tyler",
+        "Ibrahim, Amir",
+        "Ottaviani, Matteo",
+        "Knobelspiesse, Kirk",
+        "Chowdhary, Jacek",
+        "Landi, Oskar"
+      ],
+      "year": 2026,
+      "journal": "Remote Sensing of Environment",
+      "citation_count": 2,
+      "url": "https://doi.org/10.1016/j.rse.2026.115335",
+      "abstract": "New satellites are needed to quantify the upwards of 170 trillion microplastic particles floating on the ocean surface that concentrate in the convergence zones of the ocean gyres. Past research on cleaned microplastic pieces harvested from the ocean gyres indicates a highly consistent endmember across the spectrum with distinct absorption features at 931, 1215, 1417, 1732 and 2313 nm. Here, surface-floating microplastic pieces with natural biofilm were collected at 21 stations across 4700 km of the North Pacific gyre convergence zone, also referred to as the \"Great Pacific Garbage Patch,\" to assess the impact of biofilm on spectral properties. Reflectance of damp, biofilmed microplastic pieces were measured in bulk from 350 to 2500 nm shortly after collection with ambient sunlight on the ship deck and the biofilm was separated and stored for DNA sequencing. Biofilm was found on all collected samples and the red algal genus Tsunamia alone accounted for ∼53% of the eukaryotic microbiome of the harvested biofilm. Biofilm absorbed light broadly across blue wavelengths (400─500 nm) and in a narrowband at 674 nm consistent with chlorophyll-a and other photosynthetic pigments in red algae. Hence, biofilm could impact ocean color chlorophyll-a and fluorescence line height retrievals if particle concentrations were high enough. No significant differences were found in band-depths estimated at 1215 and 1732 nm and only minor differences at 931 nm between biofilmed and biofilm-removed samples. This new endmember of damp, biofilmed microplastic most closely resembles the spectral properties of microplastic pieces as they naturally occur in the ocean gyres. New sensors for marine debris detection may consider narrow bands between 670 and 680 nm to discriminate red algal biofilmed microplastic from phytoplankton, in addition to the NIR and SWIR bands characteristic of floating marine microplastics.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
       ],
       "disciplines": [
         "Ocean Color"
@@ -1125,6 +1244,34 @@
       "launch_period": "post-launch"
     },
     {
+      "doi": "10.1029/2026gl122544",
+      "title": "Backscattering by Particles of Sizes &lt;0.2 μm in Seawater",
+      "authors": [
+        "Zhang, Xiaodong",
+        "Xiong, Yuanheng"
+      ],
+      "year": 2026,
+      "journal": "Geophysical Research Letters",
+      "citation_count": 0,
+      "url": "https://doi.org/10.1029/2026GL122544",
+      "abstract": "We measured the angular scattering functions at 517 nm in different size fractions, including bulk and very small particles (VSP for diameters &lt;0.2 μm), in a variety of waters ranging from coasts to open oceans and from surface to depths as deep as 3,000 m. The measurements revealed a strong covariation in backscattering between VSP and bulk particle populations. The fractional contribution by VSP decreases from 60% in clear oceanic water where bulk particle backscattering coefficient bbp is on the order of 0.001 m−1 to &lt;2% in turbid coastal water where bbp ∼0.1 m−1. An empirical model is developed (r2 = 0.89) to estimate bbp for VSP from the bulk bbp, which can now be routinely obtained from satellite observations.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Polarimetry",
+        "Hyperspectral",
+        "Field Data"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
       "doi": "10.1029/2026gl124546",
       "title": "Hyperspectral Remote Sensing Unveils Phytoplankton Succession in Hurricane Wakes",
       "authors": [
@@ -1218,6 +1365,50 @@
         "Modeling"
       ],
       "launch_period": "pre-launch"
+    },
+    {
+      "doi": "10.1073/pnas.2603595123",
+      "title": "Coordinated satellite, aircraft, and ground-based observations of a large transient methane release",
+      "authors": [
+        "He, Tai-Long",
+        "Varon, Daniel J.",
+        "Kondragunta, Shobha",
+        "Ren, Xinrong",
+        "Cohen, Mark D.",
+        "Carroll, Brian J.",
+        "Malarich, Nathan",
+        "Peischl, Jeff",
+        "de Jong, Tobias A.",
+        "Gerritsen, Jelmar",
+        "Maasakkers, Joannes D.",
+        "Cusworth, Daniel H.",
+        "Duren, Riley M.",
+        "Brown, Steven S.",
+        "Warneke, Carsten",
+        "Sweeney, Colm",
+        "Stratton, Phillip",
+        "Brewer, Alan",
+        "Baidar, Sunil",
+        "Levin, Ezra J. T."
+      ],
+      "year": 2026,
+      "journal": "Proceedings of the National Academy of Science",
+      "citation_count": 1,
+      "url": "https://doi.org/10.1073/pnas.2603595123",
+      "abstract": "Methane is a potent greenhouse gas, and emißions from oil and gas infrastructure are a major mitigation target. Satellites are increasingly used to detect and quantify these emißions, but evaluating their estimates of releases remains challenging. In this study, we analyze a US gas pipeline blowdown in New Mexico using coordinated observations from nine satellites, an aircraft, and a truck-based mobile laboratory. Our experiment provides a rare opportunity to evaluate the accuracy of satellite-based observations of large, short-lived methane point sources. We show that geostationary satellites can continuously track and quantify such releases, with emißion estimates consistent with other platforms and expectations from pipeline preßure and volume. Our results build confidence in satellite observations to monitor extreme methane releases worldwide.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Trace gases"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "post-launch"
     },
     {
       "doi": "10.1080/01431161.2025.2596811",
@@ -4396,6 +4587,36 @@
       "launch_period": "pre-launch"
     },
     {
+      "doi": "10.1364/ao.590152",
+      "title": "Spectral dependence of the depolarization ratio of pure water",
+      "authors": [
+        "Neupane, Tikaram",
+        "Werdell, P. Jeremy",
+        "Zhang, Xiaodong"
+      ],
+      "year": 2026,
+      "journal": "Applied Optics",
+      "citation_count": 0,
+      "url": "https://doi.org/10.1364/AO.590152",
+      "abstract": "Spectral variation of the depolarization ratio (δ) of water in the visible domain is largely unknown. Prior studies, all of which were conducted before 1970, show contradicting trends. We measured δ of pure water at three wavelengths using a photon counting scattering device, the LS spectrometer. Our measured values for δ average0.0417±0.01369 for 491 nm, 0.0393±0.00800 for 532 nm, and 0.0363±0.00494 for 660 nm. While this observed trend of slightly increasing values with decreasing wavelength falls somewhat within the measurement uncertainty, it is consistent with theory. As the frequency of light increases in the visible domain, the polarizability of water molecules also increases. However, the anisotropic part of polarizability increases in relatively greater amounts than the increase in the isotropic part of polarizability, which results in increasing δ with decreasing wavelength.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI",
+        "HARP2",
+        "SPEXone"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Polarimetry",
+        "Hyperspectral"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
       "doi": "10.1364/oe.398127",
       "title": "Radiometric approach for the detection of picophytoplankton assemblages across oceanic fronts",
       "authors": [
@@ -4586,6 +4807,48 @@
       ],
       "types": [
         "Hyperspectral"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
+      "doi": "10.1364/oe.551042",
+      "title": "Radiometric field inter-comparison of fiducial reference measurements using an open source community processor",
+      "authors": [
+        "Tilstone, Gavin H.",
+        "Jordan, Thomas M.",
+        "Aurin, Dirk",
+        "Białek, Agnieszka",
+        "Deru, Alexis",
+        "Ramsay, Ashley",
+        "Hieronymi, Martin",
+        "Dall'Olmo, Giorgio",
+        "Ligi, Martin",
+        "Kovach, Charles",
+        "Ansko, Ilmar",
+        "Ondrusek, Michael",
+        "Vabson, Viktor",
+        "Zibordi, Giuseppe",
+        "Gossn, Juan Ignacio",
+        "Kwiatkowska, Ewa",
+        "Vendt, Riho"
+      ],
+      "year": 2025,
+      "journal": "Optics Express",
+      "citation_count": 3,
+      "url": "https://doi.org/10.1364/OE.551042",
+      "abstract": "A radiometric field intercomparison was conducted at the Acqua Alta Oceanographic Tower (AAOT) in the Adriatic Sea from 14 to 21 July 2022 to assess differences in the accuracy of above-water radiometer systems (Sea-Bird HyperSAS, pySAS, TriOS-RAMSES) processed using an open-source community processor (HyperCP). Class-based and sensor-specific characteristics of the radiometers were used to determine the quantities E d (λ), L sky (λ), L t (λ) and R rs (λ), and their associated uncertainties. Using sensor-specific characteristics, the differences among systems were 2% for E d (λ), L sky (λ), L t (λ) and 2.5% for R rs (λ) and the uncertainties were 1.5%, 2%, 1.5% and 5%, respectively. The differences were higher when using class-based characteristics. L wn (λ) values were also compared to the above-water AERONET-OC SeaPRiSM and in-water HyperPro II. For SeaPRiSM, the differences and uncertainties were &lt;5% over blue and green bands when using Mobley [App. Opt. 38, 7442 (1999)10.1364/AO.38.007442] sea surface reflectance factors (ρ) and no NIR correction. For HyperPro II the differences were larger but were reduced when R rs (λ) from the above-water systems was computed using ρ from Zhang et al. [Opt. Express 25, A1 (2017)10.1364/OE.25.0000A1] with similarity (sim) spectrum (spec) NIR correction. HyperCP using sensor-specific characteristics is highly recommended to reduce the associated uncertainties and to produce the highest quality data for satellite OC validation.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral",
+        "Field Data"
       ],
       "launch_period": "post-launch"
     },
@@ -5322,6 +5585,36 @@
       "launch_period": "pre-launch"
     },
     {
+      "doi": "10.3389/frsen.2023.1157609",
+      "title": "Leveraging multimission satellite data for spatiotemporally coherent cyanoHAB monitoring",
+      "authors": [
+        "Fickas, Kate C.",
+        "O'Shea, Ryan E.",
+        "Pahlevan, Nima",
+        "Smith, Brandon",
+        "Bartlett, Sarah L.",
+        "Wolny, Jennifer L."
+      ],
+      "year": 2023,
+      "journal": "Frontiers in Remote Sensing",
+      "citation_count": 8,
+      "url": "https://doi.org/10.3389/frsen.2023.1157609",
+      "abstract": "Cyanobacteria harmful algal blooms (cyanoHABs) present a critical public health challenge for aquatic resource and public health managers. Satellite remote sensing is well-positioned to aid in the identification and mapping of cyanoHABs and their dynamics, giving freshwater resource managers a tool for both rapid and long-term protection of public health. Monitoring cyanoHABs in lakes and reservoirs with remote sensing requires robust processing techniques for generating accurate and consistent products across local and global scales at high revisit rates. We leveraged the high spatial and temporal resolution chlorophyll-a (Chla) and phycocyanin (PC) maps from two multispectral satellite sensors, the Sentinel-2 (S2) MultiSpectral Instrument (MSI) and the Sentinel-3 (S3) Ocean Land Colour Instrument (OLCI) respectively, to study bloom dynamics in Utah Lake, United States, for 2018. We used established Mixture Density Networks (MDNs) to map Chla from MSI and train new MDNs for PC retrieval from OLCI, using the same architecture and training dataset previously proven for PC retrieval from hyperspectral imagery. Our assessment suggests lower median uncertainties and biases (i.e., 42% and -4%, respectively) than that of existing top-performing PC algorithms. Additionally, we compared bloom trends in MDN-based PC and Chla products to those from a satellite-derived cyanobacteria cell density estimator, the cyanobacteria index (CI-cyano), to evaluate their utility in the context of public health risk management. Our comprehensive analyses indicate increased spatiotemporal coherence of bloom magnitude, frequency, occurrence, and extent of MDN-based maps compared to CI-cyano and potential for use in cyanoHAB monitoring for public health and aquatic resource managers.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "pre-launch"
+    },
+    {
       "doi": "10.3389/frsen.2023.1174672",
       "title": "The PACE-MAPP algorithm: Simultaneous aerosol and ocean polarimeter products using coupled atmosphere-ocean vector radiative transfer",
       "authors": [
@@ -5759,6 +6052,58 @@
       ],
       "types": [
         "Hyperspectral"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
+      "doi": "10.3390/rs17244008",
+      "title": "Advancements in Satellite Observations of Inland and Coastal Waters: Building Towards a Global Validation Network",
+      "authors": [
+        "Avouris, Dulcinea M.",
+        "Maciel, Fernanda",
+        "Sharp, Samantha L.",
+        "Craig, Susanne E.",
+        "Dekker, Arnold G.",
+        "Di Vittorio, Courtney A.",
+        "Gardner, John R.",
+        "Goldsmith, Emma",
+        "Gossn, Juan I.",
+        "Greb, Steven R.",
+        "Grunert, Brice K.",
+        "Gurlin, Daniela",
+        "Jampani, Mahesh",
+        "Khan, Rabia Munsaf",
+        "Lowin, Ben",
+        "McKinna, Lachlan",
+        "Mouw, Colleen B.",
+        "Ogashawara, Igor",
+        "Rivero Calle, Sara",
+        "Salls, Wilson",
+        "Sánchez-Cabeza, Joan-Albert",
+        "Schaeffer, Blake",
+        "Seegers, Bridget N.",
+        "Silander, Jari",
+        "Smail, Emily A.",
+        "Wang, Menghua",
+        "Werdell, Jeremy"
+      ],
+      "year": 2025,
+      "journal": "Remote Sensing",
+      "citation_count": 5,
+      "url": "https://doi.org/10.3390/rs17244008",
+      "abstract": "What are the main findings? Review of the state of science of satellite-derived optical and water quality products. Field data measurement review for remote sensing validation in inland and coastal waters. Review of the state of science of satellite-derived optical and water quality products. Field data measurement review for remote sensing validation in inland and coastal waters. What is the implication of the finding? Guidance for the scientific community to consider when implementing field campaigns to collect data for remote sensing validation needs. Guidance for the scientific community to consider when implementing field campaigns to collect data for remote sensing validation needs. The use of satellite-based remote sensing imagery for water quality monitoring of inland and coastal waters has become widespread over the last few decades, with the expansion of, and investment in, operational Earth-observing missions. Satellite-based sensors are uniquely suited to provide synoptic, system-wide water quality parameter estimates that supplement traditional field-based sampling methods. The remote sensing of water quality parameter estimates is particularly valuable in systems with high temporal and spatial variability, as well as in areas that are difficult to access, or where agencies lack funding for routine monitoring. However, optically complex inland and coastal waters pose additional challenges for developing robust remote sensing retrieval models for optical properties and water quality parameters. One of the biggest challenges is collecting high quality field measurements that are used to calibrate and validate the retrieval algorithms. Here, we present the current status of satellite missions, field methods that include instruments used and commonly measured parameters, and repositories of historical field data that are relevant to inland and coastal water studies. We then present data requirements for model validation and highlight gaps in validation coverage. Finally, we provide considerations for future field campaigns to improve coordination with remote sensing data collection and ensure that field data is well suited for use in model or algorithm development.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral",
+        "Validation"
       ],
       "launch_period": "post-launch"
     },
