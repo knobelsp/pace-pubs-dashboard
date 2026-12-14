@@ -254,3 +254,14 @@ tr:hover {
 #contact-note a {
   color: #2a6fdb;
 }
+
+#title-block {
+  display: flex;
+  flex-direction: column;
+}
+
+#last-updated {
+  font-size: 0.8em;
+  color: #777;
+  margin-top: 2px;
+}

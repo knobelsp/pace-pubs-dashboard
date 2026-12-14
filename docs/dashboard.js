@@ -493,10 +493,15 @@ function setupExportButtons() {
 
 // --- initial load ---
 
-fetch("data.json")
+
+  fetch("data.json")
   .then(response => response.json())
   .then(data => {
     allPublications = data.publications;
+
+    const formattedDate = (data.generated_date || "").replace(/-/g, "/");
+    document.getElementById("last-updated").textContent =
+      formattedDate ? `Last updated ${formattedDate}` : "";
 
     buildCategoryButtons("filter-instruments",
       collectUniqueValues(allPublications, "instruments"), activeFilters.instruments);
@@ -506,6 +511,7 @@ fetch("data.json")
       collectUniqueValues(allPublications, "types"), activeFilters.types);
     buildCategoryButtons("filter-launch",
       collectUniqueValues(allPublications, "launch_period"), activeFilters.launch_period);
+
     setupAuthorFilter(allPublications);
     setupKeywordFilter();
     setupSortHeaders();
