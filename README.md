@@ -207,7 +207,10 @@ Then open http://localhost:8000 in a browser.
   on the dashboard itself.
 
 ## License
-TBD
+## License
+
+This project is licensed under the Apache License 2.0 - see the
+[LICENSE](LICENSE) file for details.
 
 ## Contact
 
