@@ -1,7 +1,7 @@
 {
   "generated_date": "2026-12-23",
   "overall_h_index": 23,
-  "total_publications": 218,
+  "total_publications": 221,
   "publications": [
     {
       "doi": "10.1002/2017jc012844",
@@ -3852,6 +3852,39 @@
       "launch_period": "post-launch"
     },
     {
+      "doi": "10.1117/12.3031741",
+      "title": "Georegistration and viewport coregistration for SPEXone, the multi-angle spectropolarimeter on-board the NASA PACE satellite",
+      "authors": [
+        "Laura van der Schaaf",
+        "Marissa Jonker",
+        "Raul Laasner",
+        "Jeroen Rietjens",
+        "Otto Hasekamp",
+        "Mario Vretenar",
+        "Paul Tol",
+        "Martijn Smit"
+      ],
+      "year": 2024,
+      "journal": "",
+      "citation_count": 0,
+      "url": "https://doi.org/10.1117/12.3031741",
+      "abstract": "In February the PACE observatory was launched. Among the instruments on board is the multi viewport spectropolatimeter SPEXone. The instrument will be used for the characterisation and quantification of aerosols in the atmosphere. For the retrieval of aerosol properties it is important to observe the degree of linear polarisation and the intensity of reflected sun light from different viewing angles. Hence the need to ensure viewports are well aligned and ground pixels observed with different viewports are correctly matched. Once the aerosol properties are determined the results need to be interpreted. For the interpretation of the results knowledge of the location on Earth is required. Therefore we match the obtained images as well with other instruments (e.g. Sentinel 5). In this presentation we explain the algorithm used to register the various images, demonstrate sub-pixel accuracy on simulated data, and finally apply the method to in flight data.",
+      "entrytype": "inproceedings",
+      "peer_reviewed": "unknown",
+      "instruments": [
+        "PACE",
+        "SPEXone"
+      ],
+      "disciplines": [
+        "Aerosols"
+      ],
+      "types": [
+        "Calibration",
+        "Polarimetry"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
       "doi": "10.1117/12.3033581",
       "title": "On-orbit OCI characterization measurements from the first six months of the PACE mission",
       "authors": [
@@ -4319,6 +4352,38 @@
       "launch_period": "post-launch"
     },
     {
+      "doi": "10.1117/12.3071999",
+      "title": "Monitoring radiometric and polarimetric performance of SPEXone on PACE using direct intercomparisons with OCI and natural scenes",
+      "authors": [
+        "Jeroen H. H. Rietjens",
+        "Laura van der Schaaf",
+        "Richard van Hees",
+        "Guanliang Fu",
+        "Raul Laasner",
+        "Martijn Smit",
+        "Otto P. Hasekamp"
+      ],
+      "year": 2025,
+      "journal": "",
+      "citation_count": 0,
+      "url": "https://doi.org/10.1117/12.3071999",
+      "abstract": "The SPEXone multi-angle spectropolarimeter and the Ocean Color Instrument (OCI) are the two hyperspectral instruments on-board the NASA PACE satellite. Both instruments take hyperspectral data between 385 and 770 nm, and at the $\\pm$20º viewing angles, which enables direct cross-calibration from orbit. In this paper we focus on the intercomparison of SPEXone radiometry against OCI radiometry based on the first year of PACE data. We will show comparisons of both viewing angles versus wavelength, radiance, and signal level at the SPEXone detector. In addition, we will show trending data of the spectral radiance comparison to OCI for the first 1.5 years in orbit, and explore vicarious monitoring of the spectral radiance using natural targets and scenes on Earth. Finally, we will show results of the polarimetric stability of the SPEXone in orbit using vicarious scenes to monitor the polarimetric zero point and the polarimetric scaling factor.",
+      "entrytype": "inproceedings",
+      "peer_reviewed": "unknown",
+      "instruments": [
+        "PACE",
+        "OCI",
+        "SPEXone"
+      ],
+      "disciplines": [],
+      "types": [
+        "Calibration",
+        "Hyperspectral",
+        "Polarimetry"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
       "doi": "10.1117/12.3072494",
       "title": "On-ground calibration of SPEXone second generation: an improved version of the five-angle spectropolarimeter SPEXone flying on PACE",
       "authors": [
@@ -4604,6 +4669,35 @@
         "Hyperspectral",
         "Engineering",
         "Calibration"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
+      "doi": "10.1117/12.3125029",
+      "title": "Regional IOP-constrained PCA-NN atmospheric correction of PACE OCI imagery for California coastal waters",
+      "authors": [
+        "Robert J. Frouin",
+        "Jing Tan",
+        "St{\\'e}phane Maritorena",
+        "Clarissa Anderson",
+        "Greg Mitchell"
+      ],
+      "year": 2026,
+      "journal": "",
+      "citation_count": 0,
+      "url": "https://doi.org/10.1117/12.3125029",
+      "abstract": "Accurate atmospheric correction is essential for exploiting Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) Ocean Color Instrument (OCI) hyperspectral observations in optically complex coastal waters. We investigate whether regional inherent optical property (IOP) constraints improve remote-sensing reflectance retrievals in California coastal waters. Measured phytoplankton absorption spectra and correlated sampling of companion IOPs provide 2,215 regional cases, blended with 3,300 global cases for coupled ocean-atmosphere simulations. A principal-component/neural-network (PC-ANN) model maps selected top-of-atmosphere spectral components to water-reflectance components. Evaluation uses OCI imagery and 66 HyperPro and C-OPS matchups from 24 overpasses, concentrated in the Santa Barbara Channel. Relative to global-only training, regional blending reduces reported RMS error at all seven evaluated wavelengths. At 380 nm, relative RMS decreases from 39.0% to 34.3% and bias from +21.3% to +4.3%. Both PCA-NN variants substantially outperform NASA OBPG version 3.2 in RMS error for this matchup set. Nevertheless, UV and blue retrievals remain imperfect, and spectral shape may not be recovered with sufficient accuracy for applications such as harmful algal bloom discrimination. Potential improvements include gaseous-absorption corrections that better represent effective photon paths, regional aerosol models constrained by long-term AERONET observations, and assessment of system vicarious calibration (SVC). Excluding the dominant atmospheric principal components is expected to reduce sensitivity to calibration errors aligned with those modes, but does not exclude a benefit from SVC. Regional IOP constraints therefore improve retrievals, but the remaining challenge is to achieve and demonstrate the spectral accuracy needed for specific applications such as phytoplankton type identification and harmful algal bloom discrimination.",
+      "entrytype": "inproceedings",
+      "peer_reviewed": "unknown",
+      "instruments": [
+        "PACE",
+        "OCI"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral"
       ],
       "launch_period": "post-launch"
     },

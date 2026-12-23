@@ -1938,6 +1938,23 @@
     "date_reviewed": "2026-12-09"
   },
   {
+    "doi": "10.1117/12.3031741",
+    "instruments": [
+      "PACE",
+      "SPEXone"
+    ],
+    "disciplines": [
+      "Aerosols"
+    ],
+    "types": [
+      "Calibration",
+      "Polarimetry"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-23"
+  },
+  {
     "doi": "10.1117/12.3033581",
     "instruments": [
       "OCI",
@@ -2173,6 +2190,23 @@
     "date_reviewed": "2026-12-09"
   },
   {
+    "doi": "10.1117/12.3071999",
+    "instruments": [
+      "PACE",
+      "OCI",
+      "SPEXone"
+    ],
+    "disciplines": [],
+    "types": [
+      "Calibration",
+      "Hyperspectral",
+      "Polarimetry"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-23"
+  },
+  {
     "doi": "10.1117/12.3072494",
     "instruments": [
       "PACE",
@@ -2313,6 +2347,22 @@
     "launch_period": "post-launch",
     "status": "finalized",
     "date_reviewed": "2026-12-13"
+  },
+  {
+    "doi": "10.1117/12.3125029",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-23"
   },
   {
     "doi": "10.1126/science.ado5310",
