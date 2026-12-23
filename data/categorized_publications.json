@@ -510,6 +510,22 @@
     "date_reviewed": "2026-12-09"
   },
   {
+    "doi": "10.1016/j.srs.2026.100555",
+    "instruments": [
+      "OCI",
+      "PACE"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-23"
+  },
+  {
     "doi": "10.1029/2023jg007574",
     "instruments": [
       "PACE",
@@ -672,6 +688,23 @@
     "launch_period": "post-launch",
     "status": "finalized",
     "date_reviewed": "2026-12-09"
+  },
+  {
+    "doi": "10.1038/s41597-025-04898-w",
+    "instruments": [
+      "PACE"
+    ],
+    "disciplines": [
+      "Terrestrial"
+    ],
+    "types": [
+      "Field Data",
+      "Validation",
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-23"
   },
   {
     "doi": "10.1038/s41598-026-66883-6",

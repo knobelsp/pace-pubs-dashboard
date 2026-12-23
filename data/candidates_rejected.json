@@ -17267,5 +17267,299 @@
     "title": "Pixel-scale satellite forecasting of cyanobacteria in Florida lakes",
     "reason": "removed during categorization review",
     "date_removed": "2026-12-13"
+  },
+  {
+    "doi": "10.1109/access.2026.3756058",
+    "title": "PACE: Adaptive Arithmetic Answer Selection With Executable Reasoning and Agreement",
+    "author": [
+      "Kim, Sanghyuk",
+      "Lee, Keejeong",
+      "Kang, Suk-Ju"
+    ],
+    "year": "2026",
+    "journal": "IEEE Access",
+    "abstract": "Test-time arithmetic reasoning with large language models (LLMs) requires deciding when to generate another solution and which answer to select. We present PACE (Projection-and-Agreement-Controlled Escalation), a fixed, training-free controller that uses one checkpoint to combine a zero-shot chain-of-thought (CoT) solution, an executable arithmetic program, an independent stricter solution, and a conditional Disagreement Reprojection (DR) program. Execution-gated agreement governs escalation, and deterministic plurality selects the answer. We derive an answer-invariance certificate that skips calls only when no possible remaining output can change the execution-gated controller's answer. Across seven instruction-tuned models, PACE achieves mean accuracies of 87.56% and 90.33% on GSM8K and SVAMP, respectively, using 862.5 and 638.8 input-plus-output tokens per problem. Both datasets informed development. Conditional invocation saves 50.1% and 55.0% of tokens, respectively, versus generating all four branches while retaining PACE's answers. PACE exceeds the observed three-seed mean of the strongest budget-matched self-consistency baseline in all 14 settings, although gains are not universally significant after multiple-comparison correction. Exhaustive state checks and replay of 19,684 archived pairs confirm that the certificate preserves every reference prediction. Relative to the execution-gated controller without the certificate, safe stopping further reduces mean tokens by 4.46%, 2.62%, and 3.30% on GSM8K, SVAMP, and GSM1k, respectively. On GSM1k, previously used for DR selection, PACE reaches 85.98% versus 82.07% for CoT-SC (+ 3.91 pp; 95% CI [+ 3.31, + 4.51]). Independent DR-prompt evaluation and three fresh greedy executions further characterize execution coverage and stability.",
+    "url": "https://doi.org/10.1109/access.2026.3756058",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "post-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.52202/079017-1958",
+    "title": "PACE: Marrying generalization in PArameter-efficient fine-tuning with Consistency rEgularization",
+    "author": [
+      "Ni, Yao",
+      "Zhang, Shan",
+      "Koniusz, Piotr"
+    ],
+    "year": "2024",
+    "journal": "Advances in Neural Information Processing Systems",
+    "abstract": "Parameter-Efficient Fine-Tuning (PEFT) effectively adapts pre-trained transformers to downstream tasks. However, the optimization of tasks performance often comes at the cost of generalizability in fine-tuned models. To address this issue, we theoretically connect smaller weight gradient norms during training and larger datasets to the improvements in model generalization. Motivated by this connection, we propose reducing gradient norms for enhanced generalization and aligning fine-tuned model with the pre-trained counterpart to retain knowledge from large-scale pre-training data. Yet, naive alignment does not guarantee gradient reduction and can potentially cause gradient explosion, complicating efforts to manage gradients. To address such an issue, we propose PACE, marrying generalization of PArameter-efficient fine-tuning with Consistency rEgularization. We perturb features learned from the adapter with the multiplicative noise and ensure the fine-tuned model remains consistent for same sample under different perturbations. Theoretical analysis shows that PACE not only implicitly regularizes gradients for enhanced generalization, but also implicitly aligns the fine-tuned and pre-trained models to retain knowledge. Experimental evidence supports our theories. PACE surpasses existing PEFT methods in visual adaptation tasks (VTAB-1k, FGVC, few-shot learning, domain adaptation) showcasing its potential for resource-efficient fine-tuning. It also improves LoRA in text classification (GLUE) and mathematical reasoning (GSM-8K).",
+    "url": "https://doi.org/10.52202/079017-1958",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "unknown",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.1371/journal.pone.0363753",
+    "title": "PACE: A performance-adaptive calibratable engine for interpretable difficulty adjustment, evaluated in an offline multi-dataset benchmark",
+    "author": [
+      "Al Tawil, Arar",
+      "Hashim, Siti Hazyanti Mohd",
+      "Alshahrani, Amnah",
+      "Fathi, Hana"
+    ],
+    "year": "2026",
+    "journal": "PLoS ONE",
+    "abstract": "Adjustment of the difficulty of the task presented to a user, based on his or her current ability level, is a widespread feature of serious games, intelligent tutoring and rehabilitation technology. Existing approaches are either hand-tuned rules whose thresholds are never checked against the user's true success rate, or learned policies that are accurate but opaque and data-hungry; both are awkward for safety-critical, on-device use. The paper presents an interpretable controller for dynamic difficulty adjustment, termed the Performance-Adaptive Calibratable Engine (PACE). PACE is simple, built from a dead-zone proportional law and a low-pass filter. The controller has a provably stable fixed point at the Flow-optimal difficulty. At the heart of the proposal is a closed-form rule that converts a target success band into controller thresholds through an offset estimated separately for each dataset. We evaluate PACE offline against five baseline controllers on a synthetic environment and on replays of two real-world educational datasets, under a fairness protocol of matched calibration and equal tuning budgets, with a linear mixed-effects model as the primary analysis and Friedman and Nemenyi tests and bootstrap confidence intervals as secondary analyses. Calibration matters more than the choice of controller. A properly calibrated PID achieves the highest raw engagement on real data; nevertheless, at matched calibration the calibrated PACE configuration we recommend matches the fuzzy controller on engagement while changing difficulty about nine times less often than calibrated PID and six to seven times less often than the fuzzy controller on real data, runs in microseconds and remains auditable. These are offline results that say nothing yet about clinical benefit; within that scope, PACE is a prudent choice where stability, transparency and cost matter alongside engagement.",
+    "url": "https://doi.org/10.1371/journal.pone.0363753",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "post-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.52202/079017-2156",
+    "title": "PACE: Pacing Operator Learning to Accurate Optical Field Simulation for Complicated Photonic Devices",
+    "author": [
+      "Zhu, Hanqing",
+      "Cong, Wenyan",
+      "Chen, Guojin",
+      "Ning, Shupeng",
+      "Chen, Ray T.",
+      "Gu, Jiaqi",
+      "Pan, David Z."
+    ],
+    "year": "2024",
+    "journal": "Advances in Neural Information Processing Systems",
+    "abstract": "Electromagnetic field simulation is central to designing, optimizing, and validating photonic devices and circuits. However, costly computation associated with numerical simulation poses a significant bottleneck, hindering scalability and turnaround time in the photonic circuit design process.Neural operators offer a promising alternative, but existing SOTA approaches, Neurolight, struggle with predicting high-fidelity fields for real-world complicated photonic devices, with the best reported 0.38 normalized mean absolute error in Neurolight.The interplays of highly complex light-matter interaction, e.g., scattering and resonance, sensitivity to local structure details, non-uniform learning complexity for full-domain simulation, and rich frequency information, contribute to the failure of existing neural PDE solvers.In this work, we boost the prediction fidelity to an unprecedented level for simulating complex photonic devices with a novel operator design driven by the above challenges.We propose a novel cross-axis factorized PACE operator with a strong long-distance modeling capacity to connect the full-domain complex field pattern with local device structures.Inspired by human learning, we further divide and conquer the simulation task for extremely hard cases into two progressively easy tasks, with a first-stage model learning an initial solution refined by a second model.On various complicated photonic device benchmarks, we demonstrate one sole PACE model is capable of achieving 73% lower error with 50% fewer parameters compared with various recent ML for PDE solvers.The two-stage setup further advances high-fidelity simulation for even more intricate cases.In terms of runtime, PACE demonstrates 154-577x and 11.8-12x simulation speedup over numerical solver using scipy or highly-optimized pardiso solver, respectively.We open-sourced the code and complicated optical device dataset at PACE-Light.",
+    "url": "https://doi.org/10.52202/079017-2156",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "unknown",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.1016/j.physd.2026.135513",
+    "title": "A recovery frontier for weak-form SINDy: Exact support recovery and automatic threshold selection with PACE",
+    "author": [
+      "Tala, Ajaykumar V.",
+      "Shah, Ankit K.",
+      "Patel, Hardik R."
+    ],
+    "year": "2027",
+    "journal": "Physica D Nonlinear Phenomena",
+    "abstract": "In the sparse identification of nonlinear dynamics (SINDy), the discovered model is governed by a single sparsity threshold, and choosing it automatically remains the practical bottleneck for exact recovery under measurement noise. This paper first characterises a recovery frontier for exact support recovery in the weak (integral) formulation. On four canonical systems swept across noise, recovery degrades gradually, and every failure is attributed, using the known true support, either to a selection-limited tier, in which a recovering threshold exists but is not selected, or to a noise-floor tier, in which no threshold recovers the truth on the given weak system. Under standard cross-validation rules the selection-limited tier is large. PACE-weak carries the Pareto--AICc--CV Consensus Estimator (PACE) into the weak setting: a corrected information criterion is minimised above the cross-validation threshold, within a search range anchored to the noise floor of the weak system, so that the selected threshold never falls below the cross-validation value unless the consistency guard is triggered. On 2000 trials the exact support is recovered in 1300 cases, significantly more than one-standard-error cross-validation (1162; McNemar <mml:math><mml:mrow><mml:mi>p</mml:mi><mml:mo>&lt;</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>-</mml:mo><mml:mn>35</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math>) and not significantly different from the established weak-form pipeline (1337; <mml:math><mml:mrow><mml:mi>p</mml:mi><mml:mo>=</mml:mo><mml:mn>0.09</mml:mn></mml:mrow></mml:math>); the gain over cross-validation persists on Lorenz-96 libraries of up to 286 terms. Under PACE-weak the residual failures are dominated by the noise floor, which is shown to depend on the construction and column scaling of the weak system. A confidence label, obtained at no resampling cost, is calibrated, its three levels recovering at 96%, 77% and 27%.",
+    "url": "https://doi.org/10.1016/j.physd.2026.135513",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "post-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.52202/068431-2693",
+    "title": "Nonstationary Dual Averaging and Online Fair Allocation",
+    "author": [
+      "Liao, Luofeng",
+      "Gao, Yuan",
+      "Kroer, Christian"
+    ],
+    "year": "2022",
+    "journal": "Advances in Neural Information Processing Systems",
+    "abstract": "We consider the problem of fairly allocating sequentially arriving items to a set of individuals. For this problem, the recently-introduced PACE algorithm leverages the dual averaging algorithm to approximate competitive equilibria and thus generate online fair allocations. PACE is simple, distributed, and parameter-free, making it appealing for practical use in large-scale systems. However, current performance guarantees for PACE require i.i.d. item arrivals. Since real-world data is rarely i.i.d., or even stationary, we study the performance of PACE on nonstationary data. We start by developing new convergence results for the general dual averaging algorithm under three nonstationary input models: adversarially-corrupted stochastic input, ergodic input, and block-independent (including periodic) input. Our results show convergence of dual averaging up to errors caused by nonstationarity of the data, and recover the classical bounds when the input data is i.i.d. Using these results, we show that the PACE algorithm for online fair allocation simultaneously achieves ``best of many worlds'' guarantees against any of these nonstationary input models as well as against i.i.d. input. Finally, numerical experiments show strong empirical performance of PACE against nonstationary inputs.",
+    "url": "https://doi.org/10.52202/068431-2693",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "pre-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.1109/tcc.2026.3727312",
+    "title": "Crowdfunding the Sky: Privacy-Preserving Crowdfunding for Edge Service Deployment in LEO Networks",
+    "author": [
+      "Yuan, Shijing",
+      "Wang, Mengru",
+      "Li, Jie",
+      "Liu, Gang",
+      "Li, Peng",
+      "Wu, Celimuge",
+      "Yang, Yang"
+    ],
+    "year": "2026",
+    "journal": "IEEE Transactions on Cloud Computing",
+    "abstract": "Low Earth Orbit (LEO) networks are evolving from access infrastructures into platforms for network slices and onboard edge services. Before traffic arrives, an operator must instantiate service state and reserve computing and communication resources on a satellite-ground path. This online decision must select a path-bound activation and its terminals, recover the fixed setup cost, and control accumulated link congestion while protecting mobility-correlated preferences. Existing LEO resource management largely starts after a service is available, whereas classical cost sharing treats the shared facility as stable. We present PACE (Privacy-Aware Crowdfunded Edge activation), a privacy-preserving crowdfunding framework. PACE constructs candidate activations from forecast visibility windows, groups terminals using locally perturbed preference vectors, and selects each activation from congestion-adjusted valuations. Compatible terminals fund the setup cost through local settlement, while virtual queues translate recurring path load into shadow prices. We establish the welfare-backlog tradeoff of an ideal drift-plus-penalty benchmark, give a conditional welfare bound for PACE, and bound local externality charges under the group-dispersion guard. Evaluation with STK-compatible orbital states and discrete-event sweeps covers welfare, congestion, settlement, privacy, and control latency. Under the evaluated five-region attacker, PACE reduces mean region-inference accuracy from 0.406 for GeoKmeans Activation to 0.210. Its mean combined orchestration latency ranges from 11.5 to 25.5 ms for 100 to 600 requests, below the tested 200 ms control interval.",
+    "url": "https://doi.org/10.1109/tcc.2026.3727312",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "post-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.1007/s11032-026-01751-9",
+    "title": "Phase-informed marker-assisted selection for stacking fusiform rust resistance QTL in loblolly pine",
+    "author": [],
+    "year": "2026",
+    "journal": "Molecular Breeding",
+    "abstract": "Fusiform rust disease, caused by the fungus Cronartium quercuum f. sp. fusiforme, is a major disease affecting loblolly pine (Pinus taeda) plantations in the southeastern United States. A previously identified donor parent carried resistance-associated haplotypes at two QTL in repulsion. To produce trees homozygous for the resistance-associated haplotypes at both loci, eleven heterozygous progeny carrying resistance-associated haplotypes in coupling were intercrossed, and one of these progeny was backcrossed to the donor parent. This breeding resulted in around 1,100 progeny segregating for all genotype classes at both QTL. To assign seedlings into genotype classes and perform marker-assisted selection, we developed and validated low-cost markers after refining the QTL and phasing the donor parent using a haplotype-aware sequential multipoint Hidden Markov Model. Sixteen QTL-linked SNPs were converted into PCR allele competitive extension (PACE) assays, from which one marker per QTL was chosen based on informativeness across generations. Both breeding populations showed significant departures from phase-informed segregation expectations, but all expected genotype classes were recovered. Five backcross seedlings identified as homozygous resistant at both markers were phased with the Pita50K array and matched the expected haplotypes. The PACE markers successfully identified trees homozygous for the resistance-associated haplotypes at both loci, which are candidates for further propagation and progeny testing. This study is one of the first to apply marker-assisted selection for a forest tree species in an operational context.",
+    "url": "https://doi.org/10.1007/s11032-026-01751-9",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "post-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.52202/079017-4259",
+    "title": "SAND: Smooth imputation of sparse and noisy functional data with Transformer networks",
+    "author": [
+      "Hong, Ju-Sheng",
+      "Yao, Junwen",
+      "Mueller, Jonas",
+      "Wang, Jane-Ling"
+    ],
+    "year": "2024",
+    "journal": "Advances in Neural Information Processing Systems",
+    "abstract": "Although the transformer architecture has come to dominate other models for text and image data, its application to irregularly-spaced longitudinal data has been limited. We introduce a variant of the transformer that enables it to more smoothly impute such functional data. We augment the vanilla transformer with a simple module we call SAND (self-attention on derivatives), which naturally encourages smoothness by modeling the sub-derivative of the imputed curve. On the theoretical front, we prove the number of hidden nodes required by a network with SAND to achieve an $\\epsilon$ prediction error bound for functional imputation. Extensive experiments over various types of functional data demonstrate that transformers with SAND produce better imputations than both their standard counterparts as well as transformers augmented with alternative approaches to encode the inductive bias of smoothness. SAND also outperforms standard statistical methods for functional imputation like kernel smoothing and PACE.",
+    "url": "https://doi.org/10.52202/079017-4259",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "unknown",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.1097/01.ee9.0001292944.12178.94",
+    "title": "TO18-02: Prenatal PFAS Exposure and Offspring DNA Methylation: A Meta-Analysis by the PACE Consortium",
+    "author": [
+      "Starling, Anne P.",
+      "Clark, Jeliyah",
+      "Stratakis, Nikos",
+      "Friedman, Chloe S.",
+      "Bastain, Theresa",
+      "Braun, Joseph M.",
+      "Breton, Carrie",
+      "Cardenas, Andres",
+      "Dabelea, Dana",
+      "Goodrich, Jaclyn M.",
+      "Haug, Line S.",
+      "Hivert, Marie-France",
+      "Huang, Jonathan Y.",
+      "Kelsey, Karl T.",
+      "Liu, Yun",
+      "Mohazzab-Hosseinian, Sahra",
+      "Oken, Emily",
+      "Padmanabhan, Vasantha",
+      "Stephanou, Euripides",
+      "Vrijheid, Martine",
+      "Yolton, Kimberly",
+      "Zhang, Mingyu",
+      "Bustamante, Mariona"
+    ],
+    "year": "2026",
+    "journal": "Environmental Epidemiology",
+    "abstract": NaN,
+    "url": "https://doi.org/10.1097/01.ee9.0001292944.12178.94",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "post-launch",
+    "decision": "undecided"
+  },
+  {
+    "doi": "10.1016/j.pmpp.2026.103683",
+    "title": "From germplasm to genes: A century of genetic research for gummy stem blight resistance in watermelon",
+    "author": [
+      "Maragal, Siddharood",
+      "Mahapatra, Sourav",
+      "Sachin, A. J.",
+      "Kumbar, Vani",
+      "Sriram, Subbaraman",
+      "Sandeep Kumar, G. M.",
+      "Rao, Eguru Sreenivasa"
+    ],
+    "year": "2027",
+    "journal": "Physiological and Molecular Plant Pathology",
+    "abstract": "Gummy stem blight (GSB), caused by the Stagonosporopsis species complex (S. citrulli, S. cucurbitacearum, and S. caricae), is one of the most destructive diseases limiting watermelon (Citrullus lanatus) cultivation worldwide. The disease causes severe yield and quality losses and has become increasingly difficult to manage due to its multiple modes of transmission (seed, soil and air), genetic diversity, broad host range and the widespread emergence of fungicide-resistant pathogen populations. Consequently, the development of resistant cultivars is considered the most sustainable and economically viable strategy of disease management. This review synthesises current knowledge on the biology, genetic diversity, epidemiology, and genomics of GSB pathogen, with particular emphasis on recent advances in host resistance and breeding in watermelon. Extensive germplasm screening has resulted in the identification of valuable resistance sources in cultivated watermelon and wild Citrullus species, particularly C. amarus. Genetic studies indicate that resistance is predominantly quantitative and governed by multiple loci, although monogenic resistance has been reported in few genetic studies. Recent advances in next-generation sequencing, QTL mapping, and QTL-seq have enabled the identification of major resistance loci on several chromosomes, with chromosomes 5, 7 and 8 consistently emerging as a key genomic hotspot. Candidate genes associated with pathogen recognition, immune signaling, and defense responses, including NBS-LRR proteins, receptor-like kinases, WRKY transcription factors, and pathogenesis-related proteins, have been implicated in resistance mechanisms. The development of high-throughput molecular markers, including KASP, HRM, and PACE assays, has accelerated marker-assisted breeding and facilitated the pyramiding of resistance loci. Despite significant progress, challenges remain due to pathogen variability, genotype-by-environment interaction, and limited functional validation of resistance genes. Future research integrating genomics, transcriptomics, functional genetics, and genome-editing technologies will be critical for deciphering resistance mechanisms and developing durable GSB-resistant cultivars.",
+    "url": "https://doi.org/10.1016/j.pmpp.2026.103683",
+    "citation_count": 0,
+    "matched_terms": [
+      "PACE"
+    ],
+    "source": [
+      "SciX"
+    ],
+    "doctype": "article",
+    "peer_reviewed_guess": "yes",
+    "launch_period": "post-launch",
+    "decision": "undecided"
   }
 ]

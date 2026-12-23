@@ -1,7 +1,7 @@
 {
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-23",
   "overall_h_index": 23,
-  "total_publications": 215,
+  "total_publications": 217,
   "publications": [
     {
       "doi": "10.1002/2017jc012844",
@@ -1001,6 +1001,33 @@
       "launch_period": "post-launch"
     },
     {
+      "doi": "10.1016/j.srs.2026.100555",
+      "title": "Requirements of spaceborne hyperspectral sensors for phytoplankton taxonomic classification in lakes",
+      "authors": [
+        "Maire, Loé",
+        "Damm, Alexander",
+        "Odermatt, Daniel"
+      ],
+      "year": 2026,
+      "journal": "Science of Remote Sensing",
+      "citation_count": 0,
+      "url": "https://doi.org/10.1016/j.srs.2026.100555",
+      "abstract": "Phytoplankton taxa are key bioindicators of lake health and ecosystem functioning. Discriminating among taxa is essential for understanding the dynamics of biogeochemical processes and harmful blooms. However, taxonomic retrievals from remote sensing are challenged by the optical complexity and low water-leaving signals of inland waters, and the fact that most spaceborne hyperspectral sensors were not specifically designed for these environments. This study investigates the isolated effect of satellite sensor characteristics, i.e., spectral resolution and signal-to-noise ratio, on the differentiation of five optically distinct phytoplankton taxa, namely cryptophyta, phycocyanin-rich cyanobacteria, phycoerythrin-rich cyanobacteria, diatoms, and green algae. A radiative transfer model was used for simulations of remote sensing reflectance across the range of phytoplankton, CDOM, and NAP concentrations in a eutrophic, temperate lake. Simulated spectra were convolved using the sensor response functions of current and upcoming satellite sensors, including PRISMA-HYC, EnMAP-HSI, PACE-OCI, and FLEX-FLORIS. Sensor noise was estimated using an image-based approach and added to the simulated data of the first three satellite missions. Pigment concentrations represented by taxon-specific spectral absorption coefficients were then derived from these synthetic reflectance spectra using a spectral matching algorithm. Results indicate that mono-species blooms can be reliably retrieved at concentrations &gt;=10 mg m-3 with spectral resolution between 6 and 13 nm when omitting sensor noise. For lower concentrations, finer spectral sampling (&lt;=5 nm) is required. In a satellite mission scenario including sensor noise and two taxa, PACE-OCI is the best-performing sensor, with misclassification and phytoplankton pigment concentration errors within 50% for concentrations above 5 mg m-3.",
+      "entrytype": "article",
+      "peer_reviewed": "yes",
+      "instruments": [
+        "OCI",
+        "PACE"
+      ],
+      "disciplines": [
+        "Ocean Color"
+      ],
+      "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
       "doi": "10.1029/2023jg007574",
       "title": "Synergies Between NASA's Hyperspectral Aquatic Missions PACE, GLIMR, and SBG: Opportunities for New Science and Applications",
       "authors": [
@@ -1294,6 +1321,70 @@
         "Ocean Color"
       ],
       "types": [
+        "Hyperspectral"
+      ],
+      "launch_period": "post-launch"
+    },
+    {
+      "doi": "10.1038/s41597-025-04898-w",
+      "title": "Airborne imaging spectroscopy surveys of Arctic and boreal Alaska and northwestern Canada 2017─2023",
+      "authors": [
+        "Miller, Charles E.",
+        "Green, Robert O.",
+        "Thompson, David R.",
+        "Thorpe, Andrew J.",
+        "Eastwood, Michael L.",
+        "McCubbin, Ian B.",
+        "Oslon-Duvall, Winston",
+        "Bernas, Michael A.",
+        "Sarture, Charles M.",
+        "Rios, Luis M.",
+        "Hernandez, M. A.",
+        "Bue, Brian D.",
+        "Lundeen, Sarah R.",
+        "Pavlick, Ryan",
+        "Chapman, John W.",
+        "Brodrick, Philip G.",
+        "Eckert, Regina F.",
+        "Willow Coleman, R.",
+        "Baskaran, Latha",
+        "Elder, Clayton D.",
+        "Townsend, Philip A.",
+        "Kovach, Kyle R.",
+        "Serbin, Shawn P.",
+        "Huemmrich, Karl F.",
+        "Nelson, Peter R.",
+        "Bhatt, Uma",
+        "Macander, Matthew J.",
+        "Singh, Debjani",
+        "Thornton, Michele",
+        "Yang, Daryl",
+        "Myers-Smith, Isla",
+        "Goetz, Scott J.",
+        "Hoy, Elizabeth E.",
+        "Larson, Elizabeth",
+        "Hodkinson, Dan",
+        "Margolis, Hank A.",
+        "Falkowski, Michael",
+        "Applejohn, Andrew",
+        "Griffith, Peter C."
+      ],
+      "year": 2025,
+      "journal": "Nature Scientific Data",
+      "citation_count": 4,
+      "url": "https://doi.org/10.1038/s41597-025-04898-w",
+      "abstract": "Since 2015, NASA's Arctic Boreal Vulnerability Experiment (ABoVE) has investigated how climate change impacts the vulnerability and/or resilience of the permafrost-affected ecosystems of Alaska and northwestern Canada. ABoVE conducted extensive surveys with the Next Generation Airborne Visible/Infrared Imaging Spectrometer (AVIRIS-NG) during 2017, 2018, 2019, and 2022 and with AVIRIS-3 in 2023 to characterize tundra, taiga, peatlands, and wetlands in unprecedented detail. The ABoVE AVIRIS dataset comprises ~1700 individual flight lines covering ~120,000 km2 with nominal 5 m × 5 m spatial resolution. Data include individual transects to capture important gradients like the tundra-taiga ecotone and maps of up to 10,000 km2 for key study areas like the Mackenzie Delta. The ABoVE AVIRIS surveys enable diverse ecosystem science, provide crucial benchmark data for validating retrievals from the PACE, PRISMA, and EnMAP satellite sensors and help prepare for the SBG and CHIME missions. This paper guides interested researchers to fully explore the ABoVE AVIRIS spectral imagery and complements our guide to the ABoVE airborne synthetic aperture radar surveys.",
+      "entrytype": "inproceedings",
+      "peer_reviewed": "unknown",
+      "instruments": [
+        "PACE"
+      ],
+      "disciplines": [
+        "Terrestrial"
+      ],
+      "types": [
+        "Field Data",
+        "Validation",
         "Hyperspectral"
       ],
       "launch_period": "post-launch"
