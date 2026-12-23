@@ -115,6 +115,22 @@
     "date_reviewed": "2026-12-09"
   },
   {
+    "doi": "10.1016/j.jag.2026.105225",
+    "instruments": [
+      "PACE",
+      "OCI"
+    ],
+    "disciplines": [
+      "Ocean Color"
+    ],
+    "types": [
+      "Hyperspectral"
+    ],
+    "launch_period": "post-launch",
+    "status": "finalized",
+    "date_reviewed": "2026-12-23"
+  },
+  {
     "doi": "10.1016/j.jqsrt.2019.02.006",
     "instruments": [
       "HARP2",
